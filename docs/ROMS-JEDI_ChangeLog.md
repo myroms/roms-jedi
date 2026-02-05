@@ -11,4 +11,3 @@ The following links summarize the changes to the **ROMS-JEDI** source code and a
 - [2022 ROMS-JEDI Log](https://github.com/myroms/roms-jedi/compare/eab2465...06c24ea)
 - [2021 ROMS-JEDI Log](https://github.com/myroms/roms-jedi/compare/54c1c06...eab2465)
 - [2020 ROMS-JEDI Log](https://github.com/myroms/roms-jedi/compare/097bd8e...54c1c06)
-
