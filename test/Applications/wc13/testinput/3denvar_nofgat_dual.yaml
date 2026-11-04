@@ -187,19 +187,14 @@ variational:
           type: inc
           date: *mid_date
 
-final:                                           # Written into output IODA files
-  diagnostics:
-    departures: oman                             # saving OBS - H(Xa) in output file
-
 output:
-  file_policy: PT98H                             # single output file with 49 records
-  frequency: &frequency PT2H                     # write output data every 2 hours
-  data_frequency: *frequency
-  data_dir: Data/3denvar/nofgat/dual
-  prefix: wc13_roms
-  exp: 3denvar
-  type: nlm
-  date: *mid_date
+  analysis:
+    single_record: true
+    data_dir: Data/3denvar/nofgat/dual
+    prefix: wc13_roms
+    exp: 3denvar
+    type: ana
+    date: *mid_date
 
 test:
   reference filename: testref/3denvar_nofgat_dual.ref

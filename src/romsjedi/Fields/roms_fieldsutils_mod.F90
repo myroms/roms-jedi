@@ -869,7 +869,7 @@ SUBROUTINE roms_create_ncfile_nf90 (ng, model, LocalPET, S, metadata)
   integer                      :: r2dgrd(3), u2dgrd(3), v2dgrd(3)
   integer                      :: r3dgrd(4), u3dgrd(4), v3dgrd(4), w3dgrd(4)
   real (kind=kind_real)        :: Aval(6)
-  character (len=120)          :: Vinfo(25)
+  character (len=120)          :: Vinfo(Natt)
   character (len=256)          :: ncname
   character (len=1024)         :: Message
 
@@ -1297,7 +1297,7 @@ SUBROUTINE roms_def_info_nf90 (ng, model, LocalPET, ncid, DimIDs, ncname)
   integer                       :: status, varid
   integer                       :: r2dgrd(2), u2dgrd(2), v2dgrd(2)
   real (kind=kind_real)         :: Aval(6)
-  character (len=120)           :: Vinfo(25)
+  character (len=120)           :: Vinfo(Natt)
   character (len=512)           :: text
 
   character (len=*),  parameter :: MyFile =                                    &
@@ -1894,7 +1894,7 @@ SUBROUTINE roms_create_ncfile_pio (ng, model, LocalPET, S, metadata)
   integer                          :: r2dgrd(3), u2dgrd(3), v2dgrd(3)
   integer                          :: r3dgrd(4), u3dgrd(4), v3dgrd(4)
   real (kind=kind_real)            :: Aval(6)
-  character (len=120)              :: Vinfo(25)
+  character (len=120)              :: Vinfo(Natt)
   character (len=256)              :: ncname
   character (len=1024)             :: Message
 
@@ -2378,7 +2378,7 @@ SUBROUTINE roms_def_info_pio (ng, model, LocalPET, pioFile, DimIDs, ncname)
 
   integer                        :: r2dgrd(2), u2dgrd(2), v2dgrd(2)
   real (kind=kind_real)          :: Aval(6)
-  character (len=120)            :: Vinfo(25)
+  character (len=120)            :: Vinfo(Natt)
   character (len=512)            :: text
 
   character (len=*),   parameter :: MyFile =                                   &

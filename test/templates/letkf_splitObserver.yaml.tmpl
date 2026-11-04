@@ -154,13 +154,14 @@ local ensemble DA:
   solver: Deterministic LETKF
 
 output:
-  add_varchange: true                            # Add fields from variable change
-  single_record: true
-  data_dir: Data/letkf/splitObserver
-  prefix: __ROMS_APP___roms
-  exp: letkf
-  type: mem
-  date: *date
+  analysis:
+    add_varchange: true                          # Add fields from variable change
+    single_record: true
+    data_dir: Data/letkf/splitObserver
+    prefix: __ROMS_APP___roms
+    exp: letkf
+    type: mem
+    date: *date
 
 test:
   reference filename: testref/letkf_splitObserver.ref

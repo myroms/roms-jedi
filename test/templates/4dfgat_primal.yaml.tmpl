@@ -143,19 +143,16 @@ variational:
           type: inc
           date: *date
 
-final:                                           # Written into output IODA files
-  diagnostics:
-    departures: oman                             # saving OBS - H(Xa) in output file
-
-output:                                          # Forecast from Analysis
-  file_policy: __OUTPUT_FILE_POLICY__
-  frequency: &frequency __OUTPUT_FREQUENCY__
-  data_frequency: *frequency
-  data_dir: Data/4dfgat/primal
-  prefix: __ROMS_APP___roms
-  exp: 4dfgat
-  type: nlm
-  date: *date
+output:
+  analysis:                                      # Forecast from Analysis
+    file_policy: __OUTPUT_FILE_POLICY__
+    frequency: &frequency __OUTPUT_FREQUENCY__
+    data_frequency: *frequency
+    data_dir: Data/4dfgat/primal
+    prefix: __ROMS_APP___roms
+    exp: 4dfgat
+    type: ana
+    date: *date
 
 test:
   reference filename: testref/4dfgat_primal.ref

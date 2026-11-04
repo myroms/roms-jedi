@@ -185,17 +185,14 @@ variational:
           type: inc
           date: *mid_date
 
-final:                                           # Written into output IODA files
-  diagnostics:
-    departures: oman                             # saving OBS - H(Xa) in output file
-
-output:                                          # Analysis (first guess plus increment)
-  single_record: true
-  data_dir: Data/3dvar/singleObs
-  prefix: wc13_roms
-  exp: 3dvar
-  type: ana
-  date: *mid_date
+output:
+  analysis:
+    single_record: true
+    data_dir: Data/3dvar/singleObs
+    prefix: wc13_roms
+    exp: 3dvar
+    type: ana
+    date: *mid_date
 
 test:
   reference filename: testref/3dvar_singleObs.ref

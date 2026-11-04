@@ -172,19 +172,14 @@ variational:
           type: inc
           date: *mid_date
 
-final:                                           # Written into output IODA files
-  diagnostics:
-    departures: oman                             # saving OBS - H(Xa) in output file
-
 output:
-  file_policy: __OUTPUT_FILE_POLICY__
-  frequency: &frequency __OUTPUT_FREQUENCY__
-  data_frequency: *frequency
-  data_dir: Data/3dvar/zeroObs
-  prefix: __ROMS_APP___roms
-  exp: 3dvar
-  type: zero_obs
-  date: *mid_date
+  analysis:
+    single_record: true
+    data_dir: Data/3dvar/zeroObs
+    prefix: __ROMS_APP___roms
+    exp: 3dvar
+    type: ana
+    date: *mid_date
 
 test:
   reference filename: testref/3dvar_zeroObs.ref

@@ -250,19 +250,16 @@ variational:
           type: inc
           date: *date
 
-final:                                             # Written into output IODA files
-  diagnostics:
-    departures: oman                               # saving OBS - H(Xa) in output file
-
 output:
-  file_policy: PT98H                               # single output file with 49 records
-  frequency: &frequency PT2H                       # write output data every 2 hours
-  data_frequency: *frequency
-  data_dir: Data/letkf/3dhyb
-  prefix: wc13_roms
-  exp: letkf_3dhyb
-  type: nlm
-  date: *date
+  analysis:                                        # Forecast from analysis
+    file_policy: PT98H                             # single output file with 49 records
+    frequency: &frequency PT2H                     # write output data every 2 hours
+    data_frequency: *frequency
+    data_dir: Data/letkf/3dhyb
+    prefix: wc13_roms
+    exp: letkf_3dhyb
+    type: ana
+    date: *date
 
 test:
   reference filename: testref/letkf_3dhyb.ref

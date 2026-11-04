@@ -172,20 +172,17 @@ variational:
           type: inc
           date: *date
 
-final:                                           # Written into output IODA files
-  diagnostics:
-    departures: oman                             # saving OBS - H(Xa) in output file
-
-output:                                          # Forecast from Analysis
-  firt: PT0S
-  frequency: &frequency __OUTPUT_FREQUENCY__
-  file_policy: __OUTPUT_FILE_POLICY__
-  data_frequency: *frequency
-  data_dir: Data/4dvar/singleObs/diffusion
-  prefix: __ROMS_APP___roms
-  exp: 4dvar
-  type: ana
-  date: *date
+output:
+  analysis:                                      # Forecast from Analysis
+    firt: PT0S
+    frequency: &frequency __OUTPUT_FREQUENCY__
+    file_policy: __OUTPUT_FILE_POLICY__
+    data_frequency: *frequency
+    data_dir: Data/4dvar/singleObs/diffusion
+    prefix: __ROMS_APP___roms
+    exp: 4dvar
+    type: ana
+    date: *date
 
 test:
   reference filename: testref/4dvar_singleObs_diffusion.ref

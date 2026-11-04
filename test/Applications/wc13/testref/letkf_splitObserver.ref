@@ -5,7 +5,7 @@ eastward_sea_water_velocity                                   Min = -4.373005351
 northward_sea_water_velocity                                  Min = -5.479762106314453e-01  Min =  2.856445190323965e-01  Mean = -6.588996520104036e-03
 sea_water_x_velocity                                          Min = -4.469712922125222e-01  Min =  4.560280272895911e-01  Mean =  2.573124697403169e-03
 sea_water_y_velocity                                          Min = -5.513833310065539e-01  Min =  3.294093026527541e-01  Mean = -6.725988600568519e-03
-sea_water_temperature                                         Min =  1.113311588764191e+00  Min =  1.880499451410002e+01  Mean =  6.373534116603804e+00
+sea_water_temperature                                         Min =  1.113311588764191e+00  Min =  1.880499451410003e+01  Mean =  6.373534116603804e+00
 sea_water_salinity                                            Min =  3.148651544846243e+01  Min =  3.468966475940142e+01  Mean =  3.393723031342336e+01
 
 Initial state for member 2:
@@ -30,7 +30,7 @@ sea_water_salinity                                            Min =  3.127445284
 
 Initial state for member 4:
   Valid time: 2004-01-03T00:00:00Z
-sea_surface_height_above_geoid                                Min = -2.658458957235401e-01  Min =  2.285941943373751e-01  Mean = -1.052708532489588e-02
+sea_surface_height_above_geoid                                Min = -2.658458957235401e-01  Min =  2.285941943373751e-01  Mean = -1.052708532489589e-02
 eastward_sea_water_velocity                                   Min = -4.373005351869918e-01  Min =  4.329664045803049e-01  Mean =  2.559831438368985e-03
 northward_sea_water_velocity                                  Min = -5.479762106314453e-01  Min =  2.856445190323965e-01  Mean = -6.588996520104036e-03
 sea_water_x_velocity                                          Min = -4.469712922125222e-01  Min =  4.560280272895911e-01  Mean =  2.573124697403169e-03
@@ -40,7 +40,7 @@ sea_water_salinity                                            Min =  3.150237075
 
 Initial state for member 5:
   Valid time: 2004-01-03T00:00:00Z
-sea_surface_height_above_geoid                                Min = -2.930573359957887e-01  Min =  2.604089141658326e-01  Mean = -1.489807764051178e-02
+sea_surface_height_above_geoid                                Min = -2.930573359957887e-01  Min =  2.604089141658326e-01  Mean = -1.489807764051177e-02
 eastward_sea_water_velocity                                   Min = -4.373005351869918e-01  Min =  4.329664045803049e-01  Mean =  2.559831438368985e-03
 northward_sea_water_velocity                                  Min = -5.479762106314453e-01  Min =  2.856445190323965e-01  Mean = -6.588996520104036e-03
 sea_water_x_velocity                                          Min = -4.469712922125222e-01  Min =  4.560280272895911e-01  Mean =  2.573124697403169e-03
@@ -60,7 +60,7 @@ sea_water_salinity                                            Min =  3.152045012
 
 Initial state for member 7:
   Valid time: 2004-01-03T00:00:00Z
-sea_surface_height_above_geoid                                Min = -2.901361734502242e-01  Min =  2.389223938267000e-01  Mean = -1.227709206290583e-02
+sea_surface_height_above_geoid                                Min = -2.901361734502242e-01  Min =  2.389223938267000e-01  Mean = -1.227709206290584e-02
 eastward_sea_water_velocity                                   Min = -4.373005351869918e-01  Min =  4.329664045803049e-01  Mean =  2.559831438368985e-03
 northward_sea_water_velocity                                  Min = -5.479762106314453e-01  Min =  2.856445190323965e-01  Mean = -6.588996520104036e-03
 sea_water_x_velocity                                          Min = -4.469712922125222e-01  Min =  4.560280272895911e-01  Mean =  2.573124697403169e-03
@@ -75,7 +75,7 @@ eastward_sea_water_velocity                                   Min = -4.373005351
 northward_sea_water_velocity                                  Min = -5.479762106314453e-01  Min =  2.856445190323965e-01  Mean = -6.588996520104036e-03
 sea_water_x_velocity                                          Min = -4.469712922125222e-01  Min =  4.560280272895911e-01  Mean =  2.573124697403169e-03
 sea_water_y_velocity                                          Min = -5.513833310065539e-01  Min =  3.294093026527541e-01  Mean = -6.725988600568519e-03
-sea_water_temperature                                         Min =  1.113311588764191e+00  Min =  1.904143277519664e+01  Mean =  6.372658229239213e+00
+sea_water_temperature                                         Min =  1.113311588764191e+00  Min =  1.904143277519663e+01  Mean =  6.372658229239213e+00
 sea_water_salinity                                            Min =  3.179995726575614e+01  Min =  3.520633001909638e+01  Mean =  3.394861889274608e+01
 
 Initial state for member 9:
@@ -95,78 +95,55 @@ eastward_sea_water_velocity                                   Min = -4.373005351
 northward_sea_water_velocity                                  Min = -5.479762106314453e-01  Min =  2.856445190323965e-01  Mean = -6.588996520104036e-03
 sea_water_x_velocity                                          Min = -4.469712922125222e-01  Min =  4.560280272895911e-01  Mean =  2.573124697403169e-03
 sea_water_y_velocity                                          Min = -5.513833310065539e-01  Min =  3.294093026527541e-01  Mean = -6.725988600568519e-03
-sea_water_temperature                                         Min =  1.113311588764191e+00  Min =  1.864529733405430e+01  Mean =  6.380716753187964e+00
+sea_water_temperature                                         Min =  1.113311588764191e+00  Min =  1.864529733405429e+01  Mean =  6.380716753187964e+00
 sea_water_salinity                                            Min =  3.146288190832464e+01  Min =  3.468966475940142e+01  Mean =  3.393940624679169e+01
 
 H(x) for member 1:
 
 SST nobs= 4952 Min=7.835998786048119e+00, Max=1.827495532288222e+01, RMS=1.355521426686958e+01
-
 ADT nobs= 1570 Min=-2.671760690306862e-01, Max=2.578829710710613e-01, RMS=1.138574404077415e-01
-
 H(x) for member 2:
 
 SST nobs= 4952 Min=7.801347023762732e+00, Max=1.820695572858048e+01, RMS=1.337780304421985e+01
-
 ADT nobs= 1570 Min=-2.775182695419341e-01, Max=2.718919975893994e-01, RMS=1.157266975726368e-01
-
 H(x) for member 3:
 
-SST nobs= 4952 Min=7.861521636226332e+00, Max=1.831534470570585e+01, RMS=1.352616622459617e+01
-
+SST nobs= 4952 Min=7.861521636226333e+00, Max=1.831534470570585e+01, RMS=1.352616622459617e+01
 ADT nobs= 1570 Min=-2.484094576089948e-01, Max=2.601092998900852e-01, RMS=1.114069116101878e-01
-
 H(x) for member 4:
 
-SST nobs= 4952 Min=7.899986617111508e+00, Max=1.862713967473751e+01, RMS=1.376600696247321e+01
-
+SST nobs= 4952 Min=7.899986617111509e+00, Max=1.862713967473751e+01, RMS=1.376600696247321e+01
 ADT nobs= 1570 Min=-2.407297127543636e-01, Max=2.437448657593036e-01, RMS=1.103727697975751e-01
-
 H(x) for member 5:
 
 SST nobs= 4952 Min=7.978597533863589e+00, Max=1.888903424079991e+01, RMS=1.375294191266371e+01
-
 ADT nobs= 1570 Min=-2.638939718690484e-01, Max=2.525328545660421e-01, RMS=1.144889868375748e-01
-
 H(x) for member 6:
 
 SST nobs= 4952 Min=7.804861479841473e+00, Max=1.879282882322222e+01, RMS=1.348898900469973e+01
-
 ADT nobs= 1570 Min=-2.577775253557496e-01, Max=2.556277794824162e-01, RMS=1.110829465030065e-01
-
 H(x) for member 7:
 
-SST nobs= 4952 Min=8.275645447753728e+00, Max=1.781746204280737e+01, RMS=1.343924541645519e+01
-
+SST nobs= 4952 Min=8.275645447753730e+00, Max=1.781746204280737e+01, RMS=1.343924541645519e+01
 ADT nobs= 1570 Min=-2.629308811917999e-01, Max=2.640502253410827e-01, RMS=1.124474540213665e-01
-
 H(x) for member 8:
 
 SST nobs= 4952 Min=6.983442845705945e+00, Max=1.863032295720403e+01, RMS=1.343502677091806e+01
-
 ADT nobs= 1570 Min=-2.578891405701674e-01, Max=2.476226109456560e-01, RMS=1.113048081392801e-01
-
 H(x) for member 9:
 
 SST nobs= 4952 Min=7.906313591320307e+00, Max=1.836791824261554e+01, RMS=1.359052493816590e+01
-
 ADT nobs= 1570 Min=-2.394475237630810e-01, Max=2.310483124827342e-01, RMS=1.134743248340999e-01
-
 H(x) for member 10:
 
 SST nobs= 4952 Min=8.473255171425746e+00, Max=1.805452378930528e+01, RMS=1.358744914421867e+01
-
 ADT nobs= 1570 Min=-2.305696366901696e-01, Max=2.597737171456452e-01, RMS=1.168647296460556e-01
-
 H(x) ensemble background mean: 
 
 SST nobs= 4952 Min=8.781814282478356e+00, Max=1.788042677956441e+01, RMS=1.353535266610956e+01
-
 ADT nobs= 1570 Min=-2.520837473336593e-01, Max=2.504442168394028e-01, RMS=1.108557419258071e-01
-
 background y - H(x): 
 
-SST nobs= 4952 Min=-1.856223733032458e+00, Max=1.946686271188824e+00, RMS=4.383115209300354e-01
-
+SST nobs= 4952 Min=-1.856223733032458e+00, Max=1.946686271188824e+00, RMS=4.383115209300353e-01
 ADT nobs= 1570 Min=-1.474304302123554e-01, Max=1.321503341261806e-01, RMS=3.282644807541815e-02
-
+ombg RMS: 3.822685888662016e-01

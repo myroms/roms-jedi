@@ -13,21 +13,47 @@
 ##                                                                             #
 ## Options:                                                                    #
 ##                                                                             #
-##   -n [M]          Run Unit Test Cases on M processes (default M=2)          #
+##   -c [mode]  Ctest running mode:                                            #
+##                                                                             #
+##                ./batch_test.sh         (default, ALL_TEST=1)                #
+##          or    ./batch_test.sh -c 1    (default, ALL_TEST=1)                #
+##                                                                             #
+##                ./batch_test.sh -c 2    (ALL_TEST=2, individually)           #
+##                                                                             #
+##   -n [M]     Run Unit Test Cases on M processes (default M=2)               #
+##                Rarelly used (ALL_TEST .ne. 1 .and. ALL_TEST .ne. 2)         # 
+##                                                                             #
+## Ctest modes:                                                                #
+##                                                                             #
+## * mode=1, ALL_TEST=1, command: 'ctest -E -V get_'           (compact mode)  #
+##           Run all tests. Check ./Testing/Temporary/LastTest.log or          #
+##                                ./Testing/Temporary/LastTestinglsFailed.log  #
+##                                                                             #
+## * mode=2, ALL_TEST=2, command: 'ctest -VV -R test_romsjedi_* -O *.txt'      #
+##           Run all test individually with respective stdout file: *.txt      #
+##                                                                             #
+## * -n [M], ALL_TEST=0, Run all test individually with the 'MPI_run' macro.   #
 ##                                                                             #
 ################################################################################
 
-ALL_TEST=1       # Run all tests. Check ./Testing/Temporary/LastTest.log or
-                 # (default)            ./Testing/Temporary/LastTestinglsFailed.log
-
-NCPUS=2          # ROMS-JEDI Unit Tests is configured to run on 2 CPUs
-
-ic=0             # Unit Tests counter
-
+ALL_TEST=1      # Default Ctest command
+NCPUS=2         # ROMS-JEDI WC13 Unit Tests is configured to run on 2 CPUs
+ic=0            # Unit Tests counter
 
 while [ $# -gt 0 ]
 do
   case "$1" in
+    -c )
+      shift
+      test=`echo $1 | grep '^[0-9]\+$'`
+      if [ "$test" != "" ]; then
+        ALL_TEST="$1"
+        shift
+      else
+        ALL_TEST=1
+      fi
+      ;;
+
     -n )
       shift
       test=`echo $1 | grep '^[0-9]\+$'`
@@ -45,6 +71,8 @@ do
       echo "$0 : Unknown option [ $1 ]"
       echo ""
       echo "Available Options:"
+      echo ""
+      echo "-c [mode]   Ctest running with mode=1 (default) or mode=2 (individually)"
       echo ""
       echo "-n [M]      Run Unit Test Cases on M processes"
       echo ""
@@ -94,58 +122,58 @@ elif [ ${ALL_TEST} -eq 2 ]; then
   cd ../                       # go back to <root_dir>/roms-jedi/build/roms-jedi
 
   ctest -VV -R romsjedi_coding_norms
-  ctest -VV -R test_romsjedi_geometry
-  ctest -VV -R test_romsjedi_geometryiterator
-  ctest -VV -R test_romsjedi_state
-  ctest -VV -R test_romsjedi_increment
-  ctest -VV -R test_romsjedi_model
-  ctest -VV -R test_romsjedi_linearmodel
-  ctest -VV -R test_romsjedi_variableChange
-  ctest -VV -R test_romsjedi_linearVariableChange
-  ctest -VV -R test_romsjedi_hofx_3d
-  ctest -VV -R test_romsjedi_hofx_4d
-  ctest -VV -R test_romsjedi_makeobs
-  ctest -VV -R test_romsjedi_makeobs_perturbed
-  ctest -VV -R test_romsjedi_diffstates
-  ctest -VV -R test_romsjedi_forecast_roms
-  ctest -VV -R test_romsjedi_bump_parameters_cor_nicas
-  ctest -VV -R test_romsjedi_bump_parameters_cor_nicas_max
-  ctest -VV -R test_romsjedi_parameters_diffusion
-  ctest -VV -R test_romsjedi_bump_loc_parameters_cor_nicas
-  ctest -VV -R test_romsjedi_bump_loc_parameters_cor_nicas_max
-  ctest -VV -R test_romsjedi_dirac_cov_nicas
-  ctest -VV -R test_romsjedi_dirac_diffusion
-  ctest -VV -R test_romsjedi_ens_perturbation
-  ctest -VV -R test_romsjedi_ens_meanandvariance
-  ctest -VV -R test_romsjedi_ens_recenter
-  ctest -VV -R test_romsjedi_ens_hofx
-  ctest -VV -R test_romsjedi_dirac_ens_cov_nicas
-  ctest -VV -R test_romsjedi_3dvar_zeroObs
-  ctest -VV -R test_romsjedi_3dvar_singleObs
-  ctest -VV -R test_romsjedi_3dfgat_singleObs
-  ctest -VV -R test_romsjedi_4dfgat_singleObs
-  ctest -VV -R test_romsjedi_3dvar_primal
-  ctest -VV -R test_romsjedi_3dvar_dual
-  ctest -VV -R test_romsjedi_3dfgat_primal
-  ctest -VV -R test_romsjedi_3dfgat_dual
-  ctest -VV -R test_romsjedi_4dfgat_primal
-  ctest -VV -R test_romsjedi_4dfgat_dual
-  ctest -VV -R test_romsjedi_4dvar_singleObs_bump
-  ctest -VV -R test_romsjedi_4dvar_singleObs_diffusion
-  ctest -VV -R test_romsjedi_4dvar_bump
-  ctest -VV -R test_romsjedi_4dvar_diffusion
-  ctest -VV -R test_romsjedi_3denvar_nofgat_primal
-  ctest -VV -R test_romsjedi_3denvar_nofgat_dual
-  ctest -VV -R test_romsjedi_3denvar_4dfgat_primal
-  ctest -VV -R test_romsjedi_3denvar_4dfgat_dual
-  ctest -VV -R test_romsjedi_3dhyb_nofgat_primal
-  ctest -VV -R test_romsjedi_3dhyb_nofgat_dual
-  ctest -VV -R test_romsjedi_3dhyb_4dfgat_primal
-  ctest -VV -R test_romsjedi_3dhyb_4dfgat_dual
-  ctest -VV -R test_romsjedi_letkf_solver
-  ctest -VV -R test_romsjedi_letkf_splitObserver
-  ctest -VV -R test_romsjedi_letkf_splitSolver
-  ctest -VV -R test_romsjedi_letkf_3dhyb
+  ctest -VV -R test_romsjedi_geometry -O test/testoutput/geometry.txt
+  ctest -VV -R test_romsjedi_geometryiterator -O test/testoutput/geometryiterator.txt
+  ctest -VV -R test_romsjedi_state -O test/testoutput/state.txt
+  ctest -VV -R test_romsjedi_increment -O test/testoutput/increment.txt
+  ctest -VV -R test_romsjedi_model -O test/testoutput/model.txt
+  ctest -VV -R test_romsjedi_linearmodel -O test/testoutput/linearmodel.txt
+  ctest -VV -R test_romsjedi_variableChange -O test/testoutput/variableChange.txt
+# ctest -VV -R test_romsjedi_linearVariableChange -O test/testoutput/linearVariableChange.txt
+  ctest -VV -R test_romsjedi_hofx_3d -O test/testoutput/hofx_3d.txt
+  ctest -VV -R test_romsjedi_hofx_4d -O test/testoutput/hofx_4d.txt
+  ctest -VV -R test_romsjedi_makeobs -O test/testoutput/makeobs.txt
+  ctest -VV -R test_romsjedi_makeobs_perturbed -O test/testoutput/makeobs_perturbed.txt
+  ctest -VV -R test_romsjedi_diffstates -O test/testoutput/diffstates.txt
+  ctest -VV -R test_romsjedi_forecast_roms -O test/testoutput/forecast_roms.txt
+  ctest -VV -R test_romsjedi_bump_parameters_cor_nicas -O test/testoutput/bump_parameters_cor_nicas.txt
+  ctest -VV -R test_romsjedi_bump_parameters_cor_nicas_max -O test/testoutput/bump_parameters_cor_nicas_max.txt
+  ctest -VV -R test_romsjedi_parameters_diffusion -O test/testoutput/parameters_diffusion.txt
+  ctest -VV -R test_romsjedi_bump_loc_parameters_cor_nicas -O test/testoutput/bump_loc_parameters_cor_nicas.txt
+  ctest -VV -R test_romsjedi_bump_loc_parameters_cor_nicas_max -O test/testoutput/bump_loc_parameters_cor_nicas_max.txt
+  ctest -VV -R test_romsjedi_dirac_cov_nicas -O test/testoutput/dirac_cov_nicas.txt
+  ctest -VV -R test_romsjedi_dirac_diffusion -O test/testoutput/dirac_diffusion.txt
+  ctest -VV -R test_romsjedi_ens_perturbation -O test/testoutput/ens_perturbation.txt
+  ctest -VV -R test_romsjedi_ens_meanandvariance -O test/testoutput/ens_meanandvariance.txt
+  ctest -VV -R test_romsjedi_ens_recenter -O test/testoutput/ens_recenter.txt
+  ctest -VV -R test_romsjedi_ens_hofx -O test/testoutput/ens_hofx.txt
+  ctest -VV -R test_romsjedi_dirac_ens_cov_nicas -O test/testoutput/dirac_ens_cov_nicas.txt
+  ctest -VV -R test_romsjedi_3dvar_zeroObs -O test/testoutput/3dvar_zeroObs.txt
+  ctest -VV -R test_romsjedi_3dvar_singleObs -O test/testoutput/3dvar_singleObs.txt
+  ctest -VV -R test_romsjedi_3dfgat_singleObs -O test/testoutput/3dfgat_singleObs.txt
+  ctest -VV -R test_romsjedi_4dfgat_singleObs -O test/testoutput/4dfgat_singleObs.txt
+  ctest -VV -R test_romsjedi_3dvar_primal -O test/testoutput/3dvar_primal.txt
+  ctest -VV -R test_romsjedi_3dvar_dual -O test/testoutput/3dvar_dual.txt
+  ctest -VV -R test_romsjedi_3dfgat_primal -O test/testoutput/3dfgat_primal.txt
+  ctest -VV -R test_romsjedi_3dfgat_dual -O test/testoutput/3dfgat_dual.txt
+  ctest -VV -R test_romsjedi_4dfgat_primal -O test/testoutput/4dfgat_primal.txt
+  ctest -VV -R test_romsjedi_4dfgat_dual -O test/testoutput/4dfgat_dual.txt
+  ctest -VV -R test_romsjedi_4dvar_singleObs_bump -O test/testoutput/4dvar_singleObs_bump.txt
+  ctest -VV -R test_romsjedi_4dvar_singleObs_diffusion -O test/testoutput/4dvar_singleObs_diffusion.txt
+  ctest -VV -R test_romsjedi_4dvar_bump -O test/testoutput/4dvar_bump.txt
+  ctest -VV -R test_romsjedi_4dvar_diffusion -O test/testoutput/4dvar_diffusion.txt
+  ctest -VV -R test_romsjedi_3denvar_nofgat_primal -O test/testoutput/3denvar_nofgat_primal.txt
+  ctest -VV -R test_romsjedi_3denvar_nofgat_dual -O test/testoutput/3denvar_nofgat_dual.txt
+  ctest -VV -R test_romsjedi_3denvar_4dfgat_primal -O test/testoutput/3denvar_4dfgat_primal.txt
+  ctest -VV -R test_romsjedi_3denvar_4dfgat_dual -O test/testoutput/3denvar_4dfgat_dual.txt
+  ctest -VV -R test_romsjedi_3dhyb_nofgat_primal -O test/testoutput/3dhyb_nofgat_primal.txt
+  ctest -VV -R test_romsjedi_3dhyb_nofgat_dual -O test/testoutput/3dhyb_nofgat_dual.txt
+  ctest -VV -R test_romsjedi_3dhyb_4dfgat_primal -O test/testoutput/3dhyb_4dfgat_primal.txt
+  ctest -VV -R test_romsjedi_3dhyb_4dfgat_dual -O test/testoutput/3dhyb_4dfgat_dual.txt
+  ctest -VV -R test_romsjedi_letkf_solver -O test/testoutput/letkf_solver.txt
+  ctest -VV -R test_romsjedi_letkf_splitObserver -O test/testoutput/letkf_splitObserver.txt
+  ctest -VV -R test_romsjedi_letkf_splitSolver -O test/testoutput/letkf_splitSolver.txt
+  ctest -VV -R test_romsjedi_letkf_3dhyb -O test/testoutput/letkf_3dhyb.txt
 
 #-------------------------------------------------------------------------------
 # Run specific Units Test on scpecified number of CPUs (use during debugging).
