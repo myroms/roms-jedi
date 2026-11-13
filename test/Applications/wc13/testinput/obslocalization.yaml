@@ -24,6 +24,7 @@ time window:
   length: P4D                                  # 4-day window ending on 2004-01-07T00:00:00Z
 
 observations:
+  obs data container: OSDF
 - obs space:
     name: 'BoxCar'
     distribution:

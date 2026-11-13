@@ -44,6 +44,7 @@ initial condition:
   - model_level_depth_at_cell_center
 
 observations:
+  obs data container: OSDF
   observers:
 
 # - obs space:

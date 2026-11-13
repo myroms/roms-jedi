@@ -105,6 +105,7 @@ cost function:
           date: *mid_date                        # date at middle of DA window
 
   observations:
+    obs data container: OSDF
     obs perturbations: false                     # default
     observers:
 

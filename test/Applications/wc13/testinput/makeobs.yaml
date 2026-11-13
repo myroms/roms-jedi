@@ -43,6 +43,7 @@ time window:
   length: *ForecastLength
 
 observations:
+  obs data container: OSDF
   observers:
 
 # - obs space:

@@ -35,6 +35,7 @@ time window:
                                                # or other smaller interval
 
 observations:
+  obs data container: OSDF
   observers:
 
 # - obs space:
