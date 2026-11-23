@@ -22,6 +22,7 @@ USE kinds,                      ONLY : kind_real
 USE atlas_module,               ONLY : atlas_fieldset
 USE datetime_mod,               ONLY : datetime, c_f_datetime
 USE fckit_configuration_module, ONLY : fckit_configuration
+USE fckit_mpi_module,           ONLY : fckit_mpi_comm
 USE oops_variables_mod
 
 USE roms_geom_mod,              ONLY : roms_geom
@@ -386,6 +387,23 @@ SUBROUTINE roms_state_change_resol_c (c_key_fld, c_key_rhs)                    &
   END IF
 
 END SUBROUTINE roms_state_change_resol_c
+
+! ------------------------------------------------------------------------------
+!> Sums ensemble fields across MPI subgroups (inter-communications of disjointed
+!> processes).
+
+SUBROUTINE roms_state_allreduce_c (c_key_self, c_comm)                         &
+                             BIND (c, name='roms_state_allreduce_f90')
+
+  integer (c_int),     intent(in) :: c_key_self
+  TYPE (c_ptr), value, intent(in) :: c_comm
+
+  TYPE (roms_state), pointer      :: self
+
+  CALL roms_state_registry%get (c_key_self, self)
+  CALL self%allreduce (fckit_mpi_comm(c_comm))
+
+END SUBROUTINE roms_state_allreduce_c
 
 ! ------------------------------------------------------------------------------
 !> Compute the number of elements in the packed (serialized) state vector.

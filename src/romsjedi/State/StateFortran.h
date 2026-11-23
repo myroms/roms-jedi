@@ -1,5 +1,5 @@
 /*
- * (C) Copyright 2020-2025 UCAR
+ * (C) Copyright 2020-2026 UCAR
  *
  * This software is licensed under the terms of the Apache Licence Version 2.0
  * which can be obtained at http://www.apache.org/licenses/LICENSE-2.0.
@@ -17,6 +17,9 @@
 
 namespace eckit {
   class Configuration;
+  namespace mpi {
+    class Comm;
+  }
 }
 
 namespace util {
@@ -103,6 +106,9 @@ namespace romsjedi {
 
     void roms_state_change_resol_f90(const F90flds &,
                                      const F90flds &);
+
+    void roms_state_allreduce_f90(const F90flds &,
+                                  const eckit::mpi::Comm *);
 
     void roms_state_serial_size_f90(const F90flds &,
                                     const F90geom &,

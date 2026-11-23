@@ -1,5 +1,5 @@
 /*
- * (C) Copyright 2017-2025 UCAR
+ * (C) Copyright 2017-2026 UCAR
  *
  * This software is licensed under the terms of the Apache Licence Version 2.0
  * which can be obtained at http://www.apache.org/licenses/LICENSE-2.0.
@@ -49,6 +49,9 @@ namespace atlas {
 
 namespace eckit {
   class Configuration;
+  namespace mpi {
+    class Comm;
+  }
 }
 
 namespace ufo {
@@ -100,6 +103,7 @@ namespace romsjedi {
             const bool check = true);
   double dot_product_with(const Increment &) const;
   void schur_product_with(const Increment &);
+  void schur_quotient_with(const Increment &);
   void random();
   void dirac(const eckit::Configuration &);
 
@@ -128,6 +132,10 @@ namespace romsjedi {
   /// Other
 
   void accumul(const double &, const State &);
+
+  /// Sums ensemble fields across MPI subgroups (inter-communications)
+  
+  void allReduceInPlace(const eckit::mpi::Comm &);
 
   /// Serialize and deserialize
 

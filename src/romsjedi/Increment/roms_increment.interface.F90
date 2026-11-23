@@ -1,4 +1,4 @@
-! (C) Copyright 2020-2025 UCAR
+! (C) Copyright 2020-2026 UCAR
 !
 ! This software is licensed under the terms of the Apache Licence Version 2.0
 ! which can be obtained at http://www.apache.org/licenses/LICENSE-2.0.
@@ -21,6 +21,7 @@ USE kinds,                      ONLY : kind_real
 USE atlas_module,               ONLY : atlas_fieldset
 USE datetime_mod,               ONLY : datetime, c_f_datetime
 USE fckit_configuration_module, ONLY : fckit_configuration
+USE fckit_mpi_module,           ONLY : fckit_mpi_comm
 USE oops_variables_mod
 USE ufo_geovals_mod_c,          ONLY : ufo_geovals_registry
 USE ufo_geovals_mod,            ONLY : ufo_geovals
@@ -184,10 +185,10 @@ SUBROUTINE roms_increment_self_add_c (c_key_self, c_key_rhs)                   &
 END SUBROUTINE roms_increment_self_add_c
 
 ! ------------------------------------------------------------------------------
-!>  Perform a Shur product between SELF and RHS increment objects.
+!>  Perform a Schur product between SELF and RHS increment objects.
 
-SUBROUTINE roms_increment_self_schur_c (c_key_self, c_key_rhs)                 &
-                                  BIND (c, name='roms_increment_self_schur_f90')
+SUBROUTINE roms_increment_schur_product_c (c_key_self, c_key_rhs)              &
+                              BIND (c, name='roms_increment_schur_product_f90')
 
   integer (c_int),    intent(in) :: c_key_self      !< Increment object pointer
   integer (c_int),    intent(in) :: c_key_rhs       !< Increment object pointer
@@ -198,9 +199,28 @@ SUBROUTINE roms_increment_self_schur_c (c_key_self, c_key_rhs)                 &
   CALL roms_increment_registry%get (c_key_self, self)
   CALL roms_increment_registry%get (c_key_rhs, rhs)
 
-  CALL self%schur (rhs)
+  CALL self%schur_product (rhs)
 
-END SUBROUTINE roms_increment_self_schur_c
+END SUBROUTINE roms_increment_schur_product_c
+
+! ------------------------------------------------------------------------------
+!>  Perform a Schur quotient between SELF and RHS increment objects.
+
+SUBROUTINE roms_increment_schur_quotient_c (c_key_self, c_key_rhs)             &
+                             BIND (c, name='roms_increment_schur_quotient_f90')
+
+  integer (c_int),    intent(in) :: c_key_self      !< Increment object pointer
+  integer (c_int),    intent(in) :: c_key_rhs       !< Increment object pointer
+
+  TYPE (roms_increment), pointer :: self
+  TYPE (roms_increment), pointer :: rhs
+
+  CALL roms_increment_registry%get (c_key_self, self)
+  CALL roms_increment_registry%get (c_key_rhs, rhs)
+
+  CALL self%schur_quotient (rhs)
+
+END SUBROUTINE roms_increment_schur_quotient_c
 
 ! ------------------------------------------------------------------------------
 !>  Subtract two set of increments (SELF - RHS).
@@ -558,6 +578,23 @@ SUBROUTINE roms_incrementnum_c (c_key_fld, nx, ny, nz, nf)                     &
   nf = SIZE(fld%fields)
 
 END SUBROUTINE roms_incrementnum_c
+
+! ------------------------------------------------------------------------------
+!> Sums ensemble fields across MPI subgroups (inter-communications of disjointed
+!> processes).
+
+SUBROUTINE roms_increment_allreduce_c (c_key_self, c_comm)                     &
+                                 BIND (c, name='roms_increment_allreduce_f90')
+
+  integer (c_int),     intent(in) :: c_key_self
+  TYPE (c_ptr), value, intent(in) :: c_comm
+
+  TYPE (roms_increment), pointer  :: self
+
+  CALL roms_increment_registry%get (c_key_self, self)
+  CALL self%allreduce (fckit_mpi_comm(c_comm))
+
+END SUBROUTINE roms_increment_allreduce_c
 
 ! ------------------------------------------------------------------------------
 !> Computes the number of elements in the packed increment vector.

@@ -128,6 +128,7 @@ TYPE, PUBLIC :: roms_fields
 
   ! Misc.
 
+  PROCEDURE :: allreduce       => roms_fields_allreduce
   PROCEDURE :: colocate        => roms_fields_colocate
   PROCEDURE :: update_fields   => roms_fields_update_fields
   PROCEDURE :: update_halos    => roms_fields_update_halos
@@ -1770,6 +1771,36 @@ SUBROUTINE roms_fields_gstats (self, nf, Gstats)
   END DO
 
 END SUBROUTINE roms_fields_gstats
+
+! ------------------------------------------------------------------------------
+!> Sums ensemble fields across MPI subgroups (inter-communications of disjointed
+!> processes).
+
+SUBROUTINE roms_fields_allreduce (self, f_comm)
+
+  CLASS (roms_fields),   intent(inout) :: self       !< Fields object
+  TYPE (fckit_mpi_comm), intent(in   ) :: f_comm     !< MPI object
+
+  integer                              :: i
+  TYPE (roms_field), pointer           :: field
+
+  DO i = 1, SIZE(self%fields)
+
+    CALL self%get (self%fields(i)%name, field)
+    CALL f_comm%allreduce (field, fckit_mpi_sum())
+
+    IF (LdebugFields) THEN
+      CALL field%stats (stats)
+      IF (my_comm%rank() .eq. 0) THEN
+        PRINT 10, field%metadata%short_name, stats(1), stats(2), INT(stats(4))
+ 10     FORMAT (2x,'- ',a,':',t15,'Min = ',1p,e22.15,',  Max = ',1p,e22.15,    &
+                ',  CheckSum = ', i0)
+      END IF
+    END IF
+
+  END DO
+
+END SUBROUTINE roms_fields_allreduce
 
 ! ------------------------------------------------------------------------------
 !> Interpolate from U- and V-points to RHO-points.

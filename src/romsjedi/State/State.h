@@ -1,5 +1,5 @@
 /*
- * (C) Copyright 2017-2025 UCAR
+ * (C) Copyright 2017-2026 UCAR
  *
  * This software is licensed under the terms of the Apache Licence Version 2.0
  * which can be obtained at http://www.apache.org/licenses/LICENSE-2.0.
@@ -38,6 +38,9 @@
 
 namespace eckit {
   class Configuration;
+  namespace mpi {
+    class Comm;
+  }
 }
 
 namespace ufo {
@@ -89,6 +92,16 @@ namespace romsjedi {
 
       void updateFields(const oops::Variables &);
 
+      /// Deallocate the fields for Vars
+      /// (other fields are unchanged)
+
+      void removeFields(const oops::Variables &);
+
+      /// Allocate zero-initialized fields for Vars
+      /// (existing fields are unchanged)
+
+      void addFields(const oops::Variables &);
+
       /// Rotations
 
       void rotate2north(const oops::Variables &,
@@ -114,6 +127,10 @@ namespace romsjedi {
 
       const util::DateTime & validTime() const;
       util::DateTime & validTime();
+
+      /// Sums ensemble fields across MPI subgroups (inter-communications)
+  
+      void allReduceInPlace(const eckit::mpi::Comm &);
 
       /// Serialize and deserialize
 

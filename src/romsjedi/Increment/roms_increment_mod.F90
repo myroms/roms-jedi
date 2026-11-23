@@ -48,16 +48,17 @@ TYPE, PUBLIC, EXTENDS(roms_fields) :: roms_increment
 
   ! Get/set a single point
 
-  PROCEDURE :: getpoint      => roms_increment_getpoint
-  PROCEDURE :: setpoint      => roms_increment_setpoint
+  PROCEDURE :: getpoint       => roms_increment_getpoint
+  PROCEDURE :: setpoint       => roms_increment_setpoint
 
   ! Operators
 
-  PROCEDURE :: dirac         => roms_increment_dirac
-  PROCEDURE :: random        => roms_increment_random
-  PROCEDURE :: schur         => roms_increment_schur
-! PROCEDURE :: convert       => roms_increment_change_resol     ! TODO
-  PROCEDURE :: zero_boundary => roms_increment_zero_boundary
+  PROCEDURE :: dirac          => roms_increment_dirac
+  PROCEDURE :: random         => roms_increment_random
+  PROCEDURE :: schur_product  => roms_increment_schur_product
+  PROCEDURE :: schur_quotient => roms_increment_schur_quotient
+! PROCEDURE :: convert        => roms_increment_change_resol     ! TODO
+  PROCEDURE :: zero_boundary  => roms_increment_zero_boundary
 
 END TYPE roms_increment
 
@@ -133,26 +134,73 @@ SUBROUTINE roms_increment_random (self)
 END SUBROUTINE roms_increment_random
 
 ! ------------------------------------------------------------------------------
-!> Perform a Shur product between two sets of increment fields.
+!> Perform a Schur product between two sets of increment fields. It multiplies
+!> two matrices of the same dimensions element by element.
+!
 
-SUBROUTINE roms_increment_schur (self, rhs)
+SUBROUTINE roms_increment_schur_product (self, rhs)
 
   CLASS (roms_increment), intent(inout) :: self       !< Increment object
   CLASS (roms_increment), intent(in   ) :: rhs        !< Increment object
 
   integer                               :: i
 
-  ! Make sure fields are same name, size, and shape
+  ! Make sure fields are same name, size, and shape.
 
   CALL self%check_congruent (rhs)
 
-  ! Compute the Shur Product
+  ! Compute the Schur Product.
 
   DO i = 1, SIZE(self%fields)
     self%fields(i)%val = self%fields(i)%val * rhs%fields(i)%val
   END DO
 
-END SUBROUTINE roms_increment_schur
+END SUBROUTINE roms_increment_schur_product
+
+
+! ------------------------------------------------------------------------------
+!> Perform a Schur quotient between two sets of increment fields. It divides
+!> two matrices of the same dimensions element by element, where finite/0 is
+!> an error and 0/0 is zero.
+!
+
+SUBROUTINE roms_increment_schur_quotient (self, rhs)
+
+  CLASS (roms_increment), intent(inout) :: self       !< Increment object
+  CLASS (roms_increment), intent(in   ) :: rhs        !< Increment object
+
+  integer                               :: i, j, k, n
+  TYPE (roms_field), pointer            :: field
+
+  ! Make sure fields are same name, size, and shape.
+
+  CALL self%check_congruent (rhs)
+
+  ! Compute the Schur Quotient.
+
+  DO n = 1, SIZE(self%fields)
+
+    field => self%fields(n)
+
+    DO j = field%bounds%JstrD, field%bounds%JendD
+      DO i = field%bounds%IstrD, field%bounds%IendD
+        IF (associated(field%mask)) THEN                    ! masking
+          IF (field%mask(i,j) < 1.0_kind_real) CYCLE
+        END IF
+
+        DO k = 1, field%N
+          IF (ABS(rhs%fields(i)%val(i,j,k) > 0.0_kind_real)) THEN
+            field%val(i,j,k) = field%val(i,j,k) / rhs%fields(n)%val(i,j,k)
+          ELSE
+            field%val(i,j,k) = 0.0_kind_real
+          END IF
+        END DO
+      END DO
+    END DO
+
+  END DO
+
+END SUBROUTINE roms_increment_schur_quotient
 
 ! ------------------------------------------------------------------------------
 !> Get increment fields values at geometry iterator points.

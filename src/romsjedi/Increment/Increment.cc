@@ -1,5 +1,5 @@
 /*
- * (C) Copyright 2017-2025 UCAR
+ * (C) Copyright 2017-2026 UCAR
  *
  * This software is licensed under the terms of the Apache Licence Version 2.0
  * which can be obtained at http://www.apache.org/licenses/LICENSE-2.0.
@@ -29,6 +29,7 @@
 
 #include "eckit/config/LocalConfiguration.h"
 #include "eckit/exception/Exceptions.h"
+#include "eckit/mpi/Comm.h"
 
 #include "oops/base/Variables.h"
 #include "oops/util/DateTime.h"
@@ -254,8 +255,15 @@ namespace romsjedi {
 // -----------------------------------------------------------------------------
 
   void Increment::schur_product_with(const Increment & dx) {
-    roms_increment_self_schur_f90(toFortran(),
-                                  dx.toFortran());
+    roms_increment_schur_product_f90(toFortran(),
+                                     dx.toFortran());
+  }
+
+// -----------------------------------------------------------------------------
+
+  void Increment::schur_quotient_with(const Increment & dx) {
+    roms_increment_schur_quotient_f90(toFortran(),
+                                      dx.toFortran());
   }
 
 // -----------------------------------------------------------------------------
@@ -433,6 +441,16 @@ namespace romsjedi {
 // -----------------------------------------------------------------------------
 
   void Increment::updateTime(const util::Duration & dt) {time_ += dt;}
+
+// -----------------------------------------------------------------------------
+
+  void Increment::allReduceInPlace(const eckit::mpi::Comm & commEns) {
+    if (commEns.size() <= 1) {
+      return;
+    }
+    roms_increment_allreduce_f90(toFortran(),
+                                 &commEns);
+  }
 
 // -----------------------------------------------------------------------------
 

@@ -16,6 +16,7 @@
 
 #include "eckit/config/LocalConfiguration.h"
 #include "eckit/exception/Exceptions.h"
+#include "eckit/mpi/Comm.h"
 
 #include "oops/base/Variables.h"
 #include "oops/util/DateTime.h"
@@ -148,7 +149,7 @@ namespace romsjedi {
   }
 
 // -----------------------------------------------------------------------------
-/// Add or remove fields
+/// Add or remove fields.
 // -----------------------------------------------------------------------------
 
   void State::updateFields(const oops::Variables & Vars) {
@@ -160,6 +161,38 @@ namespace romsjedi {
     roms_state_update_fields_f90(toFortran(),
                                  vars_);
     Log::trace() << classname() << ":updateFields done"
+                 << std::endl;
+  }
+
+// -----------------------------------------------------------------------------
+/// Deallocate the fields for Vars. Other fields are unchanged.
+// -----------------------------------------------------------------------------
+
+  void State::removeFields(const oops::Variables & Vars) {
+    oops::Variables newvars(Vars_);
+    Log::trace() << classname() << ":removeFields starting"
+                 << std::endl;
+    Log::debug() << classname() << ":removeFields Variables to process: "
+                 << Vars << std::endl;
+    newvars -= Vars;
+    updateFields(newvars);
+    Log::trace() << classname() << ":removeFields done"
+                 << std::endl;
+  }
+
+// -----------------------------------------------------------------------------
+/// Allocate and zero-initialize fields for Vars. Existing fields are unchanged.
+// -----------------------------------------------------------------------------
+
+  void State::addFields(const oops::Variables & Vars) {
+    oops::Variables newvars(Vars_);
+    Log::trace() << classname() << ":addFields starting"
+                 << std::endl;
+    Log::debug() << classname() << ":addFields Variables to process: "
+                 << Vars << std::endl;
+    newvars += Vars;
+    updateFields(newvars);
+    Log::trace() << classname() << ":removeFields done"
                  << std::endl;
   }
 
@@ -263,6 +296,16 @@ namespace romsjedi {
          << "  Mean = " << std::right << std::setw(22) << zstat[4*jj+2]
          << std::endl;
     }
+  }
+
+// -----------------------------------------------------------------------------
+
+  void State::allReduceInPlace(const eckit::mpi::Comm & commEns) {
+    if (commEns.size() <= 1) {
+      return;
+    }
+    roms_state_allreduce_f90(toFortran(),
+                             &commEns);
   }
 
 // -----------------------------------------------------------------------------
