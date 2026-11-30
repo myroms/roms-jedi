@@ -54,6 +54,8 @@ namespace romsjedi {
     typedef romsjedi::NormGradient         NormGradient;
     typedef romsjedi::State                State;
     typedef romsjedi::VariableChange       VariableChange;
+
+    static void registerNorms() {}
   };
 
 }  // namespace romsjedi

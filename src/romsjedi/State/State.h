@@ -129,7 +129,7 @@ namespace romsjedi {
       util::DateTime & validTime();
 
       /// Sums ensemble fields across MPI subgroups (inter-communications)
-  
+
       void allReduceInPlace(const eckit::mpi::Comm &);
 
       /// Serialize and deserialize

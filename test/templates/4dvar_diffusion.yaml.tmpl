@@ -88,6 +88,8 @@ cost function:
             filepath: __PATH_UVEL_HCOR__
           vertical:
             levels: __NLEVELS__
+            method: implicit
+            iterations: 4
             filepath: __PATH_UVEL_VCOR__
 
         - variables:
@@ -97,6 +99,8 @@ cost function:
             filepath: __PATH_VVEL_HCOR__
           vertical:
             levels: __NLEVELS__
+            method: implicit
+            iterations: 4
             filepath: __PATH_VVEL_VCOR__
 
         - variables:
@@ -105,6 +109,7 @@ cost function:
           horizontal:
             filepath: __PATH_TEMP_HCOR__
           vertical:
+            method: implicit
             levels: __NLEVELS__
             filepath: __PATH_TEMP_VCOR__
 
@@ -115,6 +120,8 @@ cost function:
             filepath: __PATH_SALT_HCOR__
           vertical:
             levels: __NLEVELS__
+            method: implicit
+            iterations: 4
             filepath: __PATH_SALT_VCOR__
 
     saber outer blocks:

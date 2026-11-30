@@ -1,18 +1,38 @@
 # ROMS GitHub Change Log Summary
 | Hash | Date | Description |
 |:-------|:-----|:------------|
-| **0c0e226** | 2026-11-23 | Adds new interfaces to State and Increment in support of ensemble Kalman filters (#131) |
-| **e21cd6d** | 2026-11-13 | Added OSDF container in the YAML observation block (#127) |
-| **fd02e62** | 2026-11-04 | New output YAML structure (#128) |
-| **f199871** | 2026-08-31 | Refactoring Local Pointers (#126) |
-| **223ad73** | 2026-06-25 | Implicit vertical diffusion Operator (#125) |
-| **a853a4a** | 2026-02-05 | Adding Change Logs (#124) |
-| **688fbd1** | 2026-02-02 | Updating for Stack-Spack 2.0 with LLVM Compilers (#123) |
-| **cc7c376** | 2026-01-29 | Generic Applications (#121) |
-| **cbd5528** | 2026-01-29 | Removing ObsError factory and inheritance from AnalyticInit (#122) |
-| **be8ab7a** | 2025-11-25 | Generic Observation Block Template for H(x) Unit Test Cases (#119) |
-| **82c1a77** | 2025-11-25 | Feature/rework local interpolator interface (#120) |
-| **14008f2** | 2025-11-10 | Remove level for 2d variables (#104) |
+| **d166617** | 2026-11-30 | Correcting minor bugs and typos (#133) |
+| **92f8ecb** | 2025-06-25 | Updating Informations and Instrutions |
+| **4dc4fbe** | 2026-11-25 | Added Git Log Change Summary markdown file (#132) |
+| **beff5c5** | 2026-11-23 | Adds new interfaces to State and Increment in support of ensemble Kalman filters (#131) |
+| **e787a4f** | 2026-11-13 | Added OSDF container in the YAML observation block (#127) |
+| **00da7cc** | 2026-02-05 | Adding Change Logs (#124) |
+| **0e9b501** | 2025-06-25 | Updating Informations and Instrutions |
+| **04237ef** | 2026-11-04 | New output YAML structure (#128) |
+| **4c64510** | 2026-02-05 | Adding Change Logs (#124) |
+| **8929e9e** | 2025-06-25 | Updating Informations and Instrutions |
+| **0c84c43** | 2026-08-31 | Refactoring Local Pointers (#126) |
+| **dd4e16a** | 2026-02-05 | Adding Change Logs (#124) |
+| **d9b3d91** | 2025-06-25 | Updating Informations and Instrutions |
+| **8146d7e** | 2026-06-25 | Implicit vertical diffusion Operator (#125) |
+| **3f56ad5** | 2026-02-05 | Adding Change Logs (#124) |
+| **8b0d52b** | 2025-06-25 | Updating bundle CMake and information |
+| **1bd739b** | 2026-02-05 | Adding Change Logs (#124) |
+| **2b9ae77** | 2026-02-02 | Updating for Stack-Spack 2.0 with LLVM Compilers (#123) |
+| **c1e13f4** | 2026-01-29 | Generic Applications (#121) |
+| **7160992** | 2026-01-29 | Removing ObsError factory and inheritance from AnalyticInit (#122) |
+| **9915485** | 2025-11-25 | Generic Observation Block Template for H(x) Unit Test Cases (#119) |
+| **ea37c93** | 2025-11-25 | Feature/rework local interpolator interface (#120) |
+| **929ffbc** | 2025-11-10 | Remove level for 2d variables (#104) |
+| **321b7e2** | 2025-10-14 | Insane github behavior during merging |
+| **f71d100** | 2025-10-14 | Removed problematic jedi_config scripts |
+| **8e8e9d4** | 2025-10-13 | Merged jedi_config scripts |
+| **ccb3fac** | 2025-09-15 | Updated ROMS-JEDI configuration scripts (#113) |
+| **011bd3e** | 2025-10-12 | Restored missing scripts |
+| **ab11926** | 2025-09-15 | Updated ROMS-JEDI configuration scripts (#113) |
+| **5efeb20** | 2025-06-27 | Adding PR template |
+| **2077456** | 2025-06-25 | Updating Informations and Instrutions |
+| **f4e2b52** | 2025-06-25 | Updating bundle CMake and information |
 | **889c2d0** | 2025-10-14 | Bugfix for Fortran ATLAS FieldSet objects finalization (#118) |
 | **020c12b** | 2025-10-13 | Enhanced template2yaml Perl script (#116) |
 | **4ad4bb9** | 2025-10-12 | Generic Unit Test generiation of input YAML files from templates (#115) |

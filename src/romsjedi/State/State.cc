@@ -152,12 +152,12 @@ namespace romsjedi {
 /// Add or remove fields.
 // -----------------------------------------------------------------------------
 
-  void State::updateFields(const oops::Variables & Vars) {
-    vars_ = Vars;
+  void State::updateFields(const oops::Variables & vars) {
+    vars_ = vars;
     Log::trace() << classname() << ":updateFields starting"
                  << std::endl;
     Log::debug() << classname() << ":updateFields Variables to process: "
-                 << Vars << std::endl;
+                 << vars << std::endl;
     roms_state_update_fields_f90(toFortran(),
                                  vars_);
     Log::trace() << classname() << ":updateFields done"
@@ -168,13 +168,13 @@ namespace romsjedi {
 /// Deallocate the fields for Vars. Other fields are unchanged.
 // -----------------------------------------------------------------------------
 
-  void State::removeFields(const oops::Variables & Vars) {
-    oops::Variables newvars(Vars_);
+  void State::removeFields(const oops::Variables & vars) {
+    oops::Variables newvars(vars_);
     Log::trace() << classname() << ":removeFields starting"
                  << std::endl;
     Log::debug() << classname() << ":removeFields Variables to process: "
-                 << Vars << std::endl;
-    newvars -= Vars;
+                 << vars << std::endl;
+    newvars -= vars;
     updateFields(newvars);
     Log::trace() << classname() << ":removeFields done"
                  << std::endl;
@@ -184,13 +184,13 @@ namespace romsjedi {
 /// Allocate and zero-initialize fields for Vars. Existing fields are unchanged.
 // -----------------------------------------------------------------------------
 
-  void State::addFields(const oops::Variables & Vars) {
-    oops::Variables newvars(Vars_);
+  void State::addFields(const oops::Variables & vars) {
+    oops::Variables newvars(vars_);
     Log::trace() << classname() << ":addFields starting"
                  << std::endl;
     Log::debug() << classname() << ":addFields Variables to process: "
-                 << Vars << std::endl;
-    newvars += Vars;
+                 << vars << std::endl;
+    newvars += vars;
     updateFields(newvars);
     Log::trace() << classname() << ":removeFields done"
                  << std::endl;

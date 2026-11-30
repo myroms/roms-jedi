@@ -134,7 +134,7 @@ namespace romsjedi {
   void accumul(const double &, const State &);
 
   /// Sums ensemble fields across MPI subgroups (inter-communications)
-  
+
   void allReduceInPlace(const eckit::mpi::Comm &);
 
   /// Serialize and deserialize

@@ -8,6 +8,12 @@ geometry:
 
 state test:
   date: &date 2004-01-03T00:00:00Z
+  skip allreduce test: true                    # roms_geom_mod.F90 binds processes to a
+                                               # single communicator MyComm when calling
+                                               # ROMS_initializeP1. Thus, allReduceInPlace
+                                               # cannot built its ensemble member geometry
+                                               # in this test because requires a split MPI
+                                               # communicator for each member.
 
   statefile:                                   # Reads an existing state NetCDF file
     date: *date

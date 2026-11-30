@@ -328,11 +328,11 @@ namespace romsjedi {
 
 // -----------------------------------------------------------------------------
 
-  void Increment::updateFields(const oops::Variables & Vars) {
-    vars_ = Vars;
+  void Increment::updateFields(const oops::Variables & vars) {
+    vars_ = vars;
     Log::trace() << classname() << ":updateFields starting"
                  << std::endl;
-    Log::debug() << classname() << " Vars in: " << Vars
+    Log::debug() << classname() << " Vars in: " << vars
                  << std::endl;
     roms_increment_update_fields_f90(toFortran(),
                                      vars_);

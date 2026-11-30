@@ -157,17 +157,15 @@ SUBROUTINE roms_increment_schur_product (self, rhs)
 
 END SUBROUTINE roms_increment_schur_product
 
-
 ! ------------------------------------------------------------------------------
 !> Perform a Schur quotient between two sets of increment fields. It divides
 !> two matrices of the same dimensions element by element, where finite/0 is
 !> an error and 0/0 is zero.
-!
 
 SUBROUTINE roms_increment_schur_quotient (self, rhs)
 
-  CLASS (roms_increment), intent(inout) :: self       !< Increment object
-  CLASS (roms_increment), intent(in   ) :: rhs        !< Increment object
+  CLASS (roms_increment), target, intent(inout) :: self  !< Increment object
+  CLASS (roms_increment),         intent(in   ) :: rhs   !< Increment object
 
   integer                               :: i, j, k, n
   TYPE (roms_field), pointer            :: field
@@ -189,7 +187,7 @@ SUBROUTINE roms_increment_schur_quotient (self, rhs)
         END IF
 
         DO k = 1, field%N
-          IF (ABS(rhs%fields(i)%val(i,j,k) > 0.0_kind_real)) THEN
+          IF (ABS(rhs%fields(n)%val(i,j,k) > 0.0_kind_real)) THEN
             field%val(i,j,k) = field%val(i,j,k) / rhs%fields(n)%val(i,j,k)
           ELSE
             field%val(i,j,k) = 0.0_kind_real

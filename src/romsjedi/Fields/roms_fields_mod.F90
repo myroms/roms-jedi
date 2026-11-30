@@ -1773,8 +1773,10 @@ SUBROUTINE roms_fields_gstats (self, nf, Gstats)
 END SUBROUTINE roms_fields_gstats
 
 ! ------------------------------------------------------------------------------
-!> Sums ensemble fields across MPI subgroups (inter-communications of disjointed
-!> processes).
+!> Sums ensemble fields in place across MPI subgroups (inter-communications of
+!> disjointed processes). Every task in f_comm holds an ensemble member with
+!> with the same parallel domain decomposition.
+!> It is used to compute ensemble mean.
 
 SUBROUTINE roms_fields_allreduce (self, f_comm)
 
@@ -1782,12 +1784,13 @@ SUBROUTINE roms_fields_allreduce (self, f_comm)
   TYPE (fckit_mpi_comm), intent(in   ) :: f_comm     !< MPI object
 
   integer                              :: i
+  real (kind=kind_real)                :: stats(4)
   TYPE (roms_field), pointer           :: field
 
   DO i = 1, SIZE(self%fields)
 
     CALL self%get (self%fields(i)%name, field)
-    CALL f_comm%allreduce (field, fckit_mpi_sum())
+    CALL f_comm%allreduce (field%val, fckit_mpi_sum())
 
     IF (LdebugFields) THEN
       CALL field%stats (stats)
