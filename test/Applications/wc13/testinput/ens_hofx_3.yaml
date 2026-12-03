@@ -14,7 +14,7 @@ time window:
   length: *ForecastLength
 
 model:
-  name: NLROMS
+  name: NLroms
   tstep: PT1800S                               # WC13 has a 30 minutes timestep
   simulation length: *ForecastLength
 

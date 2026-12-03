@@ -1,5 +1,5 @@
 /*
- * (C) Copyright 2017-2025 UCAR
+ * (C) Copyright 2017-2026 UCAR
  *
  * This software is licensed under the terms of the Apache Licence Version 2.0
  * which can be obtained at http://www.apache.org/licenses/LICENSE-2.0.
@@ -50,8 +50,8 @@ namespace romsjedi {
   class LMroms : public util::Printable,
                  private util::ObjectCounter<LMroms> {
    public:
-    static const std::string classname() {return "romsjedi::LMROMS";}
-    static std::vector<std::string> names() {return {"LMROMS"};}
+    static const std::string classname() {return "romsjedi::LMroms";}
+    static std::vector<std::string> names() {return {"LMroms"};}
 
   // Constructor/destructor
 

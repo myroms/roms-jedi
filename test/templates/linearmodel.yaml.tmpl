@@ -37,7 +37,7 @@ roms state: &roms_state
 - vertical_diffusion_coefficient_of_salinity_in_sea_water
 
 model:
-  name: NLROMS
+  name: NLroms
   tstep: &TimeStep __ROMS_TIMESTEP__
   simulation length: *ForecastLength
   model variables: *roms_state
@@ -74,7 +74,7 @@ linear model test:
   tolerance zero length forecast: 1e+2         # Since initial increment is modified (see NOTES)
 
 linear model:
-  name: LMROMS
+  name: LMroms
   date: *date
   tstep: *TimeStep
   simulation length: *ForecastLength

@@ -502,7 +502,7 @@ SUBROUTINE jedi2roms_state (ng, kernel, Tindex2d, Tindex3d, state, geom,       &
   END IF
 #endif
 
-  ! Load NLROMS state into JEDI state object.
+  ! Load NLroms state into JEDI state object.
 
   ROMS_KERNEL : IF (kernel .eq. iNLM) THEN
 
@@ -667,7 +667,7 @@ SUBROUTINE roms2jedi_state (ng, kernel, Tindex2d, Tindex3d, state, geom,       &
   END IF
 #endif
 
-  ! Load NLROMS state into JEDI state object.
+  ! Load NLroms state into JEDI state object.
 
   ROMS_KERNEL : IF (kernel .eq. iNLM) THEN
 

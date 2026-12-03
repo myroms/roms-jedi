@@ -1,5 +1,5 @@
 /*
- * (C) Copyright 2019-2025 UCAR
+ * (C) Copyright 2019-2026 UCAR
  *
  * This software is licensed under the terms of the Apache Licence Version 2.0
  * which can be obtained at http://www.apache.org/licenses/LICENSE-2.0.
@@ -19,7 +19,6 @@
 #include "romsjedi/Increment/Increment.h"
 #include "romsjedi/LinearModel/LinearModel.h"
 #include "romsjedi/LinearVariableChange/LinearVariableChange.h"
-#include "romsjedi/Model/Model.h"
 #include "romsjedi/ModelBias/ModelBias.h"
 #include "romsjedi/ModelBias/ModelBiasCovariance.h"
 #include "romsjedi/ModelBias/ModelBiasIncrement.h"
@@ -46,7 +45,6 @@ namespace romsjedi {
     typedef romsjedi::Increment            Increment;
     typedef romsjedi::LMroms               LinearModel;
     typedef romsjedi::LinearVariableChange LinearVariableChange;
-    typedef romsjedi::NLroms               Model;
     typedef romsjedi::ModelBias            ModelAuxControl;
     typedef romsjedi::ModelBiasCovariance  ModelAuxCovariance;
     typedef romsjedi::ModelBiasIncrement   ModelAuxIncrement;
@@ -55,6 +53,7 @@ namespace romsjedi {
     typedef romsjedi::State                State;
     typedef romsjedi::VariableChange       VariableChange;
 
+    static void registerModels();
     static void registerNorms() {}
   };
 

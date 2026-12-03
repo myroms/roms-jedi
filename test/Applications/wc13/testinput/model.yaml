@@ -15,7 +15,7 @@ model test:
   test reforecast: false
 
 model:
-  name: NLROMS
+  name: NLroms
   tstep: PT1800S
   simulation length: *ForecastLength
 

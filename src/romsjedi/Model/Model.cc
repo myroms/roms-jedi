@@ -1,11 +1,11 @@
 /*
- * (C) Copyright 2019-2025 UCAR
+ * (C) Copyright 2019-2026 UCAR
  *
  * This software is licensed under the terms of the Apache Licence Version 2.0
  * which can be obtained at http://www.apache.org/licenses/LICENSE-2.0.
  *
  *!
- * \brief   Integrates ROMS nonlinear model (NLM) kernel: NLROMS
+ * \brief   Integrates ROMS nonlinear model (NLM) kernel: NLroms
  *
  * \details These routines creates/destroy, initialize, step, and finalize
  *          ROMS NLM kernel objects to run a particular JEDI application.

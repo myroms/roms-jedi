@@ -52,7 +52,7 @@ cost function:
     ng: 1                                        # ROMS nested grid number
 
   model:
-    name: NLROMS
+    name: NLroms
     model variables: *roms_state
     simulation length: *ForecastLength
     tstep: *TimeStep
@@ -200,7 +200,7 @@ variational:
       tlm taylor test: false
     geometry: *geom
     linear model:
-      name: LMROMS
+      name: LMroms
       date: *date
       simulation length: *ForecastLength
       lm variables: *roms_analysis

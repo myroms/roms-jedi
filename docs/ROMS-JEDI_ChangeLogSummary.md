@@ -1,7 +1,8 @@
 # ROMS GitHub Change Log Summary
 | Hash | Date | Description |
 |:-------|:-----|:------------|
-| **d166617** | 2026-11-30 | Correcting minor bugs and typos (#133) |
+| **11b6596** | 2026-12-03 | Register model instead of using Trait (#130) |
+| **1f4dfda** | 2026-11-30 | Merging latest JCSDA develop into public |
 | **92f8ecb** | 2025-06-25 | Updating Informations and Instrutions |
 | **4dc4fbe** | 2026-11-25 | Added Git Log Change Summary markdown file (#132) |
 | **beff5c5** | 2026-11-23 | Adds new interfaces to State and Increment in support of ensemble Kalman filters (#131) |
