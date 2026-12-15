@@ -26,11 +26,11 @@ _obs distribution: &ObsSpaceDistribution
 _hor obs localization: &HorizontalObsLoc
   localization method: Horizontal Gaspari-Cohn
 # localization method: Heaviside
-  lengthscale: 219.09e+3
+  lengthscale: 109.5445e+3
 
 _conventional vertical localization: &DepthVertObsLoc
   localization method: Vertical localization
-  vertical lengthscale: 109.54
+  vertical lengthscale: 54.7723
   ioda vertical coordinate: depth
   ioda vertical coordinate group: MetaData
   localization function: Gaspari Cohn

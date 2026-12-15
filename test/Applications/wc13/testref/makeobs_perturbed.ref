@@ -11,32 +11,24 @@ model_level_depth_at_cell_center                              Min = -4.947840267
 
 Final state: 
   Valid time: 2004-01-07T00:00:00Z
-sea_surface_height_above_geoid                                Min = -2.566403846823119e-01  Min =  2.416397128748487e-01  Mean = -3.037941323636344e-03
-eastward_sea_water_velocity                                   Min = -4.218046699939698e-01  Min =  5.375847285730379e-01  Mean =  8.358657835992855e-03
-northward_sea_water_velocity                                  Min = -3.984257928530235e-01  Min =  8.823352397992096e-01  Mean =  3.432234166133779e-03
-sea_water_x_velocity                                          Min = -4.311691001987066e-01  Min =  5.434545988273047e-01  Mean =  8.451070289921021e-03
-sea_water_y_velocity                                          Min = -4.251125112658311e-01  Min =  9.828322943737319e-01  Mean =  3.425830376457521e-03
-sea_water_temperature                                         Min =  1.113297358155251e+00  Min =  1.831443182471020e+01  Mean =  6.352316089945941e+00
-sea_water_salinity                                            Min =  3.189865809164412e+01  Min =  3.468966376403642e+01  Mean =  3.394008902387036e+01
-model_level_depth_at_cell_center                              Min = -4.947837613262129e+03  Min = -2.176698649012977e-01  Mean = -1.072649960720385e+03
+sea_surface_height_above_geoid                                Min = -2.566403846821495e-01  Min =  2.416397128748746e-01  Mean = -3.037941323628959e-03
+eastward_sea_water_velocity                                   Min = -4.218046699940358e-01  Min =  5.375847285727002e-01  Mean =  8.358657835988284e-03
+northward_sea_water_velocity                                  Min = -3.984257928528893e-01  Min =  8.823352398003618e-01  Mean =  3.432234166127294e-03
+sea_water_x_velocity                                          Min = -4.311691001975101e-01  Min =  5.434545988270382e-01  Mean =  8.451070289916058e-03
+sea_water_y_velocity                                          Min = -4.251125112662573e-01  Min =  9.828322943565686e-01  Mean =  3.425830376450651e-03
+sea_water_temperature                                         Min =  1.113297358155251e+00  Min =  1.831443182471020e+01  Mean =  6.352316089945782e+00
+sea_water_salinity                                            Min =  3.189865809164412e+01  Min =  3.468966376403642e+01  Mean =  3.394008902387038e+01
+model_level_depth_at_cell_center                              Min = -4.947837613262130e+03  Min = -2.176698649108086e-01  Mean = -1.072649960720385e+03
 
 H(x): 
-InsituTemperature nobs= 168 Min=1.992335962723154e+00, Max=1.491502310434814e+01, RMS=9.813374455684885e+00
-
-InsituSalinity nobs= 125 Min=3.235744796923642e+01, Max=3.458611256892507e+01, RMS=3.363490665142857e+01
-
-SST nobs= 4952 Min=8.094902798940350e+00, Max=1.771511000694406e+01, RMS=1.334308410143976e+01
-
-ADT nobs= 1570 Min=-2.399711931917691e-01, Max=2.389266666969635e-01, RMS=1.030716713550841e-01
-
+InsituTemperature nobs= 168 Min=1.992335962723217e+00, Max=1.491502310434811e+01, RMS=9.813374455684945e+00
+InsituSalinity nobs= 125 Min=3.235744796923642e+01, Max=3.458611256892507e+01, RMS=3.363490665142856e+01
+SST nobs= 4952 Min=8.094902798817584e+00, Max=1.771511000694408e+01, RMS=1.334308410143979e+01
+ADT nobs= 1570 Min=-2.399711931916286e-01, Max=2.389266666971797e-01, RMS=1.030716713550815e-01
 End H(x)
 Perturbed H(x): 
-InsituTemperature nobs= 168 Min=2.042232348747769e+00, Max=1.491833726251545e+01, RMS=9.798178923005407e+00
-
-InsituSalinity nobs= 125 Min=3.235335146493545e+01, Max=3.458612968541616e+01, RMS=3.362421548133968e+01
-
-SST nobs= 4952 Min=7.489407983195009e+00, Max=1.843177114476219e+01, RMS=1.335190907933584e+01
-
-ADT nobs= 1570 Min=-2.580607975726154e-01, Max=2.689335761008512e-01, RMS=1.046504338702129e-01
-
+InsituTemperature nobs= 168 Min=2.042232348747836e+00, Max=1.491833726251541e+01, RMS=9.798178923005466e+00
+InsituSalinity nobs= 125 Min=3.235335146493544e+01, Max=3.458612968541616e+01, RMS=3.362421548133967e+01
+SST nobs= 4952 Min=7.489407983194934e+00, Max=1.843177114476212e+01, RMS=1.335190907933588e+01
+ADT nobs= 1570 Min=-2.580607975724749e-01, Max=2.689335761011060e-01, RMS=1.046504338702126e-01
 End Perturbed H(x)

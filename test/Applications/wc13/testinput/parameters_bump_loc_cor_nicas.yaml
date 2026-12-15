@@ -29,9 +29,19 @@ background:
   - sea_water_salinity
 
 # In SABER, by default, all the length scales are defined as the half-witdh
-# Gaspari-Cohn (1999) support radius, c/2. The relationship with the Daley (1991)
-# correlation Gaussian length, L, is:  L = SQRT(0.3) * c/2   and
-#                                      c = 2 * L / SQRT(0.3)
+# Gaspari-Cohn (1999) support radius, c. The total support radius is 2c. The
+# function drops smoothly from 1 at zero distance to exact zero at a distance
+# of r = 2c. Because the function vanishes at 2c, the parameter c is called
+# the half-width (or half-support) radius.
+#
+# The relationship with the Daley (1991) correlation Gaussian length, L, is:
+# c = SQRT(10/3) * L and  L = SQRT(0.3) * c for isotropic correlations.
+#
+# Given the maximum grid spacings of dx = 32 km and dy = 37 km, the WC13
+# application is too coarse for BUMP/NICAS subsampling to a coarser grid.
+# Consequently, the minimum half-width support radius is c ~ 109.5 km
+# (L = 60 km), corresponding to an effective horizontal resolution of
+# [c/avg(dx,dy)] = 3.16.
 
 background error:
   covariance model: SABER
@@ -65,21 +75,20 @@ background error:
         do not cross mask boundaries: true
       nicas:
         interpolation in global file: false
-#       resolution: 6.0                               # NICAS subgrid resolution
-        resolution: 10.0                              # NICAS subgrid resolution (smoother)
+#       resolution: 6                                 # NICAS subgrid resolution
+        resolution: 10                                # NICAS subgrid resolution (smoother)
         explicit length-scales: true
         horizontal length-scale:
         - groups:
           - common
-#         value: 146.06e+3                            # L = 40e3 m
-#         value: 182.57e+3                            # L = 50e3 m
-          value: 219.09e+3                            # L = 60e3 m
-#         value: 292.12e+3                            # L = 80e3 m
+          value: 109.5445e+3                          # L = 60e3 m
+#         value: 127.8019e+3                          # L = 70e3 m
+#         value: 146.0593e+3                          # L = 80e3 m
         vertical length-scale:
         - groups:
           - common
-          value: 109.54                               # L = 30 m
-#         value: 219.09                               # L = 60 m
+          value: 54.7723                              # L = 30 m
+#         value: 73.0297                              # L = 40 m
 
       grids:
       - model:

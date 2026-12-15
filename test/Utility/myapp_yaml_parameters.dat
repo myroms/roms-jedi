@@ -128,20 +128,26 @@ __TS_SINGLE_OBS__              Data/myapp/obs/myapp_TS_single_obs_yyyymmdd.nc4
 # Static horizontal and vertical correlations (m) for background error
 # covariance modeling using BUMP/NICAS and hybrid weights.
 #
-# In SABER, by default, all the length scales are defined as the half-witdh
-# Gaspari-Cohn (1999) support radius, c/2. The relationship with the Daley (1991)
-# correlation Gaussian length, L, is:  L = SQRT(0.3) * c/2   and
-#                                      c = 2 * L / SQRT(0.3)
+# In SABER, all correlation function length scales, C(d), are defined by the
+# Gaspari-Cohn (1999) support radius, c, by default. The total support radius
+# is 2c. The function equals 1 at zero distance, C(d=0)=1, decreases smoothly
+# as distance increases, and reaches zero at d=2c, C(d=2c)=0. Therefore, c 
+# represents the half-width, or half-support, radius.
+#
+# For isotropic correlations, the relationship between c and the Daley (1991)
+# Gaussian correlation length, L, is:
+#                                     c = SQRT(10/3) * L
+#                                     L = SQRT(0.3) * c
 
-__STATIC_B_HCORRELATION_SSH__   219.09e+3
-__STATIC_B_HCORRELATION_UVOCN__ 219.09e+3
-__STATIC_B_HCORRELATION_TOCN__  219.09e+3
-__STATIC_B_HCORRELATION_SOCN__  219.09e+3
+__STATIC_B_HCORRELATION_SSH__   109.5445e+3
+__STATIC_B_HCORRELATION_UVOCN__ 109.5445e+3
+__STATIC_B_HCORRELATION_TOCN__  109.5445e+3
+__STATIC_B_HCORRELATION_SOCN__  109.5445e+3
 
 __STATIC_B_VCORRELATION_SSH__   5000
-__STATIC_B_VCORRELATION_UVOCN__ 109.54
-__STATIC_B_VCORRELATION_TOCN__  109.54
-__STATIC_B_VCORRELATION_SOCN__  109.54
+__STATIC_B_VCORRELATION_UVOCN__ 54.7723
+__STATIC_B_VCORRELATION_TOCN__  54.7723
+__STATIC_B_VCORRELATION_SOCN__  54.7723
 
 __STATIC_B_WEIGHT__             0.4
 __ENSEMBLE_WEIGHT__             0.6
@@ -191,8 +197,8 @@ __NLEVELS__         30
 # Ensemble horizontal and vertical correlations for localization.
 # (half-witdh Gaspari-Cohn support radius scales)
 
-__LOCALIZATION_HCORRELATION__  219.09e+3
-__LOCALIZATION_VCORRELATION__  109.54
+__LOCALIZATION_HCORRELATION__  109.5445e+3
+__LOCALIZATION_VCORRELATION__  54.7723
 
 # LETKF observation distribution parameter.
 

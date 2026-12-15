@@ -28,10 +28,16 @@ background:
   - sea_water_temperature
   - sea_water_salinity
 
-# In SABER, by default, all the length scales are defined as the half-witdh
-# Gaspari-Cohn (1999) support radius, c/2. The relationship with the Daley (1991)
-# correlation Gaussian length, L, is:  L = SQRT(0.3) * c/2   and
-#                                      c = 2 * L / SQRT(0.3)
+# In SABER, all correlation function length scales, C(d), are defined by the
+# Gaspari-Cohn (1999) support radius, c, by default. The total support radius
+# is 2c. The function equals 1 at zero distance, C(d=0)=1, decreases smoothly
+# as distance increases, and reaches zero at d=2c, C(d=2c)=0. Therefore, c 
+# represents the half-width, or half-support, radius.
+#
+# For isotropic correlations, the relationship between c and the Daley (1991)
+# Gaussian correlation length, L, is:
+#                                     c = SQRT(10/3) * L
+#                                     L = SQRT(0.3) * c
 
 background error:
   covariance model: SABER
@@ -64,10 +70,11 @@ background error:
       model:
         do not cross mask boundaries: true
       nicas:
+        default interpolation type: si
         interpolation in global file: false           # needed for single file: has parallel bug
 #       max horizontal grid size: 2500
-#       resolution: 6.0                               # NICAS subgrid resolution
-        resolution: 10.0                              # NICAS subgrid resolution (smoother)
+#       resolution: 6                                 # NICAS subgrid resolution
+        resolution: 10                                # NICAS subgrid resolution (smoother)
         explicit length-scales: true
 
         horizontal length-scale:

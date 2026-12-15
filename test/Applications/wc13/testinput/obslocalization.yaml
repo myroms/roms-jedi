@@ -37,7 +37,7 @@ observations:
         obsfile: Data/wc13/obs/wc13_sst_20040103.nc4
   obs localizations:
   - localization method: Horizontal Box car
-    lengthscale: 219.09e+3                     # L = 60e3 m
+    lengthscale: 109.5445e+3                   # L = 60e3 m
     reference gridpoints:
       lons: [-128.33333, -127.33333, -121.33333, -132.33333 ]
       lats: [  37.66666,   38.66666,   34.33333,   42.33333 ]
@@ -56,7 +56,7 @@ observations:
         obsfile: Data/wc13/obs/wc13_sst_20040103.nc4
   obs localizations:
   - localization method: Horizontal Gaspari-Cohn
-    lengthscale: 219.09e+3                     # L = 60e3 m
+    lengthscale: 109.5445e+3                   # L = 60e3 m
     reference gridpoints:
       lons: [-128.33333, -127.33333, -121.33333, -132.33333 ]
       lats: [  37.66666,   38.66666,   34.33333,   42.33333 ]
@@ -75,7 +75,7 @@ observations:
         obsfile: Data/wc13/obs/wc13_sst_20040103.nc4
   obs localizations:
   - localization method: Horizontal SOAR
-    lengthscale: 3000e3
+    lengthscale: 3000e+3
     soar horizontal decay: 0.000005
     reference gridpoints:
       lons: [-128.33333, -127.33333, -121.33333, -132.33333 ]

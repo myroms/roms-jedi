@@ -5,26 +5,26 @@ CostJo   : Nonlinear Jo(ADT) = 1.5695375523596540e+03, nobs = 1570, Jo/n = 9.997
 Norm of input parameter StdDev: 7.7673304369178186e+03
 CostJb   : Nonlinear Jb = 0.0000000000000000e+00
 CostFunction: Nonlinear J = 1.0581842246147356e+04
-Eigenvalue 1 : 2.7470014443497839e+03
-Norm eigenvector = 3.7281065795305790e+00
-Eigenvalue 2 : 1.9934131708696862e+03
-Norm eigenvector = 2.9423195320239630e+00
-Eigenvalue 3 : 6.0703599270139398e+02
-Norm eigenvector = 7.3835355022931736e+01
-Eigenvalue 4 : 5.5378577664425745e+02
-Norm eigenvector = 2.4225173642483067e+00
-Eigenvalue 5 : 4.1725785589611388e+02
-Norm eigenvector = 4.4207204882556354e+01
-DRPLanczosMinimizer: reduction in residual norm = 9.3611105444986992e-02
+Eigenvalue 1 : 8.0585622782484052e+02
+Norm eigenvector = 3.7291119655797200e-01
+Eigenvalue 2 : 4.1186990866110534e+02
+Norm eigenvector = 2.4449610373164005e-01
+Eigenvalue 3 : 3.2792538481384167e+02
+Norm eigenvector = 4.9425611982266832e-01
+Eigenvalue 4 : 2.7575428718234201e+02
+Norm eigenvector = 2.2546466350336572e-01
+Eigenvalue 5 : 2.1901873078962868e+02
+Norm eigenvector = 3.6866622191471610e-01
+DRPLanczosMinimizer: reduction in residual norm = 7.9326863913046705e-02
 CostFunction::addIncrement: Analysis: 
   Valid time: 2004-01-05T00:00:00Z
-sea_surface_height_above_geoid                                Min = -2.854355776403227e-01  Min =  2.353130615175889e-01  Mean = -1.212169674722302e-02
-eastward_sea_water_velocity                                   Min = -3.378379553428858e-01  Min =  4.236691576632300e-01  Mean =  3.648858932479150e-03
-northward_sea_water_velocity                                  Min = -5.435947950876825e-01  Min =  2.611117426333783e-01  Mean = -4.390765146389673e-03
+sea_surface_height_above_geoid                                Min = -2.716371764092783e-01  Min =  2.345806763403886e-01  Mean = -1.100665626658661e-02
+eastward_sea_water_velocity                                   Min = -3.341189323591889e-01  Min =  4.448933319634567e-01  Mean =  3.530217879371909e-03
+northward_sea_water_velocity                                  Min = -5.514834927450629e-01  Min =  2.543037966780590e-01  Mean = -4.244325980870438e-03
 sea_water_x_velocity                                          Min = -3.474590548921285e-01  Min =  4.611992032143490e-01  Mean =  3.451940229320469e-03
 sea_water_y_velocity                                          Min = -5.530649874598978e-01  Min =  2.835804477060388e-01  Mean = -4.348993096695166e-03
-sea_water_temperature                                         Min =  1.113304510712624e+00  Min =  1.834444186049081e+01  Mean =  6.362266764680388e+00
-sea_water_salinity                                            Min =  3.190610137897763e+01  Min =  3.468966426432459e+01  Mean =  3.394724003826913e+01
+sea_water_temperature                                         Min =  1.113304510712624e+00  Min =  1.834444186049081e+01  Mean =  6.359527491203640e+00
+sea_water_salinity                                            Min =  3.190610137897763e+01  Min =  3.468966426432459e+01  Mean =  3.394646396672410e+01
 model_level_depth_at_cell_center                              Min = -4.947840267560327e+03  Min = -2.457733757631713e-01  Mean = -1.072647945779636e+03
 vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  4.578502793985555e-01  Mean =  2.211230977621799e-03
 vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  4.578502793985555e-01  Mean =  2.211230977621799e-03
@@ -32,21 +32,21 @@ vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854
 
 Writing State:
   Valid time: 2004-01-05T00:00:00Z
-sea_surface_height_above_geoid                                Min = -2.854355776403227e-01  Min =  2.353130615175889e-01  Mean = -1.212169674722302e-02
-eastward_sea_water_velocity                                   Min = -3.378379553428858e-01  Min =  4.236691576632300e-01  Mean =  3.648858932479150e-03
-northward_sea_water_velocity                                  Min = -5.435947950876825e-01  Min =  2.611117426333783e-01  Mean = -4.390765146389673e-03
+sea_surface_height_above_geoid                                Min = -2.716371764092783e-01  Min =  2.345806763403886e-01  Mean = -1.100665626658661e-02
+eastward_sea_water_velocity                                   Min = -3.341189323591889e-01  Min =  4.448933319634567e-01  Mean =  3.530217879371909e-03
+northward_sea_water_velocity                                  Min = -5.514834927450629e-01  Min =  2.543037966780590e-01  Mean = -4.244325980870438e-03
 sea_water_x_velocity                                          Min = -3.474590548921285e-01  Min =  4.611992032143490e-01  Mean =  3.451940229320469e-03
 sea_water_y_velocity                                          Min = -5.530649874598978e-01  Min =  2.835804477060388e-01  Mean = -4.348993096695166e-03
-sea_water_temperature                                         Min =  1.113304510712624e+00  Min =  1.834444186049081e+01  Mean =  6.362266764680388e+00
-sea_water_salinity                                            Min =  3.190610137897763e+01  Min =  3.468966426432459e+01  Mean =  3.394724003826913e+01
+sea_water_temperature                                         Min =  1.113304510712624e+00  Min =  1.834444186049081e+01  Mean =  6.359527491203640e+00
+sea_water_salinity                                            Min =  3.190610137897763e+01  Min =  3.468966426432459e+01  Mean =  3.394646396672410e+01
 model_level_depth_at_cell_center                              Min = -4.947840267560327e+03  Min = -2.457733757631713e-01  Mean = -1.072647945779636e+03
 vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  4.578502793985555e-01  Mean =  2.211230977621799e-03
 vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  4.578502793985555e-01  Mean =  2.211230977621799e-03
 vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  3.372804076834582e-01  Mean =  1.711737724025528e-03
 
-CostJo   : Nonlinear Jo(InsituTemperature) = 6.678833981374630e+02, nobs = 168, Jo/n = 3.975496417484899e+00, err = 2.523451247817098e-01
-CostJo   : Nonlinear Jo(InsituSalinity) = 4.380585952238698e+02, nobs = 125, Jo/n = 3.504468761790958e+00, err = 5.178982198516286e-02
-CostJo   : Nonlinear Jo(SST) = 3.648471175335314e+03, nobs = 4952, Jo/n = 7.367672001888760e-01, err = 4.078375259860533e-01
-CostJo   : Nonlinear Jo(ADT) = 4.096530940130208e+02, nobs = 1570, Jo/n = 2.609255375879113e-01, err = 2.031391145361454e-02
-CostJb   : Nonlinear Jb = 8.899362165551426e+01
-CostFunction: Nonlinear J = 5.253059884365181e+03
+CostJo   : Nonlinear Jo(InsituTemperature) = 4.912113267812745e+02, nobs = 168, Jo/n = 2.923876945126634e+00, err = 2.523451247817098e-01
+CostJo   : Nonlinear Jo(InsituSalinity) = 2.454070762248238e+02, nobs = 125, Jo/n = 1.963256609798590e+00, err = 5.178982198516286e-02
+CostJo   : Nonlinear Jo(SST) = 2.807139813268362e+03, nobs = 4952, Jo/n = 5.668699138264058e-01, err = 4.078375259860533e-01
+CostJo   : Nonlinear Jo(ADT) = 4.367805467330674e+02, nobs = 1570, Jo/n = 2.782041698936735e-01, err = 2.031391145361454e-02
+CostJb   : Nonlinear Jb = 1.497318159057812e+02
+CostFunction: Nonlinear J = 4.130270578913309e+03

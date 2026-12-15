@@ -4,26 +4,26 @@ CostJo   : Nonlinear Jo(SST) = 2.9907027768936805e+03, nobs = 4952, Jo/n = 6.039
 CostJo   : Nonlinear Jo(ADT) = 1.7318105078151616e+03, nobs = 1570, Jo/n = 1.1030640177166635e+00, err = 2.0313911453614535e-02
 CostJb   : Nonlinear Jb = 0.0000000000000000e+00
 CostFunction: Nonlinear J = 1.1060047268642225e+04
-Eigenvalue 1 : 3.0853368848311861e+03
-Norm eigenvector = 8.3006644675571319e+00
-Eigenvalue 2 : 2.5135536130769769e+03
-Norm eigenvector = 5.5389140192036601e+00
-Eigenvalue 3 : 8.9855809259790533e+02
-Norm eigenvector = 9.8790693845935778e+01
-Eigenvalue 4 : 5.4212223956880052e+02
-Norm eigenvector = 3.3475309919878910e+01
-Eigenvalue 5 : 4.8564038161724579e+02
-Norm eigenvector = 3.0364095340604624e+00
-DRPLanczosMinimizer: reduction in residual norm = 8.3138573149531492e-02
+Eigenvalue 1 : 7.5286992229248619e+02
+Norm eigenvector = 7.3937770310329742e-01
+Eigenvalue 2 : 3.4489400460666718e+02
+Norm eigenvector = 1.0233238334997099e+00
+Eigenvalue 3 : 2.9011916924978777e+02
+Norm eigenvector = 6.1972974025640781e-01
+Eigenvalue 4 : 2.6715345693043395e+02
+Norm eigenvector = 4.0128979363201678e-01
+Eigenvalue 5 : 1.7481741318249823e+02
+Norm eigenvector = 2.0430767567371855e+00
+DRPLanczosMinimizer: reduction in residual norm = 7.7375646758466296e-02
 CostFunction::addIncrement: Analysis: 
   Valid time: 2004-01-03T00:00:00Z
-sea_surface_height_above_geoid                                Min = -2.975604720043064e-01  Min =  2.178477029050923e-01  Mean = -1.318142029210911e-02
+sea_surface_height_above_geoid                                Min = -2.825764747937856e-01  Min =  2.192955421890753e-01  Mean = -1.302800240767855e-02
 eastward_sea_water_velocity                                   Min = -4.373005351869918e-01  Min =  4.329639524123010e-01  Mean =  1.929762027597471e-03
 northward_sea_water_velocity                                  Min = -5.479762187903469e-01  Min =  2.856445190323965e-01  Mean = -8.438312888224008e-03
 sea_water_x_velocity                                          Min = -4.469712922125222e-01  Min =  4.560280272895911e-01  Mean =  1.900466381030544e-03
 sea_water_y_velocity                                          Min = -5.513833310065539e-01  Min =  3.294093026527541e-01  Mean = -8.603990000598792e-03
-sea_water_temperature                                         Min =  1.113311665316177e+00  Min =  1.837445189704065e+01  Mean =  6.404880865451677e+00
-sea_water_salinity                                            Min =  3.191354466518530e+01  Min =  3.468966476458480e+01  Mean =  3.394193109686913e+01
+sea_water_temperature                                         Min =  1.113311665316177e+00  Min =  1.837445189704065e+01  Mean =  6.395030351651345e+00
+sea_water_salinity                                            Min =  3.191354466518530e+01  Min =  3.468966476458480e+01  Mean =  3.394147213927092e+01
 model_level_depth_at_cell_center                              Min = -4.947840267560327e+03  Min = -2.457733757631713e-01  Mean = -1.072647945779636e+03
 vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  6.519781139972389e-01  Mean =  3.204976323811611e-03
 vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  6.519781139972389e-01  Mean =  3.204976323811611e-03
@@ -31,693 +31,693 @@ vertical_viscosity_coefficient_of_sea_water                   Min =  1.000000000
 
 Writing State:
   Valid time: 2004-01-03T00:00:00Z
-sea_surface_height_above_geoid                                Min = -2.975604720043064e-01  Min =  2.178477029050923e-01  Mean = -1.318142029210911e-02
+sea_surface_height_above_geoid                                Min = -2.825764747937856e-01  Min =  2.192955421890753e-01  Mean = -1.302800240767855e-02
 eastward_sea_water_velocity                                   Min = -4.373005351869918e-01  Min =  4.329664045803049e-01  Mean =  2.559831438368985e-03
 northward_sea_water_velocity                                  Min = -5.479762106314453e-01  Min =  2.856445190323965e-01  Mean = -6.588996520104036e-03
 sea_water_x_velocity                                          Min = -4.469712922125222e-01  Min =  4.560280272895911e-01  Mean =  2.573124697403169e-03
 sea_water_y_velocity                                          Min = -5.513833310065539e-01  Min =  3.294093026527541e-01  Mean = -6.725988600568519e-03
-sea_water_temperature                                         Min =  1.113311588764191e+00  Min =  1.837413929173204e+01  Mean =  6.404875946228636e+00
-sea_water_salinity                                            Min =  3.191346713206807e+01  Min =  3.468966475940142e+01  Mean =  3.394193091090007e+01
-model_level_depth_at_cell_center                              Min = -4.947836822796862e+03  Min = -2.754294488154990e-01  Mean = -1.072656822584104e+03
+sea_water_temperature                                         Min =  1.113311588764191e+00  Min =  1.837413929173204e+01  Mean =  6.395025432428303e+00
+sea_water_salinity                                            Min =  3.191346713206807e+01  Min =  3.468966475940142e+01  Mean =  3.394147195330186e+01
+model_level_depth_at_cell_center                              Min = -4.947836558573270e+03  Min = -2.836302401352063e-01  Mean = -1.072656720121488e+03
 vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  6.519781139972389e-01  Mean =  3.204976323811611e-03
 vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  6.519781139972389e-01  Mean =  3.204976323811611e-03
 vertical_viscosity_coefficient_of_sea_water                   Min =  1.000000000000000e-05  Min =  9.993825874916505e-02  Mean =  1.999479476404266e-03
 
 Writing State:
   Valid time: 2004-01-03T02:00:00Z
-sea_surface_height_above_geoid                                Min = -2.775891406317763e-01  Min =  2.207255186322377e-01  Mean = -1.029953730063062e-02
-eastward_sea_water_velocity                                   Min = -4.613655151419667e-01  Min =  4.572233744520409e-01  Mean =  1.359830638672897e-03
-northward_sea_water_velocity                                  Min = -5.509150190291029e-01  Min =  2.890803695617288e-01  Mean = -8.596922195200666e-03
-sea_water_x_velocity                                          Min = -4.705719131204701e-01  Min =  4.753745061797783e-01  Mean =  1.320210873429606e-03
-sea_water_y_velocity                                          Min = -5.542933057660265e-01  Min =  3.094300273074697e-01  Mean = -8.769194084371197e-03
-sea_water_temperature                                         Min =  1.113311365246773e+00  Min =  1.837320147811390e+01  Mean =  6.403136138185009e+00
-sea_water_salinity                                            Min =  3.191323452933890e+01  Min =  3.468966474376741e+01  Mean =  3.394198680894087e+01
-model_level_depth_at_cell_center                              Min = -4.947836595249139e+03  Min = -2.877805624251675e-01  Mean = -1.072654877816209e+03
-vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  4.948543575652122e-04
-vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  4.948543575652122e-04
-vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  4.630325727518317e-04
+sea_surface_height_above_geoid                                Min = -2.704836250033680e-01  Min =  2.192046662697146e-01  Mean = -1.016000046929863e-02
+eastward_sea_water_velocity                                   Min = -4.503444061695089e-01  Min =  4.577748154643221e-01  Mean =  1.458018265511276e-03
+northward_sea_water_velocity                                  Min = -5.511127791482351e-01  Min =  2.891688924205964e-01  Mean = -8.487113314754361e-03
+sea_water_x_velocity                                          Min = -4.591800191685910e-01  Min =  4.613422022776902e-01  Mean =  1.422696862169625e-03
+sea_water_y_velocity                                          Min = -5.551812480429295e-01  Min =  3.039039561949893e-01  Mean = -8.656659081445922e-03
+sea_water_temperature                                         Min =  1.113311365246773e+00  Min =  1.837320147811390e+01  Mean =  6.393363366071010e+00
+sea_water_salinity                                            Min =  3.191323452933890e+01  Min =  3.468966474376741e+01  Mean =  3.394153565093435e+01
+model_level_depth_at_cell_center                              Min = -4.947836557964381e+03  Min = -3.014927921366680e-01  Mean = -1.072654782293662e+03
+vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  5.226496723327097e-04
+vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  5.226496723327097e-04
+vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  4.875734785939758e-04
 
 Writing State:
   Valid time: 2004-01-03T04:00:00Z
-sea_surface_height_above_geoid                                Min = -2.795947074864594e-01  Min =  2.181139654138291e-01  Mean = -1.237642310870020e-02
-eastward_sea_water_velocity                                   Min = -4.351422953987323e-01  Min =  4.494389868374712e-01  Mean =  1.091894292315916e-03
-northward_sea_water_velocity                                  Min = -5.574023364451454e-01  Min =  2.881430538251301e-01  Mean = -8.767689452441161e-03
-sea_water_x_velocity                                          Min = -4.482107855862805e-01  Min =  4.641961084251957e-01  Mean =  1.053449441176998e-03
-sea_water_y_velocity                                          Min = -5.602089132541623e-01  Min =  3.058863684690024e-01  Mean = -8.932526114288597e-03
-sea_water_temperature                                         Min =  1.113311067223549e+00  Min =  1.837195105995637e+01  Mean =  6.400803896112718e+00
-sea_water_salinity                                            Min =  3.191292439236667e+01  Min =  3.468966472292207e+01  Mean =  3.394202592474442e+01
-model_level_depth_at_cell_center                              Min = -4.947836683790188e+03  Min = -2.890552100972287e-01  Mean = -1.072656293201086e+03
-vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  5.820952393147900e-04
-vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  5.820952393147900e-04
-vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  5.437444068053911e-04
+sea_surface_height_above_geoid                                Min = -2.730474520334353e-01  Min =  2.171094652111261e-01  Mean = -1.192984313196911e-02
+eastward_sea_water_velocity                                   Min = -4.314049895144025e-01  Min =  4.526140915695797e-01  Mean =  1.217192483062537e-03
+northward_sea_water_velocity                                  Min = -5.578888155992284e-01  Min =  2.864006118647157e-01  Mean = -8.719715773498692e-03
+sea_water_x_velocity                                          Min = -4.484489212070890e-01  Min =  4.534933517813698e-01  Mean =  1.184383483717642e-03
+sea_water_y_velocity                                          Min = -5.616869845421794e-01  Min =  3.041755659089855e-01  Mean = -8.881911200704634e-03
+sea_water_temperature                                         Min =  1.113311067223549e+00  Min =  1.837195105995637e+01  Mean =  6.391081071678223e+00
+sea_water_salinity                                            Min =  3.191292439236667e+01  Min =  3.468966472292207e+01  Mean =  3.394157786202214e+01
+model_level_depth_at_cell_center                              Min = -4.947836640486894e+03  Min = -3.067155431550020e-01  Mean = -1.072655987019504e+03
+vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  5.944572036461405e-04
+vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  5.944572036461405e-04
+vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  5.523856057540773e-04
 
 Writing State:
   Valid time: 2004-01-03T06:00:00Z
-sea_surface_height_above_geoid                                Min = -2.755922233164040e-01  Min =  2.182531984470835e-01  Mean = -1.239770243150714e-02
-eastward_sea_water_velocity                                   Min = -4.164138352491434e-01  Min =  4.081643909557830e-01  Mean =  6.569346908119268e-04
-northward_sea_water_velocity                                  Min = -5.594751430454193e-01  Min =  2.884317779792421e-01  Mean = -8.432474873551752e-03
-sea_water_x_velocity                                          Min = -4.309979149487302e-01  Min =  4.150974182855215e-01  Mean =  6.120135451593453e-04
-sea_water_y_velocity                                          Min = -5.597958303815840e-01  Min =  2.940193442040996e-01  Mean = -8.590137476062111e-03
-sea_water_temperature                                         Min =  1.113310769200325e+00  Min =  1.837070064179884e+01  Mean =  6.398643721651833e+00
-sea_water_salinity                                            Min =  3.191261425539444e+01  Min =  3.468966470207673e+01  Mean =  3.394207640922441e+01
-model_level_depth_at_cell_center                              Min = -4.947836787535519e+03  Min = -3.254421295669175e-01  Mean = -1.072656303826410e+03
-vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  6.978616203458880e-04
-vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  6.978616203458880e-04
-vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  6.555759523236917e-04
+sea_surface_height_above_geoid                                Min = -2.701758526786451e-01  Min =  2.170965589394140e-01  Mean = -1.195960004782194e-02
+eastward_sea_water_velocity                                   Min = -4.149628582304479e-01  Min =  4.167733648687776e-01  Mean =  8.125125942777626e-04
+northward_sea_water_velocity                                  Min = -5.593836500993156e-01  Min =  2.721301676915238e-01  Mean = -8.447452533050388e-03
+sea_water_x_velocity                                          Min = -4.291390430262139e-01  Min =  4.264521537558225e-01  Mean =  7.728282228983858e-04
+sea_water_y_velocity                                          Min = -5.618418826183987e-01  Min =  2.936219380333023e-01  Mean = -8.602965201834015e-03
+sea_water_temperature                                         Min =  1.113310769200325e+00  Min =  1.837070064179884e+01  Mean =  6.389037107409572e+00
+sea_water_salinity                                            Min =  3.191261425539444e+01  Min =  3.468966470207673e+01  Mean =  3.394162880716033e+01
+model_level_depth_at_cell_center                              Min = -4.947836758188455e+03  Min = -3.390535067532957e-01  Mean = -1.072656003962750e+03
+vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  7.175445449935110e-04
+vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  7.175445449935110e-04
+vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  6.680234932097523e-04
 
 Writing State:
   Valid time: 2004-01-03T08:00:00Z
-sea_surface_height_above_geoid                                Min = -2.749167404879840e-01  Min =  2.173976380060692e-01  Mean = -1.300011601528473e-02
-eastward_sea_water_velocity                                   Min = -3.968710661638986e-01  Min =  4.122484184764699e-01  Mean =  7.333378646198236e-04
-northward_sea_water_velocity                                  Min = -5.550852691179916e-01  Min =  2.645558396527661e-01  Mean = -8.124201083467222e-03
-sea_water_x_velocity                                          Min = -4.001419410445563e-01  Min =  4.205506747953111e-01  Mean =  6.867742466350631e-04
-sea_water_y_velocity                                          Min = -5.569380145461610e-01  Min =  2.900047908577382e-01  Mean = -8.279411093380601e-03
-sea_water_temperature                                         Min =  1.113310471177101e+00  Min =  1.836945022364132e+01  Mean =  6.396513085468913e+00
-sea_water_salinity                                            Min =  3.191230411842221e+01  Min =  3.468966468123139e+01  Mean =  3.394214078282985e+01
-model_level_depth_at_cell_center                              Min = -4.947836851182111e+03  Min = -3.320474282546782e-01  Mean = -1.072656715377930e+03
-vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  7.942645575238028e-04
-vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  7.942645575238028e-04
-vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  7.502134464554810e-04
+sea_surface_height_above_geoid                                Min = -2.704664988457685e-01  Min =  2.165350334752062e-01  Mean = -1.253167700460234e-02
+eastward_sea_water_velocity                                   Min = -4.008216099066924e-01  Min =  4.100283061371558e-01  Mean =  8.701726155646448e-04
+northward_sea_water_velocity                                  Min = -5.544546204038702e-01  Min =  2.531403403126598e-01  Mean = -8.179341956670767e-03
+sea_water_x_velocity                                          Min = -4.095259899196855e-01  Min =  4.215374911305609e-01  Mean =  8.271714623216923e-04
+sea_water_y_velocity                                          Min = -5.562128201306166e-01  Min =  2.913612448841688e-01  Mean = -8.332717574638457e-03
+sea_water_temperature                                         Min =  1.113310471177101e+00  Min =  1.836945022364132e+01  Mean =  6.387025530831259e+00
+sea_water_salinity                                            Min =  3.191230411842221e+01  Min =  3.468966468123139e+01  Mean =  3.394169058832232e+01
+model_level_depth_at_cell_center                              Min = -4.947836810740073e+03  Min = -3.323349829058005e-01  Mean = -1.072656393766076e+03
+vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  8.266766872132562e-04
+vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  8.266766872132562e-04
+vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  7.749584015148362e-04
 
 Writing State:
   Valid time: 2004-01-03T10:00:00Z
-sea_surface_height_above_geoid                                Min = -2.741448135743603e-01  Min =  2.179344537671039e-01  Mean = -1.349935099623045e-02
-eastward_sea_water_velocity                                   Min = -3.685139502551668e-01  Min =  4.214332243720139e-01  Mean =  1.133989548270985e-03
-northward_sea_water_velocity                                  Min = -5.480880345845348e-01  Min =  2.583903253597218e-01  Mean = -8.195230991992026e-03
-sea_water_x_velocity                                          Min = -3.817979941673404e-01  Min =  4.343696892325082e-01  Mean =  1.090334121663452e-03
-sea_water_y_velocity                                          Min = -5.525826780433373e-01  Min =  2.967281946162731e-01  Mean = -8.357507516568595e-03
-sea_water_temperature                                         Min =  1.113310173153877e+00  Min =  1.836819980548379e+01  Mean =  6.394359924717240e+00
-sea_water_salinity                                            Min =  3.191199398144998e+01  Min =  3.468966466038605e+01  Mean =  3.394221496975720e+01
-model_level_depth_at_cell_center                              Min = -4.947836742185249e+03  Min = -3.246676307594081e-01  Mean = -1.072657055200690e+03
-vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  8.620711631159616e-04
-vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  8.620711631159616e-04
-vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  8.214376510652096e-04
+sea_surface_height_above_geoid                                Min = -2.700680858567819e-01  Min =  2.164638078512335e-01  Mean = -1.300832782903825e-02
+eastward_sea_water_velocity                                   Min = -3.848123913833211e-01  Min =  4.189124941135883e-01  Mean =  1.218388693261640e-03
+northward_sea_water_velocity                                  Min = -5.472966025624152e-01  Min =  2.550390119346986e-01  Mean = -8.274564550191496e-03
+sea_water_x_velocity                                          Min = -3.897006385901046e-01  Min =  4.349668064100896e-01  Mean =  1.175176898585695e-03
+sea_water_y_velocity                                          Min = -5.477022523794345e-01  Min =  2.938871937501082e-01  Mean = -8.436098778320510e-03
+sea_water_temperature                                         Min =  1.113310173153877e+00  Min =  1.836819980548379e+01  Mean =  6.384975682504240e+00
+sea_water_salinity                                            Min =  3.191199398144998e+01  Min =  3.468966466038605e+01  Mean =  3.394175979456169e+01
+model_level_depth_at_cell_center                              Min = -4.947836735737549e+03  Min = -3.401773413295949e-01  Mean = -1.072656718129278e+03
+vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.050509946138224e-04
+vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.050509946138224e-04
+vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  8.620343174585322e-04
 
 Writing State:
   Valid time: 2004-01-03T12:00:00Z
-sea_surface_height_above_geoid                                Min = -2.710428285055216e-01  Min =  2.181025043558135e-01  Mean = -1.375458927429460e-02
-eastward_sea_water_velocity                                   Min = -3.521657088951799e-01  Min =  4.334244867759250e-01  Mean =  1.448444259027217e-03
-northward_sea_water_velocity                                  Min = -5.428423550561275e-01  Min =  2.540470146342183e-01  Mean = -8.798031830235352e-03
-sea_water_x_velocity                                          Min = -3.659268695598067e-01  Min =  4.529076175303978e-01  Mean =  1.405864756073621e-03
-sea_water_y_velocity                                          Min = -5.508800875365041e-01  Min =  2.942430510501218e-01  Mean = -8.978228162971823e-03
-sea_water_temperature                                         Min =  1.113309875130653e+00  Min =  1.836694938732627e+01  Mean =  6.392136410976595e+00
-sea_water_salinity                                            Min =  3.191168384447775e+01  Min =  3.468966463954071e+01  Mean =  3.394229744203090e+01
-model_level_depth_at_cell_center                              Min = -4.947836671485762e+03  Min = -3.362284326868834e-01  Mean = -1.072657226962327e+03
-vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.137574047164050e-04
-vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.137574047164050e-04
-vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  8.743030898453307e-04
+sea_surface_height_above_geoid                                Min = -2.676352333006678e-01  Min =  2.166626409648288e-01  Mean = -1.328349601097813e-02
+eastward_sea_water_velocity                                   Min = -3.799418128548334e-01  Min =  4.312649752716919e-01  Mean =  1.490780106354948e-03
+northward_sea_water_velocity                                  Min = -5.423692790361268e-01  Min =  2.481672183540969e-01  Mean = -8.861513981087870e-03
+sea_water_x_velocity                                          Min = -3.829649506855782e-01  Min =  4.535130262414077e-01  Mean =  1.446482576178494e-03
+sea_water_y_velocity                                          Min = -5.580164215548651e-01  Min =  2.872042151282002e-01  Mean = -9.041314948807841e-03
+sea_water_temperature                                         Min =  1.113309875130653e+00  Min =  1.836694938732627e+01  Mean =  6.382856523458214e+00
+sea_water_salinity                                            Min =  3.191168384447775e+01  Min =  3.468966463954071e+01  Mean =  3.394183909195105e+01
+model_level_depth_at_cell_center                              Min = -4.947836668060547e+03  Min = -3.446195193082723e-01  Mean = -1.072656904159697e+03
+vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.553091085667682e-04
+vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.553091085667682e-04
+vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  9.170200174416458e-04
 
 Writing State:
   Valid time: 2004-01-03T14:00:00Z
-sea_surface_height_above_geoid                                Min = -2.700684042821448e-01  Min =  2.177992790144856e-01  Mean = -1.379397782156208e-02
-eastward_sea_water_velocity                                   Min = -3.645780775396070e-01  Min =  4.478214426636351e-01  Mean =  1.377569657759634e-03
-northward_sea_water_velocity                                  Min = -5.468815773097162e-01  Min =  2.446711803541421e-01  Mean = -9.679446095045242e-03
-sea_water_x_velocity                                          Min = -3.755382373945210e-01  Min =  4.703475085362032e-01  Mean =  1.331973632683073e-03
-sea_water_y_velocity                                          Min = -5.642484801163882e-01  Min =  2.847604363980684e-01  Mean = -9.879011931240194e-03
-sea_water_temperature                                         Min =  1.113309577107430e+00  Min =  1.836569896916874e+01  Mean =  6.389858637427165e+00
-sea_water_salinity                                            Min =  3.191137370750553e+01  Min =  3.468966461869537e+01  Mean =  3.394239173728816e+01
-model_level_depth_at_cell_center                              Min = -4.947836536006088e+03  Min = -3.119238182614193e-01  Mean = -1.072657253564438e+03
-vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.589562243949472e-04
-vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.589562243949472e-04
-vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  9.205743350087525e-04
+sea_surface_height_above_geoid                                Min = -2.651121865305254e-01  Min =  2.172311772325749e-01  Mean = -1.330250615002487e-02
+eastward_sea_water_velocity                                   Min = -3.926118901809358e-01  Min =  4.467447730561160e-01  Mean =  1.395283902975247e-03
+northward_sea_water_velocity                                  Min = -5.412074680049607e-01  Min =  2.372908474881130e-01  Mean = -9.690510627380850e-03
+sea_water_x_velocity                                          Min = -3.967559769963693e-01  Min =  4.713469873483282e-01  Mean =  1.347443651952757e-03
+sea_water_y_velocity                                          Min = -5.750331185267497e-01  Min =  2.745348282974600e-01  Mean = -9.888634460456451e-03
+sea_water_temperature                                         Min =  1.113309577107430e+00  Min =  1.836569896916874e+01  Mean =  6.380685942723378e+00
+sea_water_salinity                                            Min =  3.191137370750553e+01  Min =  3.468966461869537e+01  Mean =  3.394193091039918e+01
+model_level_depth_at_cell_center                              Min = -4.947836534788355e+03  Min = -3.181709652593099e-01  Mean = -1.072656916670010e+03
+vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.987609429382728e-04
+vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.987609429382728e-04
+vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  9.612897503392288e-04
 
 Writing State:
   Valid time: 2004-01-03T16:00:00Z
-sea_surface_height_above_geoid                                Min = -2.702234347246272e-01  Min =  2.180474997236713e-01  Mean = -1.377395210291207e-02
-eastward_sea_water_velocity                                   Min = -3.961926076656083e-01  Min =  4.594345548332515e-01  Mean =  7.362924541113223e-04
-northward_sea_water_velocity                                  Min = -5.569261421973427e-01  Min =  2.379347147304140e-01  Mean = -9.994700012848702e-03
-sea_water_x_velocity                                          Min = -4.008340545781799e-01  Min =  4.791667690875376e-01  Mean =  6.790189501913179e-04
-sea_water_y_velocity                                          Min = -5.752752736159189e-01  Min =  2.801742426766933e-01  Mean = -1.020027290559859e-02
-sea_water_temperature                                         Min =  1.113309279084206e+00  Min =  1.836444855101121e+01  Mean =  6.387711830394265e+00
-sea_water_salinity                                            Min =  3.191106357053329e+01  Min =  3.468966459785003e+01  Mean =  3.394249443944927e+01
-model_level_depth_at_cell_center                              Min = -4.947836370029492e+03  Min = -3.036652085960203e-01  Mean = -1.072657239325998e+03
-vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.948553127476808e-04
-vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.948553127476808e-04
-vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  9.583555829959338e-04
+sea_surface_height_above_geoid                                Min = -2.631461591867857e-01  Min =  2.179426373116788e-01  Mean = -1.323521944566812e-02
+eastward_sea_water_velocity                                   Min = -4.170673948484655e-01  Min =  4.582438355360886e-01  Mean =  7.639730097043734e-04
+northward_sea_water_velocity                                  Min = -5.515582634302524e-01  Min =  2.299330277268794e-01  Mean = -9.953727453090375e-03
+sea_water_x_velocity                                          Min = -4.252201282371580e-01  Min =  4.805432978525607e-01  Mean =  7.062705912747663e-04
+sea_water_y_velocity                                          Min = -5.846292542152800e-01  Min =  2.779278298604674e-01  Mean = -1.015663669701556e-02
+sea_water_temperature                                         Min =  1.113309279084206e+00  Min =  1.836444855101121e+01  Mean =  6.378632884413408e+00
+sea_water_salinity                                            Min =  3.191106357053329e+01  Min =  3.468966459785003e+01  Mean =  3.394203148604530e+01
+model_level_depth_at_cell_center                              Min = -4.947836362332614e+03  Min = -3.050442823871261e-01  Mean = -1.072656870433824e+03
+vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.032455988298611e-03
+vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.032455988298611e-03
+vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  9.973063471057982e-04
 
 Writing State:
   Valid time: 2004-01-03T18:00:00Z
-sea_surface_height_above_geoid                                Min = -2.704638096291204e-01  Min =  2.175585016781445e-01  Mean = -1.363573409576800e-02
-eastward_sea_water_velocity                                   Min = -4.269367365860321e-01  Min =  4.624943100292432e-01  Mean = -6.865036176083387e-05
-northward_sea_water_velocity                                  Min = -5.710712862887498e-01  Min =  2.493352253086631e-01  Mean = -9.622762179348156e-03
-sea_water_x_velocity                                          Min = -4.308540572354880e-01  Min =  4.789551522673262e-01  Mean = -1.413463041586656e-04
-sea_water_y_velocity                                          Min = -5.809288285448574e-01  Min =  2.874340321311858e-01  Mean = -9.817113566576004e-03
-sea_water_temperature                                         Min =  1.113308981060982e+00  Min =  1.836319813285369e+01  Mean =  6.386562913599501e+00
-sea_water_salinity                                            Min =  3.191075343356107e+01  Min =  3.468966457700469e+01  Mean =  3.394260199440796e+01
-model_level_depth_at_cell_center                              Min = -4.947836161611032e+03  Min = -2.890685943137615e-01  Mean = -1.072657145523762e+03
-vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.017211900535273e-03
-vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.017211900535273e-03
-vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  9.820725603965472e-04
+sea_surface_height_above_geoid                                Min = -2.624106466900017e-01  Min =  2.176353889908122e-01  Mean = -1.308272105708249e-02
+eastward_sea_water_velocity                                   Min = -4.385998593702005e-01  Min =  4.615908679047875e-01  Mean =  3.991410601917567e-06
+northward_sea_water_velocity                                  Min = -5.657959497253369e-01  Min =  2.406724401947075e-01  Mean = -9.558541235070706e-03
+sea_water_x_velocity                                          Min = -4.519770841505078e-01  Min =  4.801058679732660e-01  Mean = -6.568972069220793e-05
+sea_water_y_velocity                                          Min = -5.882590112318060e-01  Min =  2.857962469440362e-01  Mean = -9.749582481057050e-03
+sea_water_temperature                                         Min =  1.113308981060982e+00  Min =  1.836319813285369e+01  Mean =  6.377566268401789e+00
+sea_water_salinity                                            Min =  3.191075343356107e+01  Min =  3.468966457700469e+01  Mean =  3.394213776192461e+01
+model_level_depth_at_cell_center                              Min = -4.947836156527861e+03  Min = -2.901528736868330e-01  Mean = -1.072656766888890e+03
+vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.052563043505061e-03
+vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.052563043505061e-03
+vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  1.018760438365407e-03
 
 Writing State:
   Valid time: 2004-01-03T20:00:00Z
-sea_surface_height_above_geoid                                Min = -2.702449478238910e-01  Min =  2.173905701415515e-01  Mean = -1.358308617512512e-02
-eastward_sea_water_velocity                                   Min = -4.384904915207017e-01  Min =  4.562829241712092e-01  Mean = -6.034324180368489e-04
-northward_sea_water_velocity                                  Min = -5.873007060474038e-01  Min =  2.687515619663282e-01  Mean = -8.714239869857539e-03
-sea_water_x_velocity                                          Min = -4.497549031340624e-01  Min =  4.684145035976832e-01  Mean = -6.902054413366438e-04
-sea_water_y_velocity                                          Min = -5.877426081012471e-01  Min =  2.869209497750314e-01  Mean = -8.884081390029181e-03
-sea_water_temperature                                         Min =  1.113308683037758e+00  Min =  1.836194771469616e+01  Mean =  6.386427640153925e+00
-sea_water_salinity                                            Min =  3.191044329658884e+01  Min =  3.468966455615935e+01  Mean =  3.394270520160213e+01
-model_level_depth_at_cell_center                              Min = -4.947835956267641e+03  Min = -2.754871903389214e-01  Mean = -1.072657109868870e+03
-vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.018596981037386e-03
-vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.018596981037386e-03
-vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  9.844268491339104e-04
+sea_surface_height_above_geoid                                Min = -2.624298872834154e-01  Min =  2.167466351765984e-01  Mean = -1.304020525943528e-02
+eastward_sea_water_velocity                                   Min = -4.530087589664421e-01  Min =  4.560212546399632e-01  Mean = -4.826358074642453e-04
+northward_sea_water_velocity                                  Min = -5.819051612574975e-01  Min =  2.617022205598845e-01  Mean = -8.667600893152726e-03
+sea_water_x_velocity                                          Min = -4.625754138350590e-01  Min =  4.710413518735691e-01  Mean = -5.634372309208614e-04
+sea_water_y_velocity                                          Min = -5.875325489050099e-01  Min =  2.853948075142108e-01  Mean = -8.834390210471024e-03
+sea_water_temperature                                         Min =  1.113308683037758e+00  Min =  1.836194771469616e+01  Mean =  6.377507472688269e+00
+sea_water_salinity                                            Min =  3.191044329658884e+01  Min =  3.468966455615935e+01  Mean =  3.394224096484108e+01
+model_level_depth_at_cell_center                              Min = -4.947835958127495e+03  Min = -2.781875844265969e-01  Mean = -1.072656738115763e+03
+vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.060797765547663e-03
+vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.060797765547663e-03
+vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  1.027190117245756e-03
 
 Writing State:
   Valid time: 2004-01-03T22:00:00Z
-sea_surface_height_above_geoid                                Min = -2.703002794301497e-01  Min =  2.182554832306722e-01  Mean = -1.362968520488001e-02
-eastward_sea_water_velocity                                   Min = -4.277039230317038e-01  Min =  4.425206309127770e-01  Mean = -6.158892432024807e-04
-northward_sea_water_velocity                                  Min = -6.025785753516849e-01  Min =  2.769379949812838e-01  Mean = -7.600691206440728e-03
-sea_water_x_velocity                                          Min = -4.376316578118036e-01  Min =  4.486769691142528e-01  Mean = -7.109401591421891e-04
-sea_water_y_velocity                                          Min = -6.057551273177618e-01  Min =  2.809358569251780e-01  Mean = -7.743232201838682e-03
-sea_water_temperature                                         Min =  1.113308385014534e+00  Min =  1.836069729653864e+01  Mean =  6.386434312429458e+00
-sea_water_salinity                                            Min =  3.191013315961661e+01  Min =  3.468966453531401e+01  Mean =  3.394279666129001e+01
-model_level_depth_at_cell_center                              Min = -4.947835804113894e+03  Min = -2.663735502129720e-01  Mean = -1.072657141799002e+03
-vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.014692113899870e-03
-vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.014692113899870e-03
-vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  9.796374262225226e-04
+sea_surface_height_above_geoid                                Min = -2.628756432013693e-01  Min =  2.171002227970449e-01  Mean = -1.312668296605906e-02
+eastward_sea_water_velocity                                   Min = -4.425380675965889e-01  Min =  4.427383996739376e-01  Mean = -4.669853770137371e-04
+northward_sea_water_velocity                                  Min = -5.969488338250087e-01  Min =  2.729651801058899e-01  Mean = -7.598474124436329e-03
+sea_water_x_velocity                                          Min = -4.502096241395755e-01  Min =  4.517552739097674e-01  Mean = -5.555570702421402e-04
+sea_water_y_velocity                                          Min = -5.975883509710588e-01  Min =  2.773330385161432e-01  Mean = -7.739025253076248e-03
+sea_water_temperature                                         Min =  1.113308385014534e+00  Min =  1.836069729653864e+01  Mean =  6.377583541946175e+00
+sea_water_salinity                                            Min =  3.191013315961661e+01  Min =  3.468966453531401e+01  Mean =  3.394233248929189e+01
+model_level_depth_at_cell_center                              Min = -4.947835811054312e+03  Min = -2.692991115019857e-01  Mean = -1.072656797143396e+03
+vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.060110578093418e-03
+vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.060110578093418e-03
+vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  1.025843081598120e-03
 
 Writing State:
   Valid time: 2004-01-04T00:00:00Z
-sea_surface_height_above_geoid                                Min = -2.708530191393668e-01  Min =  2.182609574949834e-01  Mean = -1.385263893208318e-02
-eastward_sea_water_velocity                                   Min = -3.815955436629205e-01  Min =  4.287372461449857e-01  Mean = -9.274880645522965e-05
-northward_sea_water_velocity                                  Min = -6.135129451892792e-01  Min =  2.658081546215235e-01  Mean = -6.620244297818103e-03
-sea_water_x_velocity                                          Min = -3.964426450582464e-01  Min =  4.496281801463016e-01  Mean = -1.869297877496147e-04
-sea_water_y_velocity                                          Min = -6.226655307038896e-01  Min =  2.906194307918630e-01  Mean = -6.742920110082142e-03
-sea_water_temperature                                         Min =  1.113308086991310e+00  Min =  1.835944687838111e+01  Mean =  6.385761628236054e+00
-sea_water_salinity                                            Min =  3.190982302264438e+01  Min =  3.468966451446867e+01  Mean =  3.394287308988603e+01
-model_level_depth_at_cell_center                              Min = -4.947835698575803e+03  Min = -2.649002691867293e-01  Mean = -1.072657293633344e+03
-vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.010027937389173e-03
-vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.010027937389173e-03
-vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  9.741560632191839e-04
+sea_surface_height_above_geoid                                Min = -2.639617407212174e-01  Min =  2.171636909679504e-01  Mean = -1.336803819302972e-02
+eastward_sea_water_velocity                                   Min = -4.032615406095431e-01  Min =  4.309297916148268e-01  Mean =  4.482667214523772e-05
+northward_sea_water_velocity                                  Min = -6.076515962278372e-01  Min =  2.638489501901168e-01  Mean = -6.669593670906082e-03
+sea_water_x_velocity                                          Min = -4.176528890344063e-01  Min =  4.468162600712354e-01  Mean = -4.519739585931640e-05
+sea_water_y_velocity                                          Min = -6.138487870558885e-01  Min =  2.787815402181504e-01  Mean = -6.791498309543559e-03
+sea_water_temperature                                         Min =  1.113308086991310e+00  Min =  1.835944687838111e+01  Mean =  6.376972394806233e+00
+sea_water_salinity                                            Min =  3.190982302264438e+01  Min =  3.468966451446867e+01  Mean =  3.394240726480626e+01
+model_level_depth_at_cell_center                              Min = -4.947835708773023e+03  Min = -2.665852179228990e-01  Mean = -1.072656961489956e+03
+vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.053693523871729e-03
+vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.053693523871729e-03
+vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  1.018791506534774e-03
 
 Writing State:
   Valid time: 2004-01-04T02:00:00Z
-sea_surface_height_above_geoid                                Min = -2.715034863832314e-01  Min =  2.175722257358083e-01  Mean = -1.416825762096161e-02
-eastward_sea_water_velocity                                   Min = -3.832740984926377e-01  Min =  4.252202636542852e-01  Mean =  7.641278112096947e-04
-northward_sea_water_velocity                                  Min = -6.174553145460108e-01  Min =  2.693129139214250e-01  Mean = -6.059540380033677e-03
-sea_water_x_velocity                                          Min = -3.913866552414446e-01  Min =  4.342072958611853e-01  Mean =  6.801706837255000e-04
-sea_water_y_velocity                                          Min = -6.334438463285802e-01  Min =  3.028171530482861e-01  Mean = -6.176440703839036e-03
-sea_water_temperature                                         Min =  1.113307788968086e+00  Min =  1.835819646022359e+01  Mean =  6.383963338163444e+00
-sea_water_salinity                                            Min =  3.190951288567215e+01  Min =  3.468966449362333e+01  Mean =  3.394293492989835e+01
-model_level_depth_at_cell_center                              Min = -4.947835599288018e+03  Min = -2.708237327398326e-01  Mean = -1.072657508113909e+03
-vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.001273093919520e-03
-vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.001273093919520e-03
-vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  9.659838895998760e-04
+sea_surface_height_above_geoid                                Min = -2.653916670257934e-01  Min =  2.165348305260438e-01  Mean = -1.366724703228276e-02
+eastward_sea_water_velocity                                   Min = -3.756612677722334e-01  Min =  4.298820144634428e-01  Mean =  8.573641815966406e-04
+northward_sea_water_velocity                                  Min = -6.114567659215074e-01  Min =  2.666744676721364e-01  Mean = -6.144314290439639e-03
+sea_water_x_velocity                                          Min = -3.838002145929021e-01  Min =  4.367923897027798e-01  Mean =  7.744511885218417e-04
+sea_water_y_velocity                                          Min = -6.242630700826927e-01  Min =  2.950248062057418e-01  Mean = -6.261529927404860e-03
+sea_water_temperature                                         Min =  1.113307788968086e+00  Min =  1.835819646022359e+01  Mean =  6.375227999967680e+00
+sea_water_salinity                                            Min =  3.190951288567215e+01  Min =  3.468966449362333e+01  Mean =  3.394246525349796e+01
+model_level_depth_at_cell_center                              Min = -4.947835611388344e+03  Min = -2.714387655220895e-01  Mean = -1.072657164893314e+03
+vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.042488640703414e-03
+vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.042488640703414e-03
+vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  1.006487251154882e-03
 
 Writing State:
   Valid time: 2004-01-04T04:00:00Z
-sea_surface_height_above_geoid                                Min = -2.717479844499251e-01  Min =  2.167269769091518e-01  Mean = -1.439530989116954e-02
-eastward_sea_water_velocity                                   Min = -3.735565229055945e-01  Min =  4.104817391513116e-01  Mean =  1.652538401406356e-03
-northward_sea_water_velocity                                  Min = -6.138508825695075e-01  Min =  2.759864147823055e-01  Mean = -6.012060147477543e-03
-sea_water_x_velocity                                          Min = -3.889888860512130e-01  Min =  4.177650747632352e-01  Mean =  1.585321926586791e-03
-sea_water_y_velocity                                          Min = -6.361070514295643e-01  Min =  3.118451017458220e-01  Mean = -6.136547218174813e-03
-sea_water_temperature                                         Min =  1.113307490944862e+00  Min =  1.835694604206606e+01  Mean =  6.382047437870899e+00
-sea_water_salinity                                            Min =  3.190920274869992e+01  Min =  3.468966447277798e+01  Mean =  3.394298616209080e+01
-model_level_depth_at_cell_center                              Min = -4.947835491827146e+03  Min = -2.725442595302133e-01  Mean = -1.072657662339495e+03
-vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.913775928648819e-04
-vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.913775928648819e-04
-vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  9.544884203873524e-04
+sea_surface_height_above_geoid                                Min = -2.663416350462005e-01  Min =  2.157145413213629e-01  Mean = -1.387551060445551e-02
+eastward_sea_water_velocity                                   Min = -3.621093193299407e-01  Min =  4.184044837813477e-01  Mean =  1.685527599883421e-03
+northward_sea_water_velocity                                  Min = -6.077781347274734e-01  Min =  2.753387828699851e-01  Mean = -6.102031063710305e-03
+sea_water_x_velocity                                          Min = -3.780821804223138e-01  Min =  4.269445449660541e-01  Mean =  1.617600062508940e-03
+sea_water_y_velocity                                          Min = -6.269330908131114e-01  Min =  3.088055437606238e-01  Mean = -6.227564240960948e-03
+sea_water_temperature                                         Min =  1.113307490944862e+00  Min =  1.835694604206606e+01  Mean =  6.373356434929918e+00
+sea_water_salinity                                            Min =  3.190920274869992e+01  Min =  3.468966447277798e+01  Mean =  3.394251192197198e+01
+model_level_depth_at_cell_center                              Min = -4.947835505327654e+03  Min = -2.759201990130428e-01  Mean = -1.072657306339971e+03
+vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.027490699573559e-03
+vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.027490699573559e-03
+vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  9.903958837811462e-04
 
 Writing State:
   Valid time: 2004-01-04T06:00:00Z
-sea_surface_height_above_geoid                                Min = -2.717985394908582e-01  Min =  2.163436888178987e-01  Mean = -1.445697468449159e-02
-eastward_sea_water_velocity                                   Min = -3.639484518806218e-01  Min =  4.119079197852556e-01  Mean =  2.289456670054999e-03
-northward_sea_water_velocity                                  Min = -6.082474560263292e-01  Min =  2.782210511751242e-01  Mean = -6.375247228377748e-03
-sea_water_x_velocity                                          Min = -3.767758123220772e-01  Min =  4.227822450574988e-01  Mean =  2.240242120369659e-03
-sea_water_y_velocity                                          Min = -6.311865187586975e-01  Min =  3.158302745981109e-01  Mean = -6.514535016659166e-03
-sea_water_temperature                                         Min =  1.113307192921638e+00  Min =  1.835569562390854e+01  Mean =  6.380231466036375e+00
-sea_water_salinity                                            Min =  3.190889261172769e+01  Min =  3.468966445193264e+01  Mean =  3.394303283790245e+01
-model_level_depth_at_cell_center                              Min = -4.947835393801429e+03  Min = -2.709082037721209e-01  Mean = -1.072657703889663e+03
-vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.772815339887306e-04
-vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.772815339887306e-04
-vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  9.387649375734383e-04
+sea_surface_height_above_geoid                                Min = -2.667503769746205e-01  Min =  2.152490980282575e-01  Mean = -1.393849169419944e-02
+eastward_sea_water_velocity                                   Min = -3.530785430750991e-01  Min =  4.150405677688611e-01  Mean =  2.270464746372181e-03
+northward_sea_water_velocity                                  Min = -6.039828102384410e-01  Min =  2.793823478043381e-01  Mean = -6.431833495796028e-03
+sea_water_x_velocity                                          Min = -3.646520384820530e-01  Min =  4.365508124660933e-01  Mean =  2.220522436279680e-03
+sea_water_y_velocity                                          Min = -6.223780121316814e-01  Min =  3.177583352974236e-01  Mean = -6.572109655729782e-03
+sea_water_temperature                                         Min =  1.113307192921638e+00  Min =  1.835569562390854e+01  Mean =  6.371578963104998e+00
+sea_water_salinity                                            Min =  3.190889261172769e+01  Min =  3.468966445193264e+01  Mean =  3.394255442054819e+01
+model_level_depth_at_cell_center                              Min = -4.947835410781664e+03  Min = -2.731788617448945e-01  Mean = -1.072657348792298e+03
+vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.008094691996939e-03
+vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.008094691996939e-03
+vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  9.693981388340874e-04
 
 Writing State:
   Valid time: 2004-01-04T08:00:00Z
-sea_surface_height_above_geoid                                Min = -2.720753872767975e-01  Min =  2.169464388722175e-01  Mean = -1.438047602962067e-02
-eastward_sea_water_velocity                                   Min = -3.537687129876240e-01  Min =  4.260670741346140e-01  Mean =  2.521585665120589e-03
-northward_sea_water_velocity                                  Min = -6.081192654740669e-01  Min =  2.765681189594055e-01  Mean = -6.896131039592340e-03
-sea_water_x_velocity                                          Min = -3.593518560005167e-01  Min =  4.291002070700070e-01  Mean =  2.485704624951645e-03
-sea_water_y_velocity                                          Min = -6.207230010990477e-01  Min =  3.149489755377299e-01  Mean = -7.048654363481952e-03
-sea_water_temperature                                         Min =  1.113306894898415e+00  Min =  1.835444520575101e+01  Mean =  6.378451223178745e+00
-sea_water_salinity                                            Min =  3.190858247475546e+01  Min =  3.468966443108731e+01  Mean =  3.394308113097479e+01
-model_level_depth_at_cell_center                              Min = -4.947835341232673e+03  Min = -2.757040878062387e-01  Mean = -1.072657651260434e+03
-vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.573011016893252e-04
-vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.573011016893252e-04
-vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  9.167827372942649e-04
+sea_surface_height_above_geoid                                Min = -2.670886012503156e-01  Min =  2.165017219307203e-01  Mean = -1.388423848466442e-02
+eastward_sea_water_velocity                                   Min = -3.425038187012503e-01  Min =  4.241605331081498e-01  Mean =  2.482347278696310e-03
+northward_sea_water_velocity                                  Min = -6.033330810253941e-01  Min =  2.788092989514826e-01  Mean = -6.895700969261554e-03
+sea_water_x_velocity                                          Min = -3.485405721094499e-01  Min =  4.269515809172376e-01  Mean =  2.446061544397939e-03
+sea_water_y_velocity                                          Min = -6.128310273240520e-01  Min =  3.208396890930592e-01  Mean = -7.048450784231571e-03
+sea_water_temperature                                         Min =  1.113306894898415e+00  Min =  1.835444520575101e+01  Mean =  6.369834411031226e+00
+sea_water_salinity                                            Min =  3.190858247475546e+01  Min =  3.468966443108731e+01  Mean =  3.394259895110311e+01
+model_level_depth_at_cell_center                              Min = -4.947835358397523e+03  Min = -2.760897229046928e-01  Mean = -1.072657311295242e+03
+vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.839556991767290e-04
+vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.839556991767290e-04
+vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  9.412300710381130e-04
 
 Writing State:
   Valid time: 2004-01-04T10:00:00Z
-sea_surface_height_above_geoid                                Min = -2.737152686848827e-01  Min =  2.183681458179519e-01  Mean = -1.423200929109157e-02
-eastward_sea_water_velocity                                   Min = -3.428511423421430e-01  Min =  4.370759244736890e-01  Mean =  2.373447196262527e-03
-northward_sea_water_velocity                                  Min = -6.083600329813186e-01  Min =  2.732290197186678e-01  Mean = -7.291408157029750e-03
-sea_water_x_velocity                                          Min = -3.438173054490718e-01  Min =  4.381692505605377e-01  Mean =  2.341732767748750e-03
-sea_water_y_velocity                                          Min = -6.127171504754236e-01  Min =  3.111465560020999e-01  Mean = -7.448588549719522e-03
-sea_water_temperature                                         Min =  1.113306596875191e+00  Min =  1.835319478759349e+01  Mean =  6.376678164853432e+00
-sea_water_salinity                                            Min =  3.190827233778323e+01  Min =  3.468966441024196e+01  Mean =  3.394313327816016e+01
-model_level_depth_at_cell_center                              Min = -4.947835338842669e+03  Min = -2.752555381861868e-01  Mean = -1.072657549509704e+03
-vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.347438405079221e-04
-vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.347438405079221e-04
-vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  8.905515482592980e-04
+sea_surface_height_above_geoid                                Min = -2.677653795556453e-01  Min =  2.179532861693606e-01  Mean = -1.374511120882805e-02
+eastward_sea_water_velocity                                   Min = -3.453092046612333e-01  Min =  4.348358640859091e-01  Mean =  2.353481940600294e-03
+northward_sea_water_velocity                                  Min = -6.016579169830100e-01  Min =  2.754916158760837e-01  Mean = -7.239615840428634e-03
+sea_water_x_velocity                                          Min = -3.568355863862701e-01  Min =  4.370670252138320e-01  Mean =  2.320817852085698e-03
+sea_water_y_velocity                                          Min = -6.062423910092851e-01  Min =  3.193667174880684e-01  Mean = -7.396055265236659e-03
+sea_water_temperature                                         Min =  1.113306596875191e+00  Min =  1.835319478759349e+01  Mean =  6.368091083471736e+00
+sea_water_salinity                                            Min =  3.190827233778323e+01  Min =  3.468966441024196e+01  Mean =  3.394264789992839e+01
+model_level_depth_at_cell_center                              Min = -4.947835354571713e+03  Min = -2.758495476229504e-01  Mean = -1.072657215885018e+03
+vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.554344079348389e-04
+vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.554344079348389e-04
+vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  9.080660075490847e-04
 
 Writing State:
   Valid time: 2004-01-04T12:00:00Z
-sea_surface_height_above_geoid                                Min = -2.751058223789594e-01  Min =  2.199945726699415e-01  Mean = -1.407829599032937e-02
-eastward_sea_water_velocity                                   Min = -3.433352550231718e-01  Min =  4.401809038604790e-01  Mean =  2.012881436746191e-03
-northward_sea_water_velocity                                  Min = -6.086724496035143e-01  Min =  2.710889092649996e-01  Mean = -7.372076712852312e-03
-sea_water_x_velocity                                          Min = -3.581496675257080e-01  Min =  4.455291395101472e-01  Mean =  1.974504905850127e-03
-sea_water_y_velocity                                          Min = -6.094790223019040e-01  Min =  3.072112340362964e-01  Mean = -7.523555848009386e-03
-sea_water_temperature                                         Min =  1.113306298851967e+00  Min =  1.835194436943596e+01  Mean =  6.374899488739880e+00
-sea_water_salinity                                            Min =  3.190796220081100e+01  Min =  3.468966438939663e+01  Mean =  3.394318712872361e+01
-model_level_depth_at_cell_center                              Min = -4.947835374918664e+03  Min = -2.725138827017616e-01  Mean = -1.072657444128100e+03
-vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.093326810450010e-04
-vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.093326810450010e-04
-vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  8.598257131715159e-04
+sea_surface_height_above_geoid                                Min = -2.689306062427040e-01  Min =  2.196456633546001e-01  Mean = -1.356129621636671e-02
+eastward_sea_water_velocity                                   Min = -3.789470392946633e-01  Min =  4.374461220560537e-01  Mean =  2.037004267604133e-03
+northward_sea_water_velocity                                  Min = -5.997321047541578e-01  Min =  2.722783052904467e-01  Mean = -7.298745095186744e-03
+sea_water_x_velocity                                          Min = -3.952624821181267e-01  Min =  4.438295369462100e-01  Mean =  1.997215584059935e-03
+sea_water_y_velocity                                          Min = -6.029366488788744e-01  Min =  3.161129647922334e-01  Mean = -7.448787811972546e-03
+sea_water_temperature                                         Min =  1.113306298851967e+00  Min =  1.835194436943596e+01  Mean =  6.366334066820575e+00
+sea_water_salinity                                            Min =  3.190796220081100e+01  Min =  3.468966438939663e+01  Mean =  3.394269974746314e+01
+model_level_depth_at_cell_center                              Min = -4.947835390093581e+03  Min = -2.752123760149955e-01  Mean = -1.072657090017773e+03
+vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.200925642607979e-04
+vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.200925642607979e-04
+vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  8.660615031017867e-04
 
 Writing State:
   Valid time: 2004-01-04T14:00:00Z
-sea_surface_height_above_geoid                                Min = -2.771920857352185e-01  Min =  2.219086656967822e-01  Mean = -1.396376143888530e-02
-eastward_sea_water_velocity                                   Min = -3.906239835617248e-01  Min =  4.327184705775513e-01  Mean =  1.661626683738250e-03
-northward_sea_water_velocity                                  Min = -6.081051001130281e-01  Min =  2.715176260071593e-01  Mean = -7.075337760828864e-03
-sea_water_x_velocity                                          Min = -4.007845518453392e-01  Min =  4.417657979125180e-01  Mean =  1.608044253424831e-03
-sea_water_y_velocity                                          Min = -6.099303049912576e-01  Min =  3.048279183894196e-01  Mean = -7.214550713026585e-03
-sea_water_temperature                                         Min =  1.113306000828743e+00  Min =  1.835069395127844e+01  Mean =  6.373131134847238e+00
-sea_water_salinity                                            Min =  3.190765206383877e+01  Min =  3.468966436855128e+01  Mean =  3.394323654800991e+01
-model_level_depth_at_cell_center                              Min = -4.947835439285630e+03  Min = -2.780624085370778e-01  Mean = -1.072657365390560e+03
-vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  8.793365620779970e-04
-vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  8.793365620779970e-04
-vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  8.241782193847633e-04
+sea_surface_height_above_geoid                                Min = -2.701464134669639e-01  Min =  2.216651003763164e-01  Mean = -1.338964241282142e-02
+eastward_sea_water_velocity                                   Min = -4.091806916325914e-01  Min =  4.293340543386661e-01  Mean =  1.726337474863042e-03
+northward_sea_water_velocity                                  Min = -5.965185017322016e-01  Min =  2.707884701751284e-01  Mean = -7.016412319262328e-03
+sea_water_x_velocity                                          Min = -4.222839433181670e-01  Min =  4.393933478961224e-01  Mean =  1.673079950541595e-03
+sea_water_y_velocity                                          Min = -6.058966321855584e-01  Min =  3.130229299945815e-01  Mean = -7.153966294938648e-03
+sea_water_temperature                                         Min =  1.113306000828743e+00  Min =  1.835069395127844e+01  Mean =  6.364581735683601e+00
+sea_water_salinity                                            Min =  3.190765206383877e+01  Min =  3.468966436855128e+01  Mean =  3.394274896540063e+01
+model_level_depth_at_cell_center                              Min = -4.947835454894312e+03  Min = -2.816086614852665e-01  Mean = -1.072656972417047e+03
+vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  8.797610868161049e-04
+vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  8.797610868161049e-04
+vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  8.210762650478480e-04
 
 Writing State:
   Valid time: 2004-01-04T16:00:00Z
-sea_surface_height_above_geoid                                Min = -2.789620514547655e-01  Min =  2.243652406221650e-01  Mean = -1.389279663124207e-02
-eastward_sea_water_velocity                                   Min = -4.097457231650793e-01  Min =  4.315110428466511e-01  Mean =  1.534821768123962e-03
-northward_sea_water_velocity                                  Min = -6.044372054996220e-01  Min =  2.709846417335549e-01  Mean = -6.428690786808092e-03
-sea_water_x_velocity                                          Min = -4.158514434162637e-01  Min =  4.441792444976069e-01  Mean =  1.464927081380102e-03
-sea_water_y_velocity                                          Min = -6.081935004549324e-01  Min =  3.008956889475816e-01  Mean = -6.555221300824714e-03
-sea_water_temperature                                         Min =  1.113305702805519e+00  Min =  1.834944353312091e+01  Mean =  6.371504313490886e+00
-sea_water_salinity                                            Min =  3.190734192686654e+01  Min =  3.468966434770594e+01  Mean =  3.394326988472124e+01
-model_level_depth_at_cell_center                              Min = -4.947835526999123e+03  Min = -2.930191629270760e-01  Mean = -1.072657316342535e+03
-vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  8.440267764398797e-04
-vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  8.440267764398797e-04
-vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  7.839041254862544e-04
+sea_surface_height_above_geoid                                Min = -2.707395673624119e-01  Min =  2.242249260747987e-01  Mean = -1.328973168183193e-02
+eastward_sea_water_velocity                                   Min = -4.214799481580865e-01  Min =  4.338522475336590e-01  Mean =  1.613938415202242e-03
+northward_sea_water_velocity                                  Min = -5.948758189513487e-01  Min =  2.690234782197212e-01  Mean = -6.405345956933387e-03
+sea_water_x_velocity                                          Min = -4.270286877592570e-01  Min =  4.449856321964131e-01  Mean =  1.548496980120800e-03
+sea_water_y_velocity                                          Min = -6.075195326886870e-01  Min =  3.090961831439729e-01  Mean = -6.530222126045559e-03
+sea_water_temperature                                         Min =  1.113305702805519e+00  Min =  1.834944353312091e+01  Mean =  6.362974170858147e+00
+sea_water_salinity                                            Min =  3.190734192686654e+01  Min =  3.468966434770594e+01  Mean =  3.394278367321741e+01
+model_level_depth_at_cell_center                              Min = -4.947835543799308e+03  Min = -2.954939941624491e-01  Mean = -1.072656903685153e+03
+vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  8.381698401802323e-04
+vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  8.381698401802323e-04
+vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  7.782013940119098e-04
 
 Writing State:
   Valid time: 2004-01-04T18:00:00Z
-sea_surface_height_above_geoid                                Min = -2.792067648300045e-01  Min =  2.274892875674325e-01  Mean = -1.384045533291828e-02
-eastward_sea_water_velocity                                   Min = -3.918946516906722e-01  Min =  4.385041605564797e-01  Mean =  1.743876090734176e-03
-northward_sea_water_velocity                                  Min = -5.962643441275223e-01  Min =  2.717661650126398e-01  Mean = -5.663389608929104e-03
-sea_water_x_velocity                                          Min = -3.989848941370849e-01  Min =  4.529390314925711e-01  Mean =  1.666374205511280e-03
-sea_water_y_velocity                                          Min = -6.067902245508094e-01  Min =  2.942077317554871e-01  Mean = -5.781763809877065e-03
-sea_water_temperature                                         Min =  1.113305404782295e+00  Min =  1.834819311496339e+01  Mean =  6.370817281248680e+00
-sea_water_salinity                                            Min =  3.190703178989432e+01  Min =  3.468966432686061e+01  Mean =  3.394328531764729e+01
-model_level_depth_at_cell_center                              Min = -4.947835623410670e+03  Min = -3.098819323125277e-01  Mean = -1.072657280052513e+03
-vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  8.051022228237026e-04
-vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  8.051022228237026e-04
-vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  7.438507448095326e-04
+sea_surface_height_above_geoid                                Min = -2.713182541862730e-01  Min =  2.273609298119187e-01  Mean = -1.328361369647405e-02
+eastward_sea_water_velocity                                   Min = -4.053184018399227e-01  Min =  4.401631160422095e-01  Mean =  1.807437453732298e-03
+northward_sea_water_velocity                                  Min = -5.970385552788483e-01  Min =  2.677735345551570e-01  Mean = -5.672395154954342e-03
+sea_water_x_velocity                                          Min = -4.095024269378683e-01  Min =  4.538777468382959e-01  Mean =  1.737680626145642e-03
+sea_water_y_velocity                                          Min = -6.067225198472150e-01  Min =  3.053923860895594e-01  Mean = -5.789026073484208e-03
+sea_water_temperature                                         Min =  1.113305404782295e+00  Min =  1.834819311496339e+01  Mean =  6.362318670879609e+00
+sea_water_salinity                                            Min =  3.190703178989432e+01  Min =  3.468966432686061e+01  Mean =  3.394280147218998e+01
+model_level_depth_at_cell_center                              Min = -4.947835644080067e+03  Min = -3.112132228100518e-01  Mean = -1.072656898865804e+03
+vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  7.986730327103242e-04
+vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  7.986730327103242e-04
+vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  7.383450834466087e-04
 
 Writing State:
   Valid time: 2004-01-04T20:00:00Z
-sea_surface_height_above_geoid                                Min = -2.780561549663267e-01  Min =  2.308907503355378e-01  Mean = -1.377859397789697e-02
-eastward_sea_water_velocity                                   Min = -3.933432948988825e-01  Min =  4.393564952501995e-01  Mean =  2.229005404616823e-03
-northward_sea_water_velocity                                  Min = -5.945756776971637e-01  Min =  2.720488408241087e-01  Mean = -4.985293949794990e-03
-sea_water_x_velocity                                          Min = -3.940570049749461e-01  Min =  4.455126677828797e-01  Mean =  2.157758580605170e-03
-sea_water_y_velocity                                          Min = -6.023315711328602e-01  Min =  2.966652337199813e-01  Mean = -5.101598343857884e-03
-sea_water_temperature                                         Min =  1.113305106759072e+00  Min =  1.834694269680586e+01  Mean =  6.370989081389780e+00
-sea_water_salinity                                            Min =  3.190672165292209e+01  Min =  3.468966430601527e+01  Mean =  3.394328436048622e+01
-model_level_depth_at_cell_center                              Min = -4.947835709971053e+03  Min = -3.225833558937884e-01  Mean = -1.072657237507192e+03
-vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  7.719692617354145e-04
-vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  7.719692617354145e-04
-vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  7.108127434564129e-04
+sea_surface_height_above_geoid                                Min = -2.711513965588905e-01  Min =  2.306376345932243e-01  Mean = -1.332807429408197e-02
+eastward_sea_water_velocity                                   Min = -3.820703716587096e-01  Min =  4.397189793754108e-01  Mean =  2.262240333011850e-03
+northward_sea_water_velocity                                  Min = -5.961303049612598e-01  Min =  2.681104272440608e-01  Mean = -5.004000044892759e-03
+sea_water_x_velocity                                          Min = -3.879271414668540e-01  Min =  4.459548127349095e-01  Mean =  2.197090083497141e-03
+sea_water_y_velocity                                          Min = -6.029415135074291e-01  Min =  3.040810116718476e-01  Mean = -5.118335190166467e-03
+sea_water_temperature                                         Min =  1.113305106759072e+00  Min =  1.834694269680586e+01  Mean =  6.362531012597867e+00
+sea_water_salinity                                            Min =  3.190672165292209e+01  Min =  3.468966430601527e+01  Mean =  3.394280338688933e+01
+model_level_depth_at_cell_center                              Min = -4.947835738129566e+03  Min = -3.238605418909397e-01  Mean = -1.072656928695436e+03
+vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  7.628243423103186e-04
+vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  7.628243423103186e-04
+vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  7.021191426516978e-04
 
 Writing State:
   Valid time: 2004-01-04T22:00:00Z
-sea_surface_height_above_geoid                                Min = -2.764669626488911e-01  Min =  2.337062769078341e-01  Mean = -1.366260903875230e-02
-eastward_sea_water_velocity                                   Min = -3.991854350181600e-01  Min =  4.388566404966817e-01  Mean =  2.832230716678151e-03
-northward_sea_water_velocity                                  Min = -5.898426915563927e-01  Min =  2.810409723242589e-01  Mean = -4.488672357491554e-03
-sea_water_x_velocity                                          Min = -4.016604054926077e-01  Min =  4.469243003441865e-01  Mean =  2.778564734923995e-03
-sea_water_y_velocity                                          Min = -5.949735737589060e-01  Min =  2.925442191105886e-01  Mean = -4.606979083819693e-03
-sea_water_temperature                                         Min =  1.113304808735847e+00  Min =  1.834569227864834e+01  Mean =  6.371207360850091e+00
-sea_water_salinity                                            Min =  3.190641151594986e+01  Min =  3.468966428516993e+01  Mean =  3.394327247924794e+01
-model_level_depth_at_cell_center                              Min = -4.947835772116502e+03  Min = -3.332000424940674e-01  Mean = -1.072657158451145e+03
-vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  7.517750503269180e-04
-vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  7.517750503269180e-04
-vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  6.915999889488515e-04
+sea_surface_height_above_geoid                                Min = -2.697438914186735e-01  Min =  2.332618552127310e-01  Mean = -1.329342283010006e-02
+eastward_sea_water_velocity                                   Min = -3.835851189390342e-01  Min =  4.397034551148972e-01  Mean =  2.839980311641150e-03
+northward_sea_water_velocity                                  Min = -5.920626616588350e-01  Min =  2.710963918636555e-01  Mean = -4.489975979840068e-03
+sea_water_x_velocity                                          Min = -3.917942768294175e-01  Min =  4.538679987067544e-01  Mean =  2.785339494330125e-03
+sea_water_y_velocity                                          Min = -5.962177786286887e-01  Min =  3.048683269331219e-01  Mean = -4.606135995559422e-03
+sea_water_temperature                                         Min =  1.113304808735847e+00  Min =  1.834569227864834e+01  Mean =  6.362786099861478e+00
+sea_water_salinity                                            Min =  3.190641151594986e+01  Min =  3.468966428516993e+01  Mean =  3.394279379254837e+01
+model_level_depth_at_cell_center                              Min = -4.947835808258600e+03  Min = -3.348054794148940e-01  Mean = -1.072656905022711e+03
+vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  7.372420410920627e-04
+vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  7.372420410920627e-04
+vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  6.797037874447909e-04
 
 Writing State:
   Valid time: 2004-01-05T00:00:00Z
-sea_surface_height_above_geoid                                Min = -2.754428943515651e-01  Min =  2.350111482693902e-01  Mean = -1.346438919908307e-02
-eastward_sea_water_velocity                                   Min = -3.882307089762136e-01  Min =  4.484819401527529e-01  Mean =  3.391496729341567e-03
-northward_sea_water_velocity                                  Min = -5.818964987323317e-01  Min =  2.711354029127849e-01  Mean = -4.142221632274891e-03
-sea_water_x_velocity                                          Min = -3.975189087670030e-01  Min =  4.619612850741819e-01  Mean =  3.357653648236245e-03
-sea_water_y_velocity                                          Min = -5.850957056300766e-01  Min =  3.003823855709111e-01  Mean = -4.262892443952447e-03
-sea_water_temperature                                         Min =  1.113304510712624e+00  Min =  1.834444186049081e+01  Mean =  6.370760219521891e+00
-sea_water_salinity                                            Min =  3.190610137897763e+01  Min =  3.468966426432459e+01  Mean =  3.394325701612563e+01
-model_level_depth_at_cell_center                              Min = -4.947835814970259e+03  Min = -3.445853659512257e-01  Mean = -1.072657023858405e+03
-vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  7.493537723977083e-04
-vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  7.493537723977083e-04
-vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  6.909437618823358e-04
+sea_surface_height_above_geoid                                Min = -2.682479891618843e-01  Min =  2.344505695186140e-01  Mean = -1.306345220433900e-02
+eastward_sea_water_velocity                                   Min = -3.725192613272599e-01  Min =  4.442101340984217e-01  Mean =  3.388604777933311e-03
+northward_sea_water_velocity                                  Min = -5.843450278795153e-01  Min =  2.733110349651849e-01  Mean = -4.112340416253392e-03
+sea_water_x_velocity                                          Min = -3.850058613223338e-01  Min =  4.625990448200256e-01  Mean =  3.346318121418999e-03
+sea_water_y_velocity                                          Min = -5.868022558846963e-01  Min =  3.044897629310427e-01  Mean = -4.231042216119537e-03
+sea_water_temperature                                         Min =  1.113304510712624e+00  Min =  1.834444186049081e+01  Mean =  6.362370087505377e+00
+sea_water_salinity                                            Min =  3.190610137897763e+01  Min =  3.468966426432459e+01  Mean =  3.394277905904278e+01
+model_level_depth_at_cell_center                              Min = -4.947835853560839e+03  Min = -3.458361171208577e-01  Mean = -1.072656748866683e+03
+vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  7.325720274998813e-04
+vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  7.325720274998813e-04
+vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  6.786874538077241e-04
 
 Writing State:
   Valid time: 2004-01-05T02:00:00Z
-sea_surface_height_above_geoid                                Min = -2.752531527443156e-01  Min =  2.342886036261077e-01  Mean = -1.316522592326144e-02
-eastward_sea_water_velocity                                   Min = -3.625127051667167e-01  Min =  4.410443839947570e-01  Mean =  3.813835908851361e-03
-northward_sea_water_velocity                                  Min = -5.701650225386626e-01  Min =  2.731649163367538e-01  Mean = -3.833446424143978e-03
-sea_water_x_velocity                                          Min = -3.792117705158402e-01  Min =  4.604379234115442e-01  Mean =  3.792095449636663e-03
-sea_water_y_velocity                                          Min = -5.726191594409616e-01  Min =  3.090298953190277e-01  Mean = -3.954076732583946e-03
-sea_water_temperature                                         Min =  1.113304212689400e+00  Min =  1.834319144233329e+01  Mean =  6.369315426903753e+00
-sea_water_salinity                                            Min =  3.190579124200540e+01  Min =  3.468966424347925e+01  Mean =  3.394324345718589e+01
-model_level_depth_at_cell_center                              Min = -4.947835852405159e+03  Min = -3.549907414412238e-01  Mean = -1.072656821050353e+03
-vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  7.588034990445605e-04
-vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  7.588034990445605e-04
-vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  7.021743673963024e-04
+sea_surface_height_above_geoid                                Min = -2.671733313870335e-01  Min =  2.337859614301890e-01  Mean = -1.262097672311547e-02
+eastward_sea_water_velocity                                   Min = -3.509461758804799e-01  Min =  4.331416916671740e-01  Mean =  3.812840645546601e-03
+northward_sea_water_velocity                                  Min = -5.724982414923092e-01  Min =  2.737924090295587e-01  Mean = -3.778184799438322e-03
+sea_water_x_velocity                                          Min = -3.678745552246390e-01  Min =  4.588679044597606e-01  Mean =  3.781535588664951e-03
+sea_water_y_velocity                                          Min = -5.745943671411041e-01  Min =  3.136280009209407e-01  Mean = -3.897468520462026e-03
+sea_water_temperature                                         Min =  1.113304212689400e+00  Min =  1.834319144233329e+01  Mean =  6.360953204788693e+00
+sea_water_salinity                                            Min =  3.190579124200540e+01  Min =  3.468966424347925e+01  Mean =  3.394276453871086e+01
+model_level_depth_at_cell_center                              Min = -4.947835885173575e+03  Min = -3.552741400314002e-01  Mean = -1.072656448572686e+03
+vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  7.429332571894738e-04
+vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  7.429332571894738e-04
+vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  6.907153918562855e-04
 
 Writing State:
   Valid time: 2004-01-05T04:00:00Z
-sea_surface_height_above_geoid                                Min = -2.753280524069027e-01  Min =  2.316831509225342e-01  Mean = -1.273253727814875e-02
-eastward_sea_water_velocity                                   Min = -3.385961211967780e-01  Min =  4.415593521412226e-01  Mean =  4.093914908753928e-03
-northward_sea_water_velocity                                  Min = -5.551494655339262e-01  Min =  2.825405336684477e-01  Mean = -3.444190382730412e-03
-sea_water_x_velocity                                          Min = -3.499097362826176e-01  Min =  4.448225935539815e-01  Mean =  4.072164324904658e-03
-sea_water_y_velocity                                          Min = -5.579590368526085e-01  Min =  3.161431754193538e-01  Mean = -3.562340785833724e-03
-sea_water_temperature                                         Min =  1.113303914666176e+00  Min =  1.834194102417576e+01  Mean =  6.367756133444662e+00
-sea_water_salinity                                            Min =  3.190548110503317e+01  Min =  3.468966422263391e+01  Mean =  3.394323290671620e+01
-model_level_depth_at_cell_center                              Min = -4.947835895560991e+03  Min = -3.470015622967696e-01  Mean = -1.072656527824900e+03
-vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  7.783899924439465e-04
-vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  7.783899924439465e-04
-vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  7.257123030978926e-04
+sea_surface_height_above_geoid                                Min = -2.662972671421093e-01  Min =  2.313790280400708e-01  Mean = -1.204267462815563e-02
+eastward_sea_water_velocity                                   Min = -3.273063475499028e-01  Min =  4.405006098702339e-01  Mean =  4.102629849425341e-03
+northward_sea_water_velocity                                  Min = -5.568145140925267e-01  Min =  2.739536676952679e-01  Mean = -3.377069565288336e-03
+sea_water_x_velocity                                          Min = -3.433216127436561e-01  Min =  4.450614396537108e-01  Mean =  4.078623489231613e-03
+sea_water_y_velocity                                          Min = -5.594715973026079e-01  Min =  3.203088441786791e-01  Mean = -3.494537355688341e-03
+sea_water_temperature                                         Min =  1.113303914666176e+00  Min =  1.834194102417576e+01  Mean =  6.359427247039152e+00
+sea_water_salinity                                            Min =  3.190548110503317e+01  Min =  3.468966422263391e+01  Mean =  3.394275144240232e+01
+model_level_depth_at_cell_center                              Min = -4.947835918793912e+03  Min = -3.464841566533032e-01  Mean = -1.072656056270590e+03
+vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  7.657373662661952e-04
+vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  7.657373662661952e-04
+vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  7.167136673979552e-04
 
 Writing State:
   Valid time: 2004-01-05T06:00:00Z
-sea_surface_height_above_geoid                                Min = -2.748252617477421e-01  Min =  2.280264021439305e-01  Mean = -1.215005766461958e-02
-eastward_sea_water_velocity                                   Min = -3.094880708479912e-01  Min =  4.661912398691923e-01  Mean =  4.293649152240802e-03
-northward_sea_water_velocity                                  Min = -5.389349250176358e-01  Min =  3.076026673263938e-01  Mean = -2.894743397208817e-03
-sea_water_x_velocity                                          Min = -3.166110347465517e-01  Min =  4.684097455435488e-01  Mean =  4.263569996185109e-03
-sea_water_y_velocity                                          Min = -5.464464654008512e-01  Min =  3.621352136394058e-01  Mean = -3.009910212522256e-03
-sea_water_temperature                                         Min =  1.113303616642952e+00  Min =  1.834069060601824e+01  Mean =  6.366301687934741e+00
-sea_water_salinity                                            Min =  3.190517096806094e+01  Min =  3.468966420178857e+01  Mean =  3.394322110213472e+01
-model_level_depth_at_cell_center                              Min = -4.947835948634949e+03  Min = -3.334425009837373e-01  Mean = -1.072656133030559e+03
-vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  8.047215068195951e-04
-vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  8.047215068195951e-04
-vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  7.544422138025519e-04
+sea_surface_height_above_geoid                                Min = -2.654098887373446e-01  Min =  2.279184433427566e-01  Mean = -1.143821413508932e-02
+eastward_sea_water_velocity                                   Min = -3.393627534031542e-01  Min =  4.662055237004198e-01  Mean =  4.316945857848828e-03
+northward_sea_water_velocity                                  Min = -5.402664720811470e-01  Min =  2.918672085002328e-01  Mean = -2.832177445833250e-03
+sea_water_x_velocity                                          Min = -3.455379215929983e-01  Min =  4.703764024704116e-01  Mean =  4.295072886581058e-03
+sea_water_y_velocity                                          Min = -5.470323103031107e-01  Min =  3.518881189390902e-01  Mean = -2.947067481342256e-03
+sea_water_temperature                                         Min =  1.113303616642952e+00  Min =  1.834069060601824e+01  Mean =  6.358010195985202e+00
+sea_water_salinity                                            Min =  3.190517096806094e+01  Min =  3.468966420178857e+01  Mean =  3.394273738643570e+01
+model_level_depth_at_cell_center                              Min = -4.947835967910391e+03  Min = -3.324655487116126e-01  Mean = -1.072655646505282e+03
+vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  7.964464245784882e-04
+vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  7.964464245784882e-04
+vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  7.489781463046411e-04
 
 Writing State:
   Valid time: 2004-01-05T08:00:00Z
-sea_surface_height_above_geoid                                Min = -2.732157540027059e-01  Min =  2.255523044487987e-01  Mean = -1.145558086123151e-02
-eastward_sea_water_velocity                                   Min = -3.472837856983542e-01  Min =  4.903435184219316e-01  Mean =  4.492755508316239e-03
-northward_sea_water_velocity                                  Min = -5.521536504531537e-01  Min =  3.471674828532968e-01  Mean = -2.171184425196540e-03
-sea_water_x_velocity                                          Min = -3.533066391900242e-01  Min =  4.969081134283586e-01  Mean =  4.454321350534057e-03
-sea_water_y_velocity                                          Min = -5.557127419408939e-01  Min =  4.398461268353887e-01  Mean = -2.285302731710012e-03
-sea_water_temperature                                         Min =  1.113303318619728e+00  Min =  1.833944018786071e+01  Mean =  6.364937423693953e+00
-sea_water_salinity                                            Min =  3.190486083108871e+01  Min =  3.468966418094323e+01  Mean =  3.394320277799105e+01
-model_level_depth_at_cell_center                              Min = -4.947836023548175e+03  Min = -3.188446399575904e-01  Mean = -1.072655662248022e+03
-vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  8.410569433618061e-04
-vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  8.410569433618061e-04
-vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  7.929813235270873e-04
+sea_surface_height_above_geoid                                Min = -2.639052535035936e-01  Min =  2.255454738167985e-01  Mean = -1.087151896896505e-02
+eastward_sea_water_velocity                                   Min = -3.744520510093702e-01  Min =  4.907542307070260e-01  Mean =  4.532397931886758e-03
+northward_sea_water_velocity                                  Min = -5.546020578049803e-01  Min =  3.471109852273318e-01  Mean = -2.126477618334090e-03
+sea_water_x_velocity                                          Min = -3.820829056055640e-01  Min =  4.990509844122035e-01  Mean =  4.507260943650190e-03
+sea_water_y_velocity                                          Min = -5.577059606876631e-01  Min =  4.342555598918217e-01  Mean = -2.240109490139875e-03
+sea_water_temperature                                         Min =  1.113303318619728e+00  Min =  1.833944018786071e+01  Mean =  6.356679801990643e+00
+sea_water_salinity                                            Min =  3.190486083108871e+01  Min =  3.468966418094323e+01  Mean =  3.394271803085668e+01
+model_level_depth_at_cell_center                              Min = -4.947836049021795e+03  Min = -3.176147854184358e-01  Mean = -1.072655262660498e+03
+vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  8.295932396987197e-04
+vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  8.295932396987197e-04
+vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  7.852918275179528e-04
 
 Writing State:
   Valid time: 2004-01-05T10:00:00Z
-sea_surface_height_above_geoid                                Min = -2.705399238220804e-01  Min =  2.249329191684095e-01  Mean = -1.073225573936434e-02
-eastward_sea_water_velocity                                   Min = -3.763292212895836e-01  Min =  5.125816343852878e-01  Mean =  4.743940422123605e-03
-northward_sea_water_velocity                                  Min = -5.627079288480503e-01  Min =  4.265320838217769e-01  Mean = -1.302855168424609e-03
-sea_water_x_velocity                                          Min = -3.890062661462093e-01  Min =  5.236421098196005e-01  Mean =  4.703298957163295e-03
-sea_water_y_velocity                                          Min = -5.650707047891115e-01  Min =  5.408076309214955e-01  Mean = -1.418578615084371e-03
-sea_water_temperature                                         Min =  1.113303020596504e+00  Min =  1.833818976970318e+01  Mean =  6.363654311699491e+00
-sea_water_salinity                                            Min =  3.190455069411648e+01  Min =  3.468966416009789e+01  Mean =  3.394317414389214e+01
-model_level_depth_at_cell_center                              Min = -4.947836140756492e+03  Min = -3.032923630424136e-01  Mean = -1.072655171932977e+03
-vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  8.794728886229455e-04
-vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  8.794728886229455e-04
-vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  8.343346749739502e-04
+sea_surface_height_above_geoid                                Min = -2.622962291219753e-01  Min =  2.247835573886836e-01  Mean = -1.032275381278793e-02
+eastward_sea_water_velocity                                   Min = -3.952861712158309e-01  Min =  5.117349852082308e-01  Mean =  4.795296300402130e-03
+northward_sea_water_velocity                                  Min = -5.663056259551655e-01  Min =  4.278083999084665e-01  Mean = -1.283847352989289e-03
+sea_water_x_velocity                                          Min = -4.076037509322748e-01  Min =  5.256356896866535e-01  Mean =  4.763441267345893e-03
+sea_water_y_velocity                                          Min = -5.687279473599278e-01  Min =  5.400063387292564e-01  Mean = -1.398559611624762e-03
+sea_water_temperature                                         Min =  1.113303020596504e+00  Min =  1.833818976970318e+01  Mean =  6.355421810599302e+00
+sea_water_salinity                                            Min =  3.190455069411648e+01  Min =  3.468966416009789e+01  Mean =  3.394269003785954e+01
+model_level_depth_at_cell_center                              Min = -4.947836178598857e+03  Min = -3.023552235093705e-01  Mean = -1.072654891134236e+03
+vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  8.668072946212843e-04
+vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  8.668072946212843e-04
+vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  8.246262498565592e-04
 
 Writing State:
   Valid time: 2004-01-05T12:00:00Z
-sea_surface_height_above_geoid                                Min = -2.673285653400115e-01  Min =  2.229135717371488e-01  Mean = -1.005811793848502e-02
-eastward_sea_water_velocity                                   Min = -4.156361261594896e-01  Min =  5.312012525741379e-01  Mean =  5.061209761107539e-03
-northward_sea_water_velocity                                  Min = -5.668001321888602e-01  Min =  5.079359362784960e-01  Mean = -3.163402474178821e-04
-sea_water_x_velocity                                          Min = -4.360230055308408e-01  Min =  5.465551892451858e-01  Mean =  5.024618099739705e-03
-sea_water_y_velocity                                          Min = -5.749755583709480e-01  Min =  6.612830823800255e-01  Mean = -4.348149847836422e-04
-sea_water_temperature                                         Min =  1.113302722573280e+00  Min =  1.833693935154566e+01  Mean =  6.362448351171565e+00
-sea_water_salinity                                            Min =  3.190424055714426e+01  Min =  3.468966413925255e+01  Mean =  3.394313407647056e+01
-model_level_depth_at_cell_center                              Min = -4.947836312757896e+03  Min = -2.881855311060858e-01  Mean = -1.072654715110031e+03
-vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.233366524281589e-04
-vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.233366524281589e-04
-vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  8.802920896659872e-04
+sea_surface_height_above_geoid                                Min = -2.598428608048121e-01  Min =  2.225613699885327e-01  Mean = -9.727815220399201e-03
+eastward_sea_water_velocity                                   Min = -4.188223360431283e-01  Min =  5.281861011779345e-01  Mean =  5.109792694887399e-03
+northward_sea_water_velocity                                  Min = -5.714971094053978e-01  Min =  5.134203837839992e-01  Mean = -3.253018451720256e-04
+sea_water_x_velocity                                          Min = -4.369762351117025e-01  Min =  5.460959641651514e-01  Mean =  5.071558552081373e-03
+sea_water_y_velocity                                          Min = -5.793394180414650e-01  Min =  6.634146469086726e-01  Mean = -4.423612619001443e-04
+sea_water_temperature                                         Min =  1.113302722573280e+00  Min =  1.833693935154566e+01  Mean =  6.354233188414068e+00
+sea_water_salinity                                            Min =  3.190424055714426e+01  Min =  3.468966413925255e+01  Mean =  3.394265276061984e+01
+model_level_depth_at_cell_center                              Min = -4.947836359672779e+03  Min = -2.885813336183667e-01  Mean = -1.072654488225666e+03
+vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.072442916581411e-04
+vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.072442916581411e-04
+vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  8.678621926423486e-04
 
 Writing State:
   Valid time: 2004-01-05T14:00:00Z
-sea_surface_height_above_geoid                                Min = -2.643182758767412e-01  Min =  2.215469959853879e-01  Mean = -9.414021615395682e-03
-eastward_sea_water_velocity                                   Min = -4.675175565054102e-01  Min =  5.443190593595663e-01  Mean =  5.542866342470217e-03
-northward_sea_water_velocity                                  Min = -5.620637174162977e-01  Min =  6.109454955939895e-01  Mean =  6.582866493243756e-04
-sea_water_x_velocity                                          Min = -4.891021189853508e-01  Min =  5.629576298363680e-01  Mean =  5.513188633186738e-03
-sea_water_y_velocity                                          Min = -5.748561544912634e-01  Min =  7.829822394426873e-01  Mean =  5.368038395846108e-04
-sea_water_temperature                                         Min =  1.113302424550057e+00  Min =  1.833568893338813e+01  Mean =  6.361337570852815e+00
-sea_water_salinity                                            Min =  3.190393042017202e+01  Min =  3.468966411840721e+01  Mean =  3.394308342977210e+01
-model_level_depth_at_cell_center                              Min = -4.947836517243220e+03  Min = -2.738623934527364e-01  Mean = -1.072654278843973e+03
-vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.747434645222653e-04
-vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.747434645222653e-04
-vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  9.348567337871246e-04
+sea_surface_height_above_geoid                                Min = -2.568112252973403e-01  Min =  2.207619406024607e-01  Mean = -9.011796178709178e-03
+eastward_sea_water_velocity                                   Min = -4.696370048687238e-01  Min =  5.394084921717078e-01  Mean =  5.564963212180919e-03
+northward_sea_water_velocity                                  Min = -5.674999061475599e-01  Min =  6.068158605909412e-01  Mean =  6.293636468366700e-04
+sea_water_x_velocity                                          Min = -4.895981746668574e-01  Min =  5.592016864438468e-01  Mean =  5.525396106398267e-03
+sea_water_y_velocity                                          Min = -5.795492785709953e-01  Min =  7.856971849482878e-01  Mean =  5.094439673540073e-04
+sea_water_temperature                                         Min =  1.113302424550057e+00  Min =  1.833568893338813e+01  Mean =  6.353138059008497e+00
+sea_water_salinity                                            Min =  3.190393042017202e+01  Min =  3.468966411840721e+01  Mean =  3.394260705813372e+01
+model_level_depth_at_cell_center                              Min = -4.947836564060841e+03  Min = -2.755799417454980e-01  Mean = -1.072654003029317e+03
+vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.568042674630432e-04
+vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.568042674630432e-04
+vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  9.188107656939045e-04
 
 Writing State:
   Valid time: 2004-01-05T16:00:00Z
-sea_surface_height_above_geoid                                Min = -2.621691646036033e-01  Min =  2.220235603581087e-01  Mean = -8.619596021853221e-03
-eastward_sea_water_velocity                                   Min = -4.326912269601074e-01  Min =  5.519879731341243e-01  Mean =  6.316381488475932e-03
-northward_sea_water_velocity                                  Min = -5.487307025514001e-01  Min =  6.418989077708955e-01  Mean =  9.913725022071052e-04
-sea_water_x_velocity                                          Min = -4.548020622419251e-01  Min =  5.705179666850623e-01  Mean =  6.295078088122772e-03
-sea_water_y_velocity                                          Min = -5.645937250250993e-01  Min =  8.262655021137409e-01  Mean =  8.661839090331581e-04
-sea_water_temperature                                         Min =  1.113302126526833e+00  Min =  1.833443851523061e+01  Mean =  6.360404596051063e+00
-sea_water_salinity                                            Min =  3.190362028319979e+01  Min =  3.468966409756187e+01  Mean =  3.394302242031655e+01
-model_level_depth_at_cell_center                              Min = -4.947836691872555e+03  Min = -2.625084283033874e-01  Mean = -1.072653740333824e+03
-vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.019591556913228e-03
-vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.019591556913228e-03
-vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  9.813814831332911e-04
+sea_surface_height_above_geoid                                Min = -2.540915383406804e-01  Min =  2.213915004777419e-01  Mean = -8.067710271260280e-03
+eastward_sea_water_velocity                                   Min = -4.345048007383223e-01  Min =  5.442749537524453e-01  Mean =  6.293771666434654e-03
+northward_sea_water_velocity                                  Min = -5.543553858094549e-01  Min =  6.283652258972380e-01  Mean =  9.613964862681230e-04
+sea_water_x_velocity                                          Min = -4.556945040314456e-01  Min =  5.648294837746061e-01  Mean =  6.262185279739060e-03
+sea_water_y_velocity                                          Min = -5.691669818040441e-01  Min =  8.278185836716569e-01  Mean =  8.378526384718577e-04
+sea_water_temperature                                         Min =  1.113302126526833e+00  Min =  1.833443851523061e+01  Mean =  6.352219586875210e+00
+sea_water_salinity                                            Min =  3.190362028319979e+01  Min =  3.468966409756187e+01  Mean =  3.394255152962045e+01
+model_level_depth_at_cell_center                              Min = -4.947836731093284e+03  Min = -2.642750187579208e-01  Mean = -1.072653362649631e+03
+vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.004742949041143e-03
+vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.004742949041143e-03
+vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  9.667756859454267e-04
 
 Writing State:
   Valid time: 2004-01-05T18:00:00Z
-sea_surface_height_above_geoid                                Min = -2.616310620951734e-01  Min =  2.228135829835506e-01  Mean = -7.872392053179337e-03
-eastward_sea_water_velocity                                   Min = -3.622205111340048e-01  Min =  5.525212847799704e-01  Mean =  6.924734441722549e-03
-northward_sea_water_velocity                                  Min = -5.298834667748128e-01  Min =  5.942439923229873e-01  Mean =  7.165492695766055e-04
-sea_water_x_velocity                                          Min = -3.819305078461955e-01  Min =  5.705473375392397e-01  Mean =  6.909486612233129e-03
-sea_water_y_velocity                                          Min = -5.478947100520541e-01  Min =  7.803452500515181e-01  Mean =  5.955274027153658e-04
-sea_water_temperature                                         Min =  1.113301828503609e+00  Min =  1.833318809707308e+01  Mean =  6.360246322737309e+00
-sea_water_salinity                                            Min =  3.190331014622756e+01  Min =  3.468966407671653e+01  Mean =  3.394295523577776e+01
-model_level_depth_at_cell_center                              Min = -4.947836814950526e+03  Min = -2.542046517580554e-01  Mean = -1.072653233794809e+03
-vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.054286508863870e-03
-vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.054286508863870e-03
-vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  1.017899093189379e-03
+sea_surface_height_above_geoid                                Min = -2.531204013896148e-01  Min =  2.222004771483354e-01  Mean = -7.220201650446059e-03
+eastward_sea_water_velocity                                   Min = -3.648166415124561e-01  Min =  5.436384118544240e-01  Mean =  6.861346397676696e-03
+northward_sea_water_velocity                                  Min = -5.352282915976180e-01  Min =  5.792845899212431e-01  Mean =  7.119407437510385e-04
+sea_water_x_velocity                                          Min = -3.842414918080438e-01  Min =  5.636667741515327e-01  Mean =  6.842239215119198e-03
+sea_water_y_velocity                                          Min = -5.521212535426994e-01  Min =  7.798762591894172e-01  Mean =  5.930437695427406e-04
+sea_water_temperature                                         Min =  1.113301828503609e+00  Min =  1.833318809707308e+01  Mean =  6.352081244075112e+00
+sea_water_salinity                                            Min =  3.190331014622756e+01  Min =  3.468966407671653e+01  Mean =  3.394248832743603e+01
+model_level_depth_at_cell_center                              Min = -4.947836844301721e+03  Min = -2.559557516334611e-01  Mean = -1.072652787781856e+03
+vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.042045859037573e-03
+vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.042045859037573e-03
+vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  1.005607965682295e-03
 
 Writing State:
   Valid time: 2004-01-05T20:00:00Z
-sea_surface_height_above_geoid                                Min = -2.621619481329963e-01  Min =  2.233068744214564e-01  Mean = -7.082042127209295e-03
-eastward_sea_water_velocity                                   Min = -3.310206644158740e-01  Min =  5.492235127237158e-01  Mean =  7.056691650218713e-03
-northward_sea_water_velocity                                  Min = -5.147236135668739e-01  Min =  4.936989574213128e-01  Mean =  1.863565253288426e-04
-sea_water_x_velocity                                          Min = -3.412596613433015e-01  Min =  5.652958868179409e-01  Mean =  7.044285620715092e-03
-sea_water_y_velocity                                          Min = -5.291892950410038e-01  Min =  6.874763569768875e-01  Mean =  7.958728424325940e-05
-sea_water_temperature                                         Min =  1.113301530480385e+00  Min =  1.833193767891556e+01  Mean =  6.360756920284085e+00
-sea_water_salinity                                            Min =  3.190300000925533e+01  Min =  3.468966405587118e+01  Mean =  3.394288205211299e+01
-model_level_depth_at_cell_center                              Min = -4.947836878159987e+03  Min = -2.498368422273885e-01  Mean = -1.072652697699269e+03
-vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.072626374263363e-03
-vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.072626374263363e-03
-vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  1.038299577788213e-03
+sea_surface_height_above_geoid                                Min = -2.537496454701209e-01  Min =  2.227651428552493e-01  Mean = -6.447295465309632e-03
+eastward_sea_water_velocity                                   Min = -3.200872087542530e-01  Min =  5.437947204138659e-01  Mean =  6.981748068058872e-03
+northward_sea_water_velocity                                  Min = -5.191891511452638e-01  Min =  4.779799377254540e-01  Mean =  2.285238920215260e-04
+sea_water_x_velocity                                          Min = -3.292462996515916e-01  Min =  5.603048472966883e-01  Mean =  6.972932997549411e-03
+sea_water_y_velocity                                          Min = -5.330313889414872e-01  Min =  6.710182203561220e-01  Mean =  1.249371257725416e-04
+sea_water_temperature                                         Min =  1.113301530480385e+00  Min =  1.833193767891556e+01  Mean =  6.352613929664261e+00
+sea_water_salinity                                            Min =  3.190300000925533e+01  Min =  3.468966405587118e+01  Mean =  3.394241623060874e+01
+model_level_depth_at_cell_center                              Min = -4.947836898636164e+03  Min = -2.516240472299763e-01  Mean = -1.072652263467234e+03
+vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.059527146383207e-03
+vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.059527146383207e-03
+vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  1.025458223777612e-03
 
 Writing State:
   Valid time: 2004-01-05T22:00:00Z
-sea_surface_height_above_geoid                                Min = -2.630553056111709e-01  Min =  2.249886234611250e-01  Mean = -6.371848774244967e-03
-eastward_sea_water_velocity                                   Min = -3.374453359310264e-01  Min =  5.456319275860585e-01  Mean =  6.726090302483225e-03
-northward_sea_water_velocity                                  Min = -5.074613163264756e-01  Min =  4.330047235376319e-01  Mean = -1.653702443450337e-04
-sea_water_x_velocity                                          Min = -3.429770310167764e-01  Min =  5.584003294561452e-01  Mean =  6.715599250195012e-03
-sea_water_y_velocity                                          Min = -5.116717552055084e-01  Min =  5.741845381329582e-01  Mean = -2.516593044725964e-04
-sea_water_temperature                                         Min =  1.113301232457161e+00  Min =  1.833068726075803e+01  Mean =  6.361356620226887e+00
-sea_water_salinity                                            Min =  3.190268987228310e+01  Min =  3.468966403502584e+01  Mean =  3.394279896157488e+01
-model_level_depth_at_cell_center                              Min = -4.947836899719797e+03  Min = -2.502378680978535e-01  Mean = -1.072652215920691e+03
-vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.079153666626729e-03
-vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.079153666626729e-03
-vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  1.046567812659719e-03
+sea_surface_height_above_geoid                                Min = -2.550130065796539e-01  Min =  2.239720708003006e-01  Mean = -5.836868997825766e-03
+eastward_sea_water_velocity                                   Min = -3.235907029411374e-01  Min =  5.417049277233695e-01  Mean =  6.682410018676746e-03
+northward_sea_water_velocity                                  Min = -5.117326171788025e-01  Min =  4.546924585728508e-01  Mean = -7.588459984712489e-05
+sea_water_x_velocity                                          Min = -3.334183174067548e-01  Min =  5.562249214751237e-01  Mean =  6.679006765578610e-03
+sea_water_y_velocity                                          Min = -5.150018310250566e-01  Min =  5.573641125454556e-01  Mean = -1.576698968514683e-04
+sea_water_temperature                                         Min =  1.113301232457161e+00  Min =  1.833068726075803e+01  Mean =  6.353235774245354e+00
+sea_water_salinity                                            Min =  3.190268987228310e+01  Min =  3.468966403502584e+01  Mean =  3.394233159315183e+01
+model_level_depth_at_cell_center                              Min = -4.947836912174109e+03  Min = -2.520237548555955e-01  Mean = -1.072651849511315e+03
+vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.064069946483058e-03
+vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.064069946483058e-03
+vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  1.031051281356684e-03
 
 Writing State:
   Valid time: 2004-01-06T00:00:00Z
-sea_surface_height_above_geoid                                Min = -2.634955895846828e-01  Min =  2.267428305902268e-01  Mean = -5.838104714521834e-03
-eastward_sea_water_velocity                                   Min = -3.445755735380732e-01  Min =  5.445408043510573e-01  Mean =  6.215833074545193e-03
-northward_sea_water_velocity                                  Min = -5.010089915981890e-01  Min =  4.694817031896975e-01  Mean = -2.347834509412485e-05
-sea_water_x_velocity                                          Min = -3.481094822278788e-01  Min =  5.540695791923638e-01  Mean =  6.210283784664597e-03
-sea_water_y_velocity                                          Min = -5.058212264198994e-01  Min =  5.295576190098533e-01  Mean = -9.011273494584582e-05
-sea_water_temperature                                         Min =  1.113300934433937e+00  Min =  1.832943684260051e+01  Mean =  6.361484298951043e+00
-sea_water_salinity                                            Min =  3.190237973531087e+01  Min =  3.468966401418050e+01  Mean =  3.394269847006504e+01
-model_level_depth_at_cell_center                              Min = -4.947836906900982e+03  Min = -2.555872351797518e-01  Mean = -1.072651853905575e+03
-vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.089979589469066e-03
-vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.089979589469066e-03
-vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  1.058473019332865e-03
+sea_surface_height_above_geoid                                Min = -2.556260823211568e-01  Min =  2.256965850180440e-01  Mean = -5.394117769084886e-03
+eastward_sea_water_velocity                                   Min = -3.306562835095894e-01  Min =  5.401213503632731e-01  Mean =  6.235731486127594e-03
+northward_sea_water_velocity                                  Min = -5.050333742912789e-01  Min =  4.917322344073617e-01  Mean =  8.511557460379394e-05
+sea_water_x_velocity                                          Min = -3.373933885770675e-01  Min =  5.525460104102253e-01  Mean =  6.236002176396209e-03
+sea_water_y_velocity                                          Min = -5.111948098846050e-01  Min =  5.439681982478032e-01  Mean =  2.399874782086009e-05
+sea_water_temperature                                         Min =  1.113300934433937e+00  Min =  1.832943684260051e+01  Mean =  6.353389529609404e+00
+sea_water_salinity                                            Min =  3.190237973531087e+01  Min =  3.468966401418050e+01  Mean =  3.394222873830533e+01
+model_level_depth_at_cell_center                              Min = -4.947836913045448e+03  Min = -2.572555726356203e-01  Mean = -1.072651549387677e+03
+vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.076305075159282e-03
+vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.076305075159282e-03
+vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  1.043387841116498e-03
 
 Writing State:
   Valid time: 2004-01-06T02:00:00Z
-sea_surface_height_above_geoid                                Min = -2.631276530871811e-01  Min =  2.277891758928218e-01  Mean = -5.513341208378587e-03
-eastward_sea_water_velocity                                   Min = -3.508680709571975e-01  Min =  5.478455732074055e-01  Mean =  5.920672386156223e-03
-northward_sea_water_velocity                                  Min = -4.935981924208397e-01  Min =  5.124233041651590e-01  Mean =  6.502347055329419e-04
-sea_water_x_velocity                                          Min = -3.515505343969718e-01  Min =  5.554848689591483e-01  Mean =  5.927259174435086e-03
-sea_water_y_velocity                                          Min = -5.050699860397476e-01  Min =  5.770053113528284e-01  Mean =  5.977640199183863e-04
-sea_water_temperature                                         Min =  1.113300636410713e+00  Min =  1.832818642444298e+01  Mean =  6.360846897303241e+00
-sea_water_salinity                                            Min =  3.190206959833865e+01  Min =  3.468966399333516e+01  Mean =  3.394257552937994e+01
-model_level_depth_at_cell_center                              Min = -4.947836930018313e+03  Min = -2.513549953229524e-01  Mean = -1.072651633814337e+03
-vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.087596651102838e-03
-vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.087596651102838e-03
-vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  1.056180741426651e-03
+sea_surface_height_above_geoid                                Min = -2.551646900790657e-01  Min =  2.269405607162832e-01  Mean = -5.086436234066945e-03
+eastward_sea_water_velocity                                   Min = -3.409561502040753e-01  Min =  5.406767703751195e-01  Mean =  6.006173443958411e-03
+northward_sea_water_velocity                                  Min = -4.973294795125123e-01  Min =  5.348267531338914e-01  Mean =  7.338125767868799e-04
+sea_water_x_velocity                                          Min = -3.421286519905383e-01  Min =  5.505738717989295e-01  Mean =  6.015076077066816e-03
+sea_water_y_velocity                                          Min = -5.105749331649884e-01  Min =  5.933925900739108e-01  Mean =  6.870001684296299e-04
+sea_water_temperature                                         Min =  1.113300636410713e+00  Min =  1.832818642444298e+01  Mean =  6.352780424594561e+00
+sea_water_salinity                                            Min =  3.190206959833865e+01  Min =  3.468966399333516e+01  Mean =  3.394210406825773e+01
+model_level_depth_at_cell_center                              Min = -4.947836933706162e+03  Min = -2.521013846360400e-01  Mean = -1.072651340923708e+03
+vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.076300044829917e-03
+vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.076300044829917e-03
+vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  1.043427990443650e-03
 
 Writing State:
   Valid time: 2004-01-06T04:00:00Z
-sea_surface_height_above_geoid                                Min = -2.623040211459468e-01  Min =  2.278270509967826e-01  Mean = -5.346415443925764e-03
-eastward_sea_water_velocity                                   Min = -3.607379532203573e-01  Min =  5.542938228025194e-01  Mean =  6.132638931824381e-03
-northward_sea_water_velocity                                  Min = -4.832902255101163e-01  Min =  5.584643627585040e-01  Mean =  1.618119284588691e-03
-sea_water_x_velocity                                          Min = -3.620540722328389e-01  Min =  5.615759285954647e-01  Mean =  6.160350879214946e-03
-sea_water_y_velocity                                          Min = -4.987165794689923e-01  Min =  6.284223480107235e-01  Mean =  1.573495598124716e-03
-sea_water_temperature                                         Min =  1.113300338387489e+00  Min =  1.832693600628546e+01  Mean =  6.360130052937488e+00
-sea_water_salinity                                            Min =  3.190175946136642e+01  Min =  3.468966397248983e+01  Mean =  3.394243157531552e+01
-model_level_depth_at_cell_center                              Min = -4.947836991386840e+03  Min = -2.506158460548825e-01  Mean = -1.072651520940682e+03
-vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.067895953794195e-03
-vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.067895953794195e-03
-vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  1.034361780354795e-03
+sea_surface_height_above_geoid                                Min = -2.542701273062771e-01  Min =  2.272537557768933e-01  Mean = -4.865798020497980e-03
+eastward_sea_water_velocity                                   Min = -3.549426224186181e-01  Min =  5.435363056095975e-01  Mean =  6.250826231312656e-03
+northward_sea_water_velocity                                  Min = -4.869050375600397e-01  Min =  5.811306391949516e-01  Mean =  1.639206336473234e-03
+sea_water_x_velocity                                          Min = -3.547511704600300e-01  Min =  5.511379601000703e-01  Mean =  6.277888283604404e-03
+sea_water_y_velocity                                          Min = -5.043100461300065e-01  Min =  6.464952267426972e-01  Mean =  1.599223462497776e-03
+sea_water_temperature                                         Min =  1.113300338387489e+00  Min =  1.832693600628546e+01  Mean =  6.352091232365789e+00
+sea_water_salinity                                            Min =  3.190175946136642e+01  Min =  3.468966397248983e+01  Mean =  3.394195917389560e+01
+model_level_depth_at_cell_center                              Min = -4.947836997017063e+03  Min = -2.514754319006551e-01  Mean = -1.072651191509197e+03
+vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.058759051204088e-03
+vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.058759051204088e-03
+vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  1.024175867781694e-03
 
 Writing State:
   Valid time: 2004-01-06T06:00:00Z
-sea_surface_height_above_geoid                                Min = -2.619222497752867e-01  Min =  2.296644057166717e-01  Mean = -5.242908735104228e-03
-eastward_sea_water_velocity                                   Min = -3.778696941528988e-01  Min =  5.609876401088454e-01  Mean =  6.896673015667941e-03
-northward_sea_water_velocity                                  Min = -4.693777926864572e-01  Min =  6.083980106735927e-01  Mean =  2.529591853187555e-03
-sea_water_x_velocity                                          Min = -3.814003427662894e-01  Min =  5.688016235583606e-01  Mean =  6.952191649525603e-03
-sea_water_y_velocity                                          Min = -4.862422664379859e-01  Min =  6.812869847418473e-01  Mean =  2.488347132936814e-03
-sea_water_temperature                                         Min =  1.113300040364265e+00  Min =  1.832568558812793e+01  Mean =  6.359518340690062e+00
-sea_water_salinity                                            Min =  3.190144932439419e+01  Min =  3.468966395164448e+01  Mean =  3.394226914099630e+01
-model_level_depth_at_cell_center                              Min = -4.947837100448287e+03  Min = -2.546224628732838e-01  Mean = -1.072651451127196e+03
-vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.043430711127677e-03
-vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.043430711127677e-03
-vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  1.010285601617433e-03
+sea_surface_height_above_geoid                                Min = -2.539514232892761e-01  Min =  2.290744422149244e-01  Mean = -4.690508185139569e-03
+eastward_sea_water_velocity                                   Min = -3.752938856727643e-01  Min =  5.514533216462789e-01  Mean =  6.996669020801488e-03
+northward_sea_water_velocity                                  Min = -4.730820045012356e-01  Min =  6.279755678501400e-01  Mean =  2.484455014371306e-03
+sea_water_x_velocity                                          Min = -3.767044848091285e-01  Min =  5.566207920024937e-01  Mean =  7.050263606926276e-03
+sea_water_y_velocity                                          Min = -4.920479783582460e-01  Min =  7.008914340774262e-01  Mean =  2.446041862643637e-03
+sea_water_temperature                                         Min =  1.113300040364265e+00  Min =  1.832568558812793e+01  Mean =  6.351503260054483e+00
+sea_water_salinity                                            Min =  3.190144932439419e+01  Min =  3.468966395164448e+01  Mean =  3.394179661119667e+01
+model_level_depth_at_cell_center                              Min = -4.947837107463635e+03  Min = -2.555231433290047e-01  Mean = -1.072651072846081e+03
+vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.035944972727629e-03
+vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.035944972727629e-03
+vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  1.002236672934306e-03
 
 Writing State:
   Valid time: 2004-01-06T08:00:00Z
-sea_surface_height_above_geoid                                Min = -2.628077079228290e-01  Min =  2.334230016678485e-01  Mean = -5.098354610845635e-03
-eastward_sea_water_velocity                                   Min = -4.031825166252735e-01  Min =  5.632756627947909e-01  Mean =  8.001581431496853e-03
-northward_sea_water_velocity                                  Min = -4.528066375930194e-01  Min =  6.620488094852325e-01  Mean =  3.092733467757017e-03
-sea_water_x_velocity                                          Min = -4.073642936328006e-01  Min =  5.730292652872517e-01  Mean =  8.085857714670330e-03
-sea_water_y_velocity                                          Min = -4.705470804075215e-01  Min =  7.352672967814243e-01  Mean =  3.053315248685383e-03
-sea_water_temperature                                         Min =  1.113299742341042e+00  Min =  1.832443516997041e+01  Mean =  6.358981847050636e+00
-sea_water_salinity                                            Min =  3.190113918742196e+01  Min =  3.468966393079914e+01  Mean =  3.394209157281307e+01
-model_level_depth_at_cell_center                              Min = -4.947837245946578e+03  Min = -2.625244691033829e-01  Mean = -1.072651353410514e+03
-vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.022397086076714e-03
-vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.022397086076714e-03
-vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  9.911580775491696e-04
+sea_surface_height_above_geoid                                Min = -2.547622348070316e-01  Min =  2.329051602183873e-01  Mean = -4.509251320646816e-03
+eastward_sea_water_velocity                                   Min = -4.020061874128298e-01  Min =  5.624897280118708e-01  Mean =  8.039257693128689e-03
+northward_sea_water_velocity                                  Min = -4.625715963791167e-01  Min =  6.739630217554844e-01  Mean =  3.004220283214416e-03
+sea_water_x_velocity                                          Min = -4.025437070878084e-01  Min =  5.659565533076401e-01  Mean =  8.121624338690616e-03
+sea_water_y_velocity                                          Min = -4.767006984059772e-01  Min =  7.553579332877308e-01  Mean =  2.965396768402592e-03
+sea_water_temperature                                         Min =  1.113299742341042e+00  Min =  1.832443516997041e+01  Mean =  6.350990281672648e+00
+sea_water_salinity                                            Min =  3.190113918742196e+01  Min =  3.468966393079914e+01  Mean =  3.394162038023646e+01
+model_level_depth_at_cell_center                              Min = -4.947837245712212e+03  Min = -2.634625782141984e-01  Mean = -1.072650950134412e+03
+vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.016973596267423e-03
+vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.016973596267423e-03
+vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  9.849523593368963e-04
 
 Writing State:
   Valid time: 2004-01-06T10:00:00Z
-sea_surface_height_above_geoid                                Min = -2.650645871196538e-01  Min =  2.377655157195359e-01  Mean = -4.847726072255913e-03
-eastward_sea_water_velocity                                   Min = -4.340567609020334e-01  Min =  5.647008542111237e-01  Mean =  9.097274635564036e-03
-northward_sea_water_velocity                                  Min = -4.539827915551405e-01  Min =  7.139821093025738e-01  Mean =  3.246417045899776e-03
-sea_water_x_velocity                                          Min = -4.368839023562893e-01  Min =  5.715786898695391e-01  Mean =  9.205236786670909e-03
-sea_water_y_velocity                                          Min = -4.679297619186792e-01  Min =  8.041276813608988e-01  Mean =  3.210020600642527e-03
-sea_water_temperature                                         Min =  1.113299444317818e+00  Min =  1.832318475181288e+01  Mean =  6.358505763152773e+00
-sea_water_salinity                                            Min =  3.190082905044973e+01  Min =  3.468966390995380e+01  Mean =  3.394190253546286e+01
-model_level_depth_at_cell_center                              Min = -4.947837396209539e+03  Min = -2.599412494194800e-01  Mean = -1.072651183649420e+03
-vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.007640225895953e-03
-vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.007640225895953e-03
-vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  9.783446106424124e-04
+sea_surface_height_above_geoid                                Min = -2.566529740812586e-01  Min =  2.373269537385386e-01  Mean = -4.275393940288659e-03
+eastward_sea_water_velocity                                   Min = -4.316699999712507e-01  Min =  5.692613269258762e-01  Mean =  9.055644538587416e-03
+northward_sea_water_velocity                                  Min = -4.671657305309123e-01  Min =  7.187376717280155e-01  Mean =  3.155136522325097e-03
+sea_water_x_velocity                                          Min = -4.317279629818684e-01  Min =  5.726762409995813e-01  Mean =  9.162200564705722e-03
+sea_water_y_velocity                                          Min = -4.777897188315662e-01  Min =  8.090467049035628e-01  Mean =  3.117366154138630e-03
+sea_water_temperature                                         Min =  1.113299444317818e+00  Min =  1.832318475181288e+01  Mean =  6.350539126847205e+00
+sea_water_salinity                                            Min =  3.190082905044973e+01  Min =  3.468966390995380e+01  Mean =  3.394143356896181e+01
+model_level_depth_at_cell_center                              Min = -4.947837377636982e+03  Min = -2.657741785776158e-01  Mean = -1.072650791760449e+03
+vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.000951203195850e-03
+vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  1.000951203195850e-03
+vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  9.712853226730928e-04
 
 Writing State:
   Valid time: 2004-01-06T12:00:00Z
-sea_surface_height_above_geoid                                Min = -2.678199032265188e-01  Min =  2.417764380778276e-01  Mean = -4.502952509775000e-03
-eastward_sea_water_velocity                                   Min = -4.657311909281248e-01  Min =  5.731425415937722e-01  Mean =  9.883520490564729e-03
-northward_sea_water_velocity                                  Min = -4.462102184499211e-01  Min =  7.648037331903081e-01  Mean =  3.176843772875049e-03
-sea_water_x_velocity                                          Min = -4.657350083076455e-01  Min =  5.807122425270806e-01  Mean =  1.000722844005120e-02
-sea_water_y_velocity                                          Min = -4.529740021467519e-01  Min =  8.752093360934040e-01  Mean =  3.145673704463238e-03
-sea_water_temperature                                         Min =  1.113299146294594e+00  Min =  1.832193433365535e+01  Mean =  6.358088388966673e+00
-sea_water_salinity                                            Min =  3.190051891347750e+01  Min =  3.468966388910846e+01  Mean =  3.394170565769091e+01
-model_level_depth_at_cell_center                              Min = -4.947837509790594e+03  Min = -2.519530052370147e-01  Mean = -1.072650950075531e+03
-vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.983161438881039e-04
-vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.983161438881039e-04
-vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  9.723259291391004e-04
+sea_surface_height_above_geoid                                Min = -2.591595694629297e-01  Min =  2.413802688751857e-01  Mean = -3.982132659424234e-03
+eastward_sea_water_velocity                                   Min = -4.596003781994588e-01  Min =  5.770875097547099e-01  Mean =  9.784580622249531e-03
+northward_sea_water_velocity                                  Min = -4.591184668285521e-01  Min =  7.633380100083599e-01  Mean =  3.141912362502439e-03
+sea_water_x_velocity                                          Min = -4.629362507057337e-01  Min =  5.813262004915971e-01  Mean =  9.907587356330259e-03
+sea_water_y_velocity                                          Min = -4.647817681517341e-01  Min =  8.626467535588725e-01  Mean =  3.108944085586103e-03
+sea_water_temperature                                         Min =  1.113299146294594e+00  Min =  1.832193433365535e+01  Mean =  6.350146567124032e+00
+sea_water_salinity                                            Min =  3.190051891347750e+01  Min =  3.468966388910846e+01  Mean =  3.394123826521954e+01
+model_level_depth_at_cell_center                              Min = -4.947837471425720e+03  Min = -2.582952387470795e-01  Mean = -1.072650593226049e+03
+vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.914275008652950e-04
+vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.914275008652950e-04
+vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  9.652895157583364e-04
 
 Writing State:
   Valid time: 2004-01-06T14:00:00Z
-sea_surface_height_above_geoid                                Min = -2.696393251013762e-01  Min =  2.443799502104031e-01  Mean = -4.152068170317672e-03
-eastward_sea_water_velocity                                   Min = -4.790041013294157e-01  Min =  5.873249123573816e-01  Mean =  1.028966871539632e-02
-northward_sea_water_velocity                                  Min = -4.313428668887918e-01  Min =  8.042127145739194e-01  Mean =  3.063577834599606e-03
-sea_water_x_velocity                                          Min = -4.838733594262046e-01  Min =  6.072572072306769e-01  Mean =  1.042361884417196e-02
-sea_water_y_velocity                                          Min = -4.331845373653374e-01  Min =  9.346565641542630e-01  Mean =  3.036791873988267e-03
-sea_water_temperature                                         Min =  1.113298848271370e+00  Min =  1.832068391549783e+01  Mean =  6.357730323956924e+00
-sea_water_salinity                                            Min =  3.190020877650527e+01  Min =  3.468966386826312e+01  Mean =  3.394150587526010e+01
-model_level_depth_at_cell_center                              Min = -4.947837558136682e+03  Min = -2.418222500944486e-01  Mean = -1.072650712802354e+03
-vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.920625725412201e-04
-vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.920625725412201e-04
-vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  9.686440278007743e-04
+sea_surface_height_above_geoid                                Min = -2.614335580010941e-01  Min =  2.439781304135704e-01  Mean = -3.681449932501902e-03
+eastward_sea_water_velocity                                   Min = -4.694437846243165e-01  Min =  5.925971633815773e-01  Mean =  1.017873742181261e-02
+northward_sea_water_velocity                                  Min = -4.416770612784761e-01  Min =  7.953203204546261e-01  Mean =  3.114071332259904e-03
+sea_water_x_velocity                                          Min = -4.773028605431740e-01  Min =  6.075761363403848e-01  Mean =  1.031262926863113e-02
+sea_water_y_velocity                                          Min = -4.440649418127311e-01  Min =  9.050225984908994e-01  Mean =  3.086570270015654e-03
+sea_water_temperature                                         Min =  1.113298848271370e+00  Min =  1.832068391549783e+01  Mean =  6.349813959523712e+00
+sea_water_salinity                                            Min =  3.190020877650527e+01  Min =  3.468966386826312e+01  Mean =  3.394103848212577e+01
+model_level_depth_at_cell_center                              Min = -4.947837514923435e+03  Min = -2.484697988999197e-01  Mean = -1.072650390123667e+03
+vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.881584984318332e-04
+vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.881584984318332e-04
+vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  9.646474309237250e-04
 
 Writing State:
   Valid time: 2004-01-06T16:00:00Z
-sea_surface_height_above_geoid                                Min = -2.696126874231907e-01  Min =  2.449770332298611e-01  Mean = -3.921279297498950e-03
-eastward_sea_water_velocity                                   Min = -4.470256315899192e-01  Min =  6.122528386080965e-01  Mean =  1.029624925715234e-02
-northward_sea_water_velocity                                  Min = -4.286672435609405e-01  Min =  8.211566655811898e-01  Mean =  2.620143167862669e-03
-sea_water_x_velocity                                          Min = -4.482122860443573e-01  Min =  6.542979539627630e-01  Mean =  1.043494622063138e-02
-sea_water_y_velocity                                          Min = -4.527092803363323e-01  Min =  9.667635779298532e-01  Mean =  2.587370993195809e-03
-sea_water_temperature                                         Min =  1.113298550248146e+00  Min =  1.831943349734030e+01  Mean =  6.357457769306799e+00
-sea_water_salinity                                            Min =  3.189989863953304e+01  Min =  3.468966384741778e+01  Mean =  3.394131637753487e+01
-model_level_depth_at_cell_center                              Min = -4.947837535223003e+03  Min = -2.341488979832456e-01  Mean = -1.072650557111442e+03
-vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.906648172564830e-04
-vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.906648172564830e-04
-vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  9.683450546389970e-04
+sea_surface_height_above_geoid                                Min = -2.624925810873805e-01  Min =  2.445483179180886e-01  Mean = -3.467857842522537e-03
+eastward_sea_water_velocity                                   Min = -4.359804683321041e-01  Min =  6.125016091378755e-01  Mean =  1.022305658271854e-02
+northward_sea_water_velocity                                  Min = -4.219687204496358e-01  Min =  7.815886983030599e-01  Mean =  2.738033515522082e-03
+sea_water_x_velocity                                          Min = -4.406343177323612e-01  Min =  6.522944536602960e-01  Mean =  1.036207550059025e-02
+sea_water_y_velocity                                          Min = -4.410109503783118e-01  Min =  9.080515360880782e-01  Mean =  2.706795610425425e-03
+sea_water_temperature                                         Min =  1.113298550248146e+00  Min =  1.831943349734030e+01  Mean =  6.349577725012958e+00
+sea_water_salinity                                            Min =  3.189989863953304e+01  Min =  3.468966384741778e+01  Mean =  3.394084784249219e+01
+model_level_depth_at_cell_center                              Min = -4.947837510606061e+03  Min = -2.407848921184259e-01  Mean = -1.072650246168089e+03
+vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.888226785514267e-04
+vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.888226785514267e-04
+vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  9.670892386179299e-04
 
 Writing State:
   Valid time: 2004-01-06T18:00:00Z
-sea_surface_height_above_geoid                                Min = -2.682689242948242e-01  Min =  2.434844279283802e-01  Mean = -3.883005542837959e-03
-eastward_sea_water_velocity                                   Min = -4.108185983320425e-01  Min =  6.253228547296282e-01  Mean =  9.862473369680522e-03
-northward_sea_water_velocity                                  Min = -4.215593340042520e-01  Min =  8.303735999469489e-01  Mean =  2.258599186443049e-03
-sea_water_x_velocity                                          Min = -4.107913377038176e-01  Min =  6.682800930444374e-01  Mean =  9.995868034061155e-03
-sea_water_y_velocity                                          Min = -4.526877640022137e-01  Min =  9.883660293687514e-01  Mean =  2.217272191930332e-03
-sea_water_temperature                                         Min =  1.113298252224922e+00  Min =  1.831818307918278e+01  Mean =  6.357814193654927e+00
-sea_water_salinity                                            Min =  3.189958850256081e+01  Min =  3.468966382657244e+01  Mean =  3.394113455603712e+01
-model_level_depth_at_cell_center                              Min = -4.947837485743662e+03  Min = -2.274796855583618e-01  Mean = -1.072650532615305e+03
-vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.931352324817273e-04
-vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.931352324817273e-04
-vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  9.707081490350817e-04
+sea_surface_height_above_geoid                                Min = -2.619765324652887e-01  Min =  2.430488708087029e-01  Mean = -3.400962377529774e-03
+eastward_sea_water_velocity                                   Min = -3.992706153526849e-01  Min =  6.239042644013232e-01  Mean =  9.856112530432304e-03
+northward_sea_water_velocity                                  Min = -4.234437174005092e-01  Min =  7.829656821815781e-01  Mean =  2.400357756275045e-03
+sea_water_x_velocity                                          Min = -4.023384080436628e-01  Min =  6.654386057809943e-01  Mean =  9.989880658887495e-03
+sea_water_y_velocity                                          Min = -4.506598318500271e-01  Min =  8.902184923282086e-01  Mean =  2.363561865835137e-03
+sea_water_temperature                                         Min =  1.113298252224922e+00  Min =  1.831818307918278e+01  Mean =  6.349991093905160e+00
+sea_water_salinity                                            Min =  3.189958850256081e+01  Min =  3.468966382657244e+01  Mean =  3.394066524974973e+01
+model_level_depth_at_cell_center                              Min = -4.947837494258158e+03  Min = -2.338564770285202e-01  Mean = -1.072650202240426e+03
+vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.932526427452082e-04
+vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.932526427452082e-04
+vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  9.713408915034996e-04
 
 Writing State:
   Valid time: 2004-01-06T20:00:00Z
-sea_surface_height_above_geoid                                Min = -2.668857211454408e-01  Min =  2.406976668892182e-01  Mean = -3.971640528542173e-03
-eastward_sea_water_velocity                                   Min = -3.842714971731629e-01  Min =  6.051131548868471e-01  Mean =  9.191931210773019e-03
-northward_sea_water_velocity                                  Min = -4.122336710400868e-01  Min =  8.415925321382434e-01  Mean =  2.272446745942625e-03
-sea_water_x_velocity                                          Min = -4.113661213834159e-01  Min =  6.473781014474634e-01  Mean =  9.311244521188030e-03
-sea_water_y_velocity                                          Min = -4.306621374836300e-01  Min =  1.008619405815341e+00  Mean =  2.228182690057722e-03
-sea_water_temperature                                         Min =  1.113297954201698e+00  Min =  1.831693266102525e+01  Mean =  6.358767303632713e+00
-sea_water_salinity                                            Min =  3.189927836558858e+01  Min =  3.468966380572710e+01  Mean =  3.394096319442789e+01
-model_level_depth_at_cell_center                              Min = -4.947837456036383e+03  Min = -2.219654012661696e-01  Mean = -1.072650594624270e+03
-vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.871484296035112e-04
-vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.871484296035112e-04
-vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  9.649094125655283e-04
+sea_surface_height_above_geoid                                Min = -2.603303460738994e-01  Min =  2.403498093261343e-01  Mean = -3.428044570919728e-03
+eastward_sea_water_velocity                                   Min = -3.744423227179705e-01  Min =  6.045780987420866e-01  Mean =  9.249859071250543e-03
+northward_sea_water_velocity                                  Min = -4.066933240747082e-01  Min =  8.046378077038611e-01  Mean =  2.398233042567985e-03
+sea_water_x_velocity                                          Min = -3.970406022017837e-01  Min =  6.440574527828049e-01  Mean =  9.369616560451056e-03
+sea_water_y_velocity                                          Min = -4.375000845264402e-01  Min =  9.082129354244428e-01  Mean =  2.361519097115880e-03
+sea_water_temperature                                         Min =  1.113297954201698e+00  Min =  1.831693266102525e+01  Mean =  6.351004358142458e+00
+sea_water_salinity                                            Min =  3.189927836558858e+01  Min =  3.468966380572710e+01  Mean =  3.394049232033288e+01
+model_level_depth_at_cell_center                              Min = -4.947837491180816e+03  Min = -2.278827344592564e-01  Mean = -1.072650222405686e+03
+vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.888359441136249e-04
+vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.888359441136249e-04
+vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  9.672428533754635e-04
 
 Writing State:
   Valid time: 2004-01-06T22:00:00Z
-sea_surface_height_above_geoid                                Min = -2.663649119748970e-01  Min =  2.424811221456588e-01  Mean = -4.044872228095400e-03
-eastward_sea_water_velocity                                   Min = -3.996267467781989e-01  Min =  5.641841962119852e-01  Mean =  8.587550604191240e-03
-northward_sea_water_velocity                                  Min = -4.174602681051747e-01  Min =  8.604393721100598e-01  Mean =  2.710681124891607e-03
-sea_water_x_velocity                                          Min = -4.254996150115867e-01  Min =  5.998135335515107e-01  Mean =  8.689924188364374e-03
-sea_water_y_velocity                                          Min = -4.179422046502511e-01  Min =  1.038190350596434e+00  Mean =  2.674648066387717e-03
-sea_water_temperature                                         Min =  1.113297656178474e+00  Min =  1.831568224286773e+01  Mean =  6.359746829502750e+00
-sea_water_salinity                                            Min =  3.189896822861635e+01  Min =  3.468966378488176e+01  Mean =  3.394080919269147e+01
-model_level_depth_at_cell_center                              Min = -4.947837480538924e+03  Min = -2.169570092295987e-01  Mean = -1.072650646371699e+03
-vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.704991520180405e-04
-vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.704991520180405e-04
-vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  9.486080621557699e-04
+sea_surface_height_above_geoid                                Min = -2.586457983982370e-01  Min =  2.421698195905115e-01  Mean = -3.441639453725728e-03
+eastward_sea_water_velocity                                   Min = -3.927928005796759e-01  Min =  5.721273467579543e-01  Mean =  8.685684468656425e-03
+northward_sea_water_velocity                                  Min = -4.012332980871076e-01  Min =  8.334383361576059e-01  Mean =  2.776127037855784e-03
+sea_water_x_velocity                                          Min = -4.141332796514959e-01  Min =  5.955987950630391e-01  Mean =  8.789118917664275e-03
+sea_water_y_velocity                                          Min = -4.159343595457777e-01  Min =  9.302237544369429e-01  Mean =  2.749501276198697e-03
+sea_water_temperature                                         Min =  1.113297656178474e+00  Min =  1.831568224286773e+01  Mean =  6.352039779758448e+00
+sea_water_salinity                                            Min =  3.189896822861635e+01  Min =  3.468966378488176e+01  Mean =  3.394033697546808e+01
+model_level_depth_at_cell_center                              Min = -4.947837521190088e+03  Min = -2.223300187615073e-01  Mean = -1.072650233595382e+03
+vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.730752575113604e-04
+vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.730752575113604e-04
+vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  9.520082623845094e-04
 
 Writing State:
   Valid time: 2004-01-07T00:00:00Z
-sea_surface_height_above_geoid                                Min = -2.664158812695340e-01  Min =  2.418228154427003e-01  Mean = -3.941897926632992e-03
-eastward_sea_water_velocity                                   Min = -4.295467341273734e-01  Min =  5.230797097877734e-01  Mean =  8.276696821863234e-03
-northward_sea_water_velocity                                  Min = -3.989626745799174e-01  Min =  8.753163819810391e-01  Mean =  3.399169667706653e-03
-sea_water_x_velocity                                          Min = -4.411814562809342e-01  Min =  5.425476145558630e-01  Mean =  8.366508834166181e-03
-sea_water_y_velocity                                          Min = -4.278829965882847e-01  Min =  1.066322829940568e+00  Mean =  3.382562523841477e-03
-sea_water_temperature                                         Min =  1.113297358155251e+00  Min =  1.831443182471020e+01  Mean =  6.360201050951885e+00
-sea_water_salinity                                            Min =  3.189865809164412e+01  Min =  3.468966376403642e+01  Mean =  3.394067725694814e+01
-model_level_depth_at_cell_center                              Min = -4.947837558176238e+03  Min = -2.117414022318014e-01  Mean = -1.072650578472266e+03
-vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.643855406103619e-04
-vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.643855406103619e-04
-vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  9.414963783133369e-04
+sea_surface_height_above_geoid                                Min = -2.577355177352572e-01  Min =  2.415382243243316e-01  Mean = -3.320046313106830e-03
+eastward_sea_water_velocity                                   Min = -4.233925929036547e-01  Min =  5.291097434098103e-01  Mean =  8.372900837902196e-03
+northward_sea_water_velocity                                  Min = -4.065276612093993e-01  Min =  8.720421532912528e-01  Mean =  3.387043126136048e-03
+sea_water_x_velocity                                          Min = -4.350556649630546e-01  Min =  5.381599075756256e-01  Mean =  8.464652906492136e-03
+sea_water_y_velocity                                          Min = -4.299691535984997e-01  Min =  9.481071879482816e-01  Mean =  3.379942128439839e-03
+sea_water_temperature                                         Min =  1.113297358155251e+00  Min =  1.831443182471020e+01  Mean =  6.352536999106575e+00
+sea_water_salinity                                            Min =  3.189865809164412e+01  Min =  3.468966376403642e+01  Mean =  3.394020403427625e+01
+model_level_depth_at_cell_center                              Min = -4.947837587177994e+03  Min = -2.166367014722351e-01  Mean = -1.072650153027098e+03
+vertical_diffusion_coefficient_of_temperature_in_sea_water    Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.695360816374360e-04
+vertical_diffusion_coefficient_of_salinity_in_sea_water       Min =  1.000000000000000e-05  Min =  1.000000000000000e-02  Mean =  9.695360816374360e-04
+vertical_viscosity_coefficient_of_sea_water                   Min =  2.238121854249249e-05  Min =  1.000000000000000e-02  Mean =  9.466579003264166e-04
 
-CostJo   : Nonlinear Jo(InsituTemperature) = 1.550293499097973e+03, nobs = 168, Jo/n = 9.227937494630794e+00, err = 2.523451247817098e-01
-CostJo   : Nonlinear Jo(InsituSalinity) = 8.756760654893354e+02, nobs = 125, Jo/n = 7.005408523914683e+00, err = 5.178982198516286e-02
-CostJo   : Nonlinear Jo(SST) = 3.167432342029531e+03, nobs = 4952, Jo/n = 6.396268865164644e-01, err = 4.078375259860533e-01
-CostJo   : Nonlinear Jo(ADT) = 1.955623793430476e+03, nobs = 1570, Jo/n = 1.245620250592660e+00, err = 2.031391145361454e-02
-CostJb   : Nonlinear Jb = 7.769480402488144e+01
-CostFunction: Nonlinear J = 7.626720504072197e+03
+CostJo   : Nonlinear Jo(InsituTemperature) = 1.883187011725425e+03, nobs = 168, Jo/n = 1.120944649836563e+01, err = 2.523451247817098e-01
+CostJo   : Nonlinear Jo(InsituSalinity) = 8.462022458450440e+02, nobs = 125, Jo/n = 6.769617966760352e+00, err = 5.178982198516286e-02
+CostJo   : Nonlinear Jo(SST) = 3.076375698973624e+03, nobs = 4952, Jo/n = 6.212390345261761e-01, err = 4.078375259860533e-01
+CostJo   : Nonlinear Jo(ADT) = 1.752707894462230e+03, nobs = 1570, Jo/n = 1.116374455071484e+00, err = 2.031391145361454e-02
+CostJb   : Nonlinear Jb = 1.750335801091657e+02
+CostFunction: Nonlinear J = 7.733506431115489e+03

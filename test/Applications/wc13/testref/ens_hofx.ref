@@ -1,32 +1,28 @@
 Initial state: 
   Valid time: 2004-01-03T00:00:00Z
-sea_surface_height_above_geoid                                Min = -3.056980171145001e-01  Min =  2.941230373099023e-01  Mean = -1.229572201345538e-02
+sea_surface_height_above_geoid                                Min = -2.958027084558207e-01  Min =  2.825347337954016e-01  Mean = -1.236927195219555e-02
 eastward_sea_water_velocity                                   Min = -4.373005351869918e-01  Min =  4.329664045803049e-01  Mean =  2.559831438368985e-03
 northward_sea_water_velocity                                  Min = -5.479762106314453e-01  Min =  2.856445190323965e-01  Mean = -6.588996520104036e-03
 sea_water_x_velocity                                          Min = -4.469712922125222e-01  Min =  4.560280272895911e-01  Mean =  2.573124697403169e-03
 sea_water_y_velocity                                          Min = -5.513833310065539e-01  Min =  3.294093026527541e-01  Mean = -6.725988600568519e-03
-sea_water_temperature                                         Min =  1.113311588764191e+00  Min =  1.880499451410002e+01  Mean =  6.373534116603804e+00
-sea_water_salinity                                            Min =  3.148651544846243e+01  Min =  3.468966475940142e+01  Mean =  3.393723031342336e+01
+sea_water_temperature                                         Min =  1.113311588764191e+00  Min =  1.899780053033936e+01  Mean =  6.397043054364364e+00
+sea_water_salinity                                            Min =  3.138452631096980e+01  Min =  3.468966475940142e+01  Mean =  3.393993773283902e+01
 model_level_depth_at_cell_center                              Min = -4.947840267560327e+03  Min = -2.457733757631713e-01  Mean = -1.072647945779636e+03
 
 Final state: 
   Valid time: 2004-01-07T00:00:00Z
-sea_surface_height_above_geoid                                Min = -2.698053644429316e-01  Min =  2.642901921810932e-01  Mean = -5.067866293871125e-03
-eastward_sea_water_velocity                                   Min = -4.133029019991504e-01  Min =  5.780759156516091e-01  Mean =  7.635468811566422e-03
-northward_sea_water_velocity                                  Min = -4.446725427428291e-01  Min =  8.383267158463332e-01  Mean =  4.805975424195750e-03
-sea_water_x_velocity                                          Min = -4.234936978500046e-01  Min =  5.964624414488350e-01  Mean =  7.698094150009193e-03
-sea_water_y_velocity                                          Min = -5.018868067413947e-01  Min =  9.460335109723833e-01  Mean =  4.856040105021758e-03
-sea_water_temperature                                         Min =  1.113297358155251e+00  Min =  1.838202112845255e+01  Mean =  6.335150855415153e+00
-sea_water_salinity                                            Min =  3.172310723265199e+01  Min =  3.468966376403642e+01  Mean =  3.393476044964633e+01
-model_level_depth_at_cell_center                              Min = -4.947836141919989e+03  Min = -2.058159885655137e-01  Mean = -1.072651350506231e+03
+sea_surface_height_above_geoid                                Min = -2.563938636746586e-01  Min =  2.413233191010436e-01  Mean = -1.400749050140986e-03
+eastward_sea_water_velocity                                   Min = -4.394623447911301e-01  Min =  5.414323019971437e-01  Mean =  7.879906043206821e-03
+northward_sea_water_velocity                                  Min = -4.496915094061283e-01  Min =  8.880574958799161e-01  Mean =  4.307555217902583e-03
+sea_water_x_velocity                                          Min = -4.753210121714684e-01  Min =  5.554869018813711e-01  Mean =  7.971456164069244e-03
+sea_water_y_velocity                                          Min = -4.512748588336943e-01  Min =  9.091674761162635e-01  Mean =  4.296935975695758e-03
+sea_water_temperature                                         Min =  1.113297358155251e+00  Min =  1.834654005620769e+01  Mean =  6.358680520037409e+00
+sea_water_salinity                                            Min =  3.189865809164412e+01  Min =  3.468966376403642e+01  Mean =  3.393711512705213e+01
+model_level_depth_at_cell_center                              Min = -4.947837246980665e+03  Min = -2.108345331138347e-01  Mean = -1.072648848913517e+03
 
 H(x): 
-InsituTemperature nobs= 168 Min=2.009987615541725e+00, Max=1.467402595583192e+01, RMS=9.730370902357210e+00
-
-InsituSalinity nobs= 125 Min=3.243216265109522e+01, Max=3.458867372644669e+01, RMS=3.361332565665577e+01
-
-SST nobs= 4952 Min=7.772029057979655e+00, Max=1.817546339185673e+01, RMS=1.331245101489193e+01
-
-ADT nobs= 1570 Min=-2.512989349248398e-01, Max=2.778362543275594e-01, RMS=1.036158486969539e-01
-
+InsituTemperature nobs= 168 Min=1.997854356027156e+00, Max=1.489642768227769e+01, RMS=9.731661260545891e+00
+InsituSalinity nobs= 125 Min=3.227496551796165e+01, Max=3.458539643128184e+01, RMS=3.363140650892763e+01
+SST nobs= 4952 Min=8.065689942900717e+00, Max=1.817080903612855e+01, RMS=1.339581443328474e+01
+ADT nobs= 1570 Min=-2.423105532985481e-01, Max=2.462645561122049e-01, RMS=1.028457410926057e-01
 End H(x)

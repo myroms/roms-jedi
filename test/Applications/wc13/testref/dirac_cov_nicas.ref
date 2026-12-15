@@ -10,11 +10,11 @@ sea_water_salinity                                            Min =  0.000000000
 
 Covariance(SABER) * Increment:
   Valid time: 2004-01-03T00:00:00Z
-sea_surface_height_above_geoid                                Min =  0.000000000000000e+00  Min =  9.999999999999999e-01  Mean =  1.140470758575305e-02
-eastward_sea_water_velocity                                   Min =  0.000000000000000e+00  Min =  1.145069747545030e+00  Mean =  1.774657831247042e-03
-northward_sea_water_velocity                                  Min =  0.000000000000000e+00  Min =  1.160426052618968e+00  Mean =  1.815793931871882e-03
+sea_surface_height_above_geoid                                Min =  0.000000000000000e+00  Min =  1.000000000000000e+00  Mean =  2.706323550501773e-03
+eastward_sea_water_velocity                                   Min =  0.000000000000000e+00  Min =  9.999999999999998e-01  Mean =  3.263442608488248e-04
+northward_sea_water_velocity                                  Min =  0.000000000000000e+00  Min =  1.000000000000000e+00  Mean =  3.323098004197619e-04
 sea_water_x_velocity                                          Min =  0.000000000000000e+00  Min =  0.000000000000000e+00  Mean =  0.000000000000000e+00
 sea_water_y_velocity                                          Min =  0.000000000000000e+00  Min =  0.000000000000000e+00  Mean =  0.000000000000000e+00
-sea_water_temperature                                         Min =  0.000000000000000e+00  Min =  1.221739621515029e+00  Mean =  1.686674218108479e-03
-sea_water_salinity                                            Min =  0.000000000000000e+00  Min =  1.848546877346612e+00  Mean =  3.266349118896454e-03
+sea_water_temperature                                         Min =  0.000000000000000e+00  Min =  1.000000000000001e+00  Mean =  3.059292885081229e-04
+sea_water_salinity                                            Min =  0.000000000000000e+00  Min =  1.000007019207330e+00  Mean =  3.493718407846526e-04
 
